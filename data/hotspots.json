@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T03:41:42+08:00",
+ "lastUpdated": "2026-11-29T04:14:27+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -56761,7 +56761,18 @@
    ],
    "topic": "ryo-lu-race-not-inevitable",
    "firstSeen": "2026-11-29T03:41:42+08:00"
+  },
+  {
+   "id": "393d2f71e4",
+   "title": "LeCun 加入「太空数据中心」质疑阵营：估算一个 GPU 机柜上轨道需配巨型太阳能板和散热器、重约 8 吨，五年成本约为地面的 10 倍，Starcloud 创始人公开回怼",
+   "summary": "据 X 新闻聚合：Yann LeCun 估算，在轨道上部署单个 GPU 机柜需要大面积太阳能板和散热器，总重约 8000 公斤、发射费用数百万美元，五年综合成本约是地面数据中心的十倍。太空数据中心创业公司 Starcloud 创始人 Philip Johnston 发帖回击「连 LeCun 也这样」，帖子约 11 万曝光；此前半岛电视台也报道了马斯克把 AI 数据中心搬上太空的设想及专家质疑。信号：在 FCC 批准 SpaceX 百万卫星「太空数据中心」星座之后，太空算力的经济性成为新一轮争论焦点，算账型科普和成本计算器内容有流量。",
+   "links": [
+    "https://x.com/PhilipJohnston/status/2126732477087846684",
+    "https://x.com/AJEnglish/status/2126360931114655959"
+   ],
+   "topic": "lecun-orbital-datacenter-debate",
+   "firstSeen": "2026-11-29T04:14:27+08:00"
   }
  ],
- "lastChecked": "2026-11-29T03:41:42+08:00"
+ "lastChecked": "2026-11-29T04:14:27+08:00"
 }
