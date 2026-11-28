@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T05:07:43+08:00",
+ "lastUpdated": "2026-11-29T05:31:10+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -56816,7 +56816,18 @@
    ],
    "topic": "guardian-nature-ai-crypto-rumor",
    "firstSeen": "2026-11-29T05:07:43+08:00"
+  },
+  {
+   "id": "20aa1df59e",
+   "title": "Show HN：Tiny SFO——浏览器里的旧金山机场「迷你实时模型」，飞机、塔台通话、BART 和 AirTrain 都接实时数据，还能收集航司涂装、藏满彩蛋",
+   "summary": "开发者 Eliot Hertenstein 花几周做了一个可在浏览器里探索的旧金山国际机场（SFO）迷你模型：航班位置来自 adsb.fi，接入真实 ATIS 与塔台/地面管制音频，BART 用官方 API，Caltrain 按时刻表估算位置，地图数据来自 OpenStreetMap；玩家可收集地图上出现过的航司涂装，场景里还有大量彩蛋。发布约 1 小时在 HN 拿到约 47 分。信号：「公开实时数据 + 微缩可视化 + 收集玩法」是易传播的独立开发方向，可复制到其他机场、港口、地铁或城市。",
+   "links": [
+    "https://tinysfo.com/",
+    "https://news.ycombinator.com/item?id=50681616"
+   ],
+   "topic": "tiny-sfo-live-replica",
+   "firstSeen": "2026-11-29T05:31:10+08:00"
   }
  ],
- "lastChecked": "2026-11-29T05:07:43+08:00"
+ "lastChecked": "2026-11-29T05:31:10+08:00"
 }
