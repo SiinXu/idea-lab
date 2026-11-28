@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T04:14:27+08:00",
+ "lastUpdated": "2026-11-29T04:26:20+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -56772,7 +56772,28 @@
    ],
    "topic": "lecun-orbital-datacenter-debate",
    "firstSeen": "2026-11-29T04:14:27+08:00"
+  },
+  {
+   "id": "a13d283d3b",
+   "title": "Gmail 将于 2027 年 1 月取消第三方地址「代发邮件（Send as）」：Cloudflare Email Routing 转发到 Gmail 的自有域名用户回信将只能显示 @gmail.com，登上 HN",
+   "summary": "EmailFast 博文（11 月 27 日，作者称已对照谷歌和 Cloudflare 官方文档核实）梳理：从 2027 年 1 月起，Gmail 网页版和手机 App 将不再支持以非 Gmail 托管的地址「代发邮件」，同时下线 Gmailify 和 POP 收取其他账户邮件；转发进 Gmail、IMAP 访问、Gmail/Workspace 地址之间的代发仍可用。大量用「Cloudflare 免费转发 + Gmail 代发」管理自有域名邮箱的独立开发者将受影响，文章给出四种替代方案：通过 Cloudflare Email Sending 的 SMTP 用桌面客户端发信、迁到邮箱托管商、或在自己的 Cloudflare 账户里跑收件箱等。信号：自有域名邮箱迁移指南、低价域名收发信服务和一键迁移工具迎来窗口期。",
+   "links": [
+    "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "https://news.ycombinator.com/item?id=50681509"
+   ],
+   "topic": "gmail-send-as-ends-jan-2027",
+   "firstSeen": "2026-11-29T04:26:20+08:00"
+  },
+  {
+   "id": "df5003950f",
+   "title": "Google Antigravity 上线「编排器」模型搭配：可让 Gemini 4 Neon 或 Carbon 负责规划、架构和代码评审，再配更快更便宜的 Gemini 4 Hydrogen 执行搜索、编辑、构建和测试",
+   "summary": "Antigravity 官方账号发帖：在 设置 > 模型 > 编排器设置 中可自定义任务拆分方式，选一个顶级模型当「编排器」做规划与评审，再搭配一个低成本「执行器」处理搜索、改代码、构建和测试，帖子约 10 万曝光。信号：「大模型规划 + 小模型执行」的分层智能体架构正成为编程工具标配，围绕模型组合成本对比、最佳搭配推荐的内容和工具有需求。",
+   "links": [
+    "https://x.com/antigravity/status/2126722791189660143"
+   ],
+   "topic": "antigravity-orchestrator-executor",
+   "firstSeen": "2026-11-29T04:26:20+08:00"
   }
  ],
- "lastChecked": "2026-11-29T04:14:27+08:00"
+ "lastChecked": "2026-11-29T04:26:20+08:00"
 }
