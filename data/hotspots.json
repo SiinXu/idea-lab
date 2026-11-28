@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T04:40:58+08:00",
+ "lastUpdated": "2026-11-29T05:07:43+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -56803,7 +56803,20 @@
    ],
    "topic": "rick-rubin-creativity-in-prompt",
    "firstSeen": "2026-11-29T04:40:58+08:00"
+  },
+  {
+   "id": "fba254ca12",
+   "title": "《卫报》《自然》同日跟进「AI 实验室秘藏破解加密突破」传闻：专家相信顶尖实验室握有未公开的密码学成果，但目前没有公开证据显示能攻破实际使用的 RSA",
+   "summary": "继 Scott Aaronson 披露「OpenAI 或 Anthropic 可能已掌握多项式时间大数分解算法」的传闻后，《卫报》11 月 28 日发文称有专家认为 AI 实验室手握可能引发「全球混乱」的重磅成果，并另发解读文章分析 AI 破解加密对网络安全的影响；《自然》新闻也以「AI 刚刚破解了互联网加密吗？」为题报道，指出即便存在多项式时间算法，实际可用性仍取决于效率。Unusual Whales 转发卫报报道的帖子约 165 万曝光。信号：后量子密码迁移、加密风险科普与「AI 数学突破追踪」话题从圈内扩散到大众媒体，相关安全咨询与检测工具关注度上升。",
+   "links": [
+    "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+    "https://www.nature.com/articles/d41586-026-03875-6",
+    "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
+    "https://x.com/unusual_whales/status/2126689559731965969"
+   ],
+   "topic": "guardian-nature-ai-crypto-rumor",
+   "firstSeen": "2026-11-29T05:07:43+08:00"
   }
  ],
- "lastChecked": "2026-11-29T04:40:58+08:00"
+ "lastChecked": "2026-11-29T05:07:43+08:00"
 }
