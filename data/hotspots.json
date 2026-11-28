@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T05:31:10+08:00",
+ "lastUpdated": "2026-11-29T05:42:41+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -56827,7 +56827,18 @@
    ],
    "topic": "tiny-sfo-live-replica",
    "firstSeen": "2026-11-29T05:31:10+08:00"
+  },
+  {
+   "id": "5ba3e53c0e",
+   "title": "特朗普发帖要求改口：不该叫「人工智能（AI）」而是「超级智能（Super Intelligence）」，称 SEC 主席 Paul Atkins 将很快把这个称呼定为强制用语",
+   "summary": "特朗普在 Truth Social 点名 Fox News 主持人 Shannon Bream 节目反复说「Artificial Intelligence」，称应叫「Super Intelligence」，并表示 SEC 主席 Paul Atkins 「很快会把这个术语定为强制」。相关转帖数小时内曝光量超 30 万、回复数百条，X 上嘲讽与讨论并起。信号：美国官方话语正从 AI 转向 SI，「超级智能」相关命名、域名、合规文案与内容选题的关注度可能继续上升。",
+   "links": [
+    "https://x.com/i/status/2126757502872408400",
+    "https://x.com/i/status/2126754392624033841"
+   ],
+   "topic": "trump-super-intelligence-sec-term",
+   "firstSeen": "2026-11-29T05:42:41+08:00"
   }
  ],
- "lastChecked": "2026-11-29T05:31:10+08:00"
+ "lastChecked": "2026-11-29T05:42:41+08:00"
 }
