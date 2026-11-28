@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T06:30:35+08:00",
+ "lastUpdated": "2026-11-29T07:25:17+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -56859,7 +56859,18 @@
    ],
    "topic": "chamath-saylor-ai-bitcoin-crypto-debate",
    "firstSeen": "2026-11-29T06:30:35+08:00"
+  },
+  {
+   "id": "7e44fa4e8d",
+   "title": "PocketBase 搬离 GitHub：作者 Gani Georgiev 把仓库迁到自建站 ganigeorgiev.com/pocketbase，表示不会再维护 GitHub 镜像，登上 HN",
+   "summary": "知名开源单文件后端 PocketBase（Go 编写，内置 SQLite、鉴权、实时订阅与管理后台）的作者在 GitHub 置顶 issue #7872 宣布：仓库已迁至自建托管 ganigeorgiev.com/pocketbase/pocketbase，新开发只在那里进行，不会自行维护 GitHub 镜像；关注版本发布和安全更新的用户需要去新地址重新订阅。HN 讨论两小时内约 45 分。信号：继多个项目因 AI 爬虫、Copilot 训练与平台政策离开 GitHub 后，又一个热门项目自托管；自建代码托管、发布订阅与镜像同步工具有需求。",
+   "links": [
+    "https://github.com/pocketbase/pocketbase/issues/7872",
+    "https://news.ycombinator.com/item?id=50682659"
+   ],
+   "topic": "pocketbase-leaves-github",
+   "firstSeen": "2026-11-29T07:25:17+08:00"
   }
  ],
- "lastChecked": "2026-11-29T06:30:35+08:00"
+ "lastChecked": "2026-11-29T07:25:17+08:00"
 }
