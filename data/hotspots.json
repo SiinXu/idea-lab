@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T02:45:30+08:00",
+ "lastUpdated": "2026-11-30T03:15:24+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57456,7 +57456,18 @@
    ],
    "topic": "bencane-failover-use-it-often",
    "firstSeen": "2026-11-30T02:45:30+08:00"
+  },
+  {
+   "id": "bea0e4d116",
+   "title": "HN 热帖《为什么我卖不了你 1 欧元的邮箱》：小型 Ghost 托管商 Magic Pages 做好欧洲自托管邮箱却因 NIS2 被卡——卖出第一个邮箱就要在 25 个欧盟国家分别注册",
+   "summary": "Magic Pages 创始人 Jannis Fedoruk-Betschki 撰文（登上 HN）：他用开源邮件服务器 Stalwart 在 Hetzner 上搭好了每月 1 欧元的欧洲自托管邮箱（自有发信 IP、Webmail、IMAP/POP3、反垃圾、备份，mail-tester 满分），客户调研也有人愿意付费，但上线前发现欧盟法律把邮箱算作「公开电子通信服务」，不论公司规模都要受 NIS2 监管；更要命的是第 26 条规定电信类服务要在每个提供服务的成员国分别受管辖，意味着他要在客户所在的 25 个国家分别注册、分别报告安全事件、IP 变更也要更新 25 次。作者支持 NIS2 的初衷，但认为这让小型欧洲替代方案无法跨境经营，反而巩固了 Google、Microsoft 等大厂。信号：「去美国化 / 欧洲主权云」需求在涨，但合规成本成为小团队门槛，NIS2 合规自动化、多国注册代办、隐私邮箱白标等方向值得关注。",
+   "links": [
+    "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "https://news.ycombinator.com/item?id=50690685"
+   ],
+   "topic": "magic-pages-eur1-email-nis2",
+   "firstSeen": "2026-11-30T03:15:24+08:00"
   }
  ],
- "lastChecked": "2026-11-30T02:45:30+08:00"
+ "lastChecked": "2026-11-30T03:15:24+08:00"
 }
