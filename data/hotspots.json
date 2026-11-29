@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T04:27:45+08:00",
+ "lastUpdated": "2026-11-30T04:59:05+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57488,7 +57488,18 @@
    ],
    "topic": "nvidia-chip-smuggling-four-federal-cases-974m",
    "firstSeen": "2026-11-30T04:27:45+08:00"
+  },
+  {
+   "id": "4f5c49aeef",
+   "title": "Andrew Curran 爆料：「密码学事件审查组」要发的声明疑与 Anthropic 的格密码分析突破有关——MIT 闭门研讨会日程里「理解 Anthropic 成果」一栏已被删改，HN 热议",
+   "summary": "AI 观察者 Andrew Curran 在 X 发长帖（登上 HN）：11 月 17 日 MIT CSAIL 举办了仅限受邀者参加的「Lattice Frontier Workshop」，NIST 后量子标准专家在第一天参加了题为「负责任的（不）披露」的讨论，第二天中午的日程原本写着 30 分钟的「Understanding the Anthropic results」，现已改成「Discussion」。他指出，昨天上线的 21 人「密码学事件审查组（CIRG）」里，研讨会的 14 位学术组织者、主持人和讲者全部是创始成员；Anthropic 工程师 Steve Weis（9 月曾用 Claude 分解 896 位 RSA 测试密钥）是最早转发该网站的人之一；研讨会主持人 Vinod Vaikuntanathan 也发帖称「密码学的未来不能只寄望于现有假设能扛住 AI」。Curran 推测 Claude 在格密码或相关密码分析上取得了推进前沿的成果，但暂时还不能实际攻破已部署系统，声明最早可能周一发布。注意：这是基于公开线索的推测，Anthropic 和 CIRG 都还没有官方确认。信号：一旦证实，后量子密码迁移、加密敏捷性（crypto-agility）审计和密钥轮换工具的紧迫性会大幅上升。",
+   "links": [
+    "https://x.com/AndrewCurran_/status/2127127873802911864",
+    "https://news.ycombinator.com/item?id=50691466"
+   ],
+   "topic": "anthropic-lattice-cryptanalysis-cirg-speculation",
+   "firstSeen": "2026-11-30T04:59:05+08:00"
   }
  ],
- "lastChecked": "2026-11-30T04:27:45+08:00"
+ "lastChecked": "2026-11-30T04:59:05+08:00"
 }
