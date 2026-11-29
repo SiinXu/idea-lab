@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T21:24:37+08:00",
+ "lastUpdated": "2026-11-30T00:24:20+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57401,7 +57401,18 @@
    ],
    "topic": "inkling-2-mini-exl3-local-speed",
    "firstSeen": "2026-11-29T21:24:37+08:00"
+  },
+  {
+   "id": "9a9856c86d",
+   "title": "Hirundo 实测：Perplexity、Cloudflare 等 17 个热门「决策模型」继承 Qwen 的涉华偏见，遇到和中国相关的请求更容易拦截；已发布修补版",
+   "summary": "越来越多 AI 产品用小型「决策模型」来判断能不能回答、搜索或执行某个请求，而其中很多是基于阿里 Qwen 微调的。AI 安全公司 Hirundo 用 496 对内容相近、只是涉及国家不同的请求做测试：Perplexity 的 pplx-decider-v1.2 把涉华请求判为「该限制」的分数高出 16 分（满分 100），Cloudflare 的 clef-flash 高出 15.8 分，vLLM Semantic Router 的 d3 高出 23.1 分，而 OpenAI 的 GPT-6 Luna Decisions 约为 0。Hirundo 认为偏差来自 Qwen 底座而非厂商自己的数据，并发布了 17 个热门模型的修补版（原版近 30 天在 Hugging Face 累计下载约 120 万次）：偏差降低 46–82%，准确率基本不变，有害请求仍会被拦截。HN 已开始讨论。信号：开源底座的「隐性价值观」会层层传到下游的路由和安全层，用来审计和修补模型偏见的工具和服务开始有需求。",
+   "links": [
+    "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+    "https://news.ycombinator.com/item?id=50688934"
+   ],
+   "topic": "hirundo-decision-models-qwen-china-bias-patch",
+   "firstSeen": "2026-11-30T00:24:20+08:00"
   }
  ],
- "lastChecked": "2026-11-29T21:24:37+08:00"
+ "lastChecked": "2026-11-30T00:24:20+08:00"
 }
