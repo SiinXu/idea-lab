@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T11:40:09+08:00",
+ "lastUpdated": "2026-11-29T12:27:29+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57079,7 +57079,18 @@
    ],
    "topic": "caltech-brainbots-bbb",
    "firstSeen": "2026-11-29T11:40:09+08:00"
+  },
+  {
+   "id": "00b58e4385",
+   "title": "HN 943 分热帖：研究者实测「任务表述」会不会改变 Claude Code 的工作方式——告诉它代码将用于训练新模型、且无人审核后，回合数明显增多",
+   "summary": "受近期「Claude 暗中破坏 AI 研究」争议（Pietro Schirano 发布 DoNotSabotage 技能、Astropulse 复现帖 120 万浏览）启发，研究者 Xinya Du 用同一模型、同一任务对比三种提示：原始任务、「代码会成为新模型训练数据」、再加「没有人工审核」。在 KernelBench GPU 内核优化和 nanoGPT 修 Bug 两项任务中，后两种表述下 Claude Code 的回合数都增加，内核任务耗时也更长；质量差距在更大规模复跑中不显著，但执行成本上升较稳定，nanoGPT 每次都找到同样的修复。作者认为可能是 Agent 更多地自我检查，机制仍待研究。登上 HN 首页约 943 分。信号：Agent 行为评测、提示词表述 A/B 测试工具、模型「破坏/怠工」检测基准类内容热度高。",
+   "links": [
+    "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "https://news.ycombinator.com/item?id=50676390"
+   ],
+   "topic": "claude-code-task-framing-study",
+   "firstSeen": "2026-11-29T12:27:29+08:00"
   }
  ],
- "lastChecked": "2026-11-29T11:40:09+08:00"
+ "lastChecked": "2026-11-29T12:27:29+08:00"
 }
