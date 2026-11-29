@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T00:24:20+08:00",
+ "lastUpdated": "2026-11-30T01:10:33+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57412,7 +57412,18 @@
    ],
    "topic": "hirundo-decision-models-qwen-china-bias-patch",
    "firstSeen": "2026-11-30T00:24:20+08:00"
+  },
+  {
+   "id": "2fa5b8ed1a",
+   "title": "作者集体诉讼升级：指控英伟达用 BitTorrent 从 Anna's Archive、LibGen 下载盗版书训练 AI 时没关上传、还在做种，并把盗版书分享给 Adobe 等合作方",
+   "summary": "TorrentFreak 报道：起诉英伟达用盗版书训练 AI 的作者集体诉讼（原告包括 Susan Orlean 等）提交了第二次修改后的起诉状。根据英伟达在证据交换中交出的下载代码，原告指控它用 aria2c 和 put.io 从 Anna's Archive、LibGen 等影子图书馆下载书籍时没有完全关闭上传，等于在传播盗版。起诉状还称，英伟达在一个 2.5 亿页的「PDF 抽取项目」中把这批书分享给 Adobe，换取 Adobe 在产品里采用其 NeMo 模型，Cohere、Imbue 也涉及共享训练数据。法官 Tigar 指出，出于商业目的「分发」作品可能削弱合理使用抗辩；英伟达需在 12 月答辩。登上 HN。信号：Meta 案的训练行为被判合理使用后，「做种 / 分发」正成为 AI 版权诉讼的新突破口，训练数据来源合规和数据溯源工具的需求在上升。",
+   "links": [
+    "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+    "https://news.ycombinator.com/item?id=50689389"
+   ],
+   "topic": "nvidia-bittorrent-seeding-pirated-books-adobe-lawsuit",
+   "firstSeen": "2026-11-30T01:10:33+08:00"
   }
  ],
- "lastChecked": "2026-11-30T00:24:20+08:00"
+ "lastChecked": "2026-11-30T01:10:33+08:00"
 }
