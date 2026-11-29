@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T20:41:56+08:00",
+ "lastUpdated": "2026-11-29T20:57:11+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57359,7 +57359,27 @@
    ],
    "topic": "blue-rose-poll-world-without-work-ai",
    "firstSeen": "2026-11-29T20:41:56+08:00"
+  },
+  {
+   "id": "319c1a1713",
+   "title": "Antigravity CLI 1.5.17 被曝自定义智能体「4 倍吃配额」：同样的 token，`agy acp --agent` 消耗的 Gemini 周额度和 5 小时额度恰好是 1.5.16 的 4 倍，登上 HN",
+   "summary": "开发者在 google-antigravity/antigravity-cli 提交 issue #1890：升级到 1.5.17 后，用自定义智能体（--agent）跑 ACP 时每个 token 消耗的周额度和 5 小时额度是旧版的整整 4.00 倍，默认智能体则不变，发布说明里也没提到这个倍率；issue 已被标为回归 bug 并关闭，HN 约 126 分。叠加同期「接第三方编码智能体被封号」的风波，Antigravity 的配额和政策透明度正成为开发者吐槽焦点。信号：依赖订阅额度跑智能体的人需要自己做用量监控，「跨工具配额/成本看板」类小工具有需求。",
+   "links": [
+    "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+   ],
+   "topic": "antigravity-cli-acp-custom-agent-4x-quota",
+   "firstSeen": "2026-11-29T20:57:11+08:00"
+  },
+  {
+   "id": "21aab46584",
+   "title": "ETH Zurich（Torsten Hoefler 组）论文《FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have》：用低精度矩阵乘模拟 FP64，首次给出 FP6 方案，登上 HN",
+   "summary": "论文把 Ozaki scheme II 等用 INT8/FP8/FP4 模拟 FP64 矩阵乘的方法统一成一类，把方案选择变成最小化低精度 GEMM 次数的组合优化问题，并推导出整类方案的下界；结果给出首个 FP6 方案、比以往更少 GEMM 的 FP8 方案，以及经下界证明 GEMM 次数最少的 FP4 方案。HN 约 130 分。信号：AI GPU 越来越偏重低精度算力、FP64 被削弱，科学计算可以借这类模拟方法继续用 AI 芯片跑高精度计算。",
+   "links": [
+    "https://arxiv.org/abs/2609.37693"
+   ],
+   "topic": "eth-fp64-emulation-int8-fp4-fp6-ozaki",
+   "firstSeen": "2026-11-29T20:57:11+08:00"
   }
  ],
- "lastChecked": "2026-11-29T20:41:56+08:00"
+ "lastChecked": "2026-11-29T20:57:11+08:00"
 }
