@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T15:44:28+08:00",
+ "lastUpdated": "2026-11-29T16:16:15+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57224,7 +57224,28 @@
    ],
    "topic": "singularity-google-search-surge",
    "firstSeen": "2026-11-29T15:44:28+08:00"
+  },
+  {
+   "id": "a79342dba2",
+   "title": "Take-Two CEO Zelnick：《GTA VI》创作「零生成式 AI」，全靠手工打造，77 万曝光，和「外行 4 天用 Gemini 做出 GTA」形成鲜明对照",
+   "summary": "Take-Two Interactive CEO Strauss Zelnick 表示，11 月 19 日登陆 PS5 和 Xbox Series X|S 的《GTA VI》在创作内容上完全没用生成式 AI，走的是传统手工开发路线（快讯约 77.7 万曝光、1.6 万赞）。他说公司在其他环节会用 AI 工具提效，但伟大的游戏靠的是人的手艺。此前「不会写代码的人用 Gemini 4 Neon 4 天做出自己的 GTA VI」刷屏，两相对比后不少玩家讽刺 AI 速成版粗糙，把 Zelnick 的表态视为对仓促 AI 替代品的抵制。信号：「人工制作 / 无 AI」正在成为高端内容的卖点和品牌标签，AI 使用声明、内容溯源认证类工具有需求，游戏行业 AI 立场之争仍是流量话题。",
+   "links": [
+    "https://x.com/i/status/2126635463846855115"
+   ],
+   "topic": "gta6-zero-generative-ai-zelnick",
+   "firstSeen": "2026-11-29T16:16:15+08:00"
+  },
+  {
+   "id": "a9fb2e47f5",
+   "title": "朝鲜上线自研 AI 聊天机器人「智慧之泉（Fountain of Wisdom）」：金日成综合大学参与研发，内置分类器屏蔽政治问题",
+   "summary": "朝鲜推出 ChatGPT 风格的 AI 聊天机器人「Fountain of Wisdom（智慧之泉）」，由金日成综合大学研究人员和本地软件公司开发，支持朝鲜语和英语的科技问答与翻译。系统内置分类器，过滤社会政治类或「不文明」提问，并警告用户自行承担滥用责任（快讯约 3.8 万曝光）。分析人士怀疑它底层跑的是美国或中国的开源权重模型。网友玩梗建议改名「Kimputer」，调侃它会把敏感提问直接报给当局。信号：开源权重模型让各国都能低成本做「主权 AI」，内容审查与模型出口管控的话题持续升温。",
+   "links": [
+    "https://x.com/i/status/2126938963696820444",
+    "https://x.com/i/status/2126939883382133221"
+   ],
+   "topic": "north-korea-fountain-of-wisdom-chatbot",
+   "firstSeen": "2026-11-29T16:16:15+08:00"
   }
  ],
- "lastChecked": "2026-11-29T15:44:28+08:00"
+ "lastChecked": "2026-11-29T16:16:15+08:00"
 }
