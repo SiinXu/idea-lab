@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T06:23:13+08:00",
+ "lastUpdated": "2026-11-30T07:14:44+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57532,7 +57532,18 @@
    ],
    "topic": "tegmark-anthropic-overthrow-claim",
    "firstSeen": "2026-11-30T06:23:13+08:00"
+  },
+  {
+   "id": "8f5bc50ea2",
+   "title": "HN 热帖：ICE 大幅增加用 Flock 车牌识别摄像头抓捕移民——Flock 自称「没和国土安全部签合同」，但联邦探员让地方警察代查，搜查理由填「hehehe」「LOL」也能过",
+   "summary": "Futurism 援引《大西洋月刊》报道（登上 HN）：美国移民与海关执法局（ICE）正越来越多地借助 Flock Safety 的 AI 车牌识别（ALPR）网络追踪移民，该网络已在全美布设超过 10 万个摄像头。ACLU 高级政策顾问 Chad Marlow 说，ICE 的「侧门」做法很简单：请州和地方警察代为查询，已累计进行数千次检索；系统里号称会拦截「immigration」等搜索词的保护形同虚设，有人在「调查原因」一栏只填「investigation」「hehehe」或「LOL」也能查。Flock 发言人则强调公司是「唯一没有和国土安全部签合同的主要车牌识别供应商」。约三十多位国会议员 10 月底已联名致信 ICE，批评这种无司法授权、无合同约束、不透明的监控。信号：继多地政府停用 Flock、EFF/ACLU 要求查询须先拿搜查令之后，ALPR 监控的合规与审计问题持续升温，查询审计、隐私合规类工具和地方数据治理有需求。",
+   "links": [
+    "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops",
+    "https://news.ycombinator.com/item?id=50692780"
+   ],
+   "topic": "ice-flock-alpr-proxy-lookups",
+   "firstSeen": "2026-11-30T07:14:44+08:00"
   }
  ],
- "lastChecked": "2026-11-30T06:23:13+08:00"
+ "lastChecked": "2026-11-30T07:14:44+08:00"
 }
