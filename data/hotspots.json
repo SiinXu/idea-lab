@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T16:44:42+08:00",
+ "lastUpdated": "2026-11-29T17:16:15+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57267,7 +57267,17 @@
    ],
    "topic": "jsbarretto-understanding-whats-going-on",
    "firstSeen": "2026-11-29T16:44:42+08:00"
+  },
+  {
+   "id": "a081f58929",
+   "title": "AI 音乐项目 MEOMURU 拿下 SBS《人气歌谣》一位：韩国音乐节目史上首个夺冠的 AI 音乐项目，以 4997 分险胜 TXT 和 ILLIT",
+   "summary": "由 Glorywave 推出的 AI 音乐项目 MEOMURU（머무르）凭《The Adult I Dreamed Of》在 SBS《人气歌谣》拿到首个音乐节目一位，成为韩国音乐节目史上第一个夺冠的 AI 音乐项目（官宣帖约 32 万曝光、2300+ 引用）。这首歌歌词由人写，旋律、人声和编曲由 AI 生成，此前曾登顶 Melon Top 100；本次以 4997 分超过 TXT《Angel Bite》（4720）和 ILLIT（4834）。TXT 粉丝动员 3 万多张实时投票，并质疑广播分项计分前后不一（上周 0 分、本周 113 分），有人刷「支持真人歌手」标签，也有人视为进步。信号：AI 歌手正式进入主流音乐排行榜和颁奖体系，AI 音乐制作、虚拟歌手运营与「AI 内容标注 / 公平计分」规则成为行业话题。",
+   "links": [
+    "https://x.com/i/status/2126943850027798608"
+   ],
+   "topic": "meomuru-ai-music-inkigayo-win",
+   "firstSeen": "2026-11-29T17:16:15+08:00"
   }
  ],
- "lastChecked": "2026-11-29T16:44:42+08:00"
+ "lastChecked": "2026-11-29T17:16:15+08:00"
 }
