@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T17:45:16+08:00",
+ "lastUpdated": "2026-11-29T19:01:05+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57311,7 +57311,19 @@
    ],
    "topic": "chatgpt-summary-vs-reading-aristotle-debate",
    "firstSeen": "2026-11-29T17:45:16+08:00"
+  },
+  {
+   "id": "1e5780d270",
+   "title": "Forter 数据：网络周（Cyber Week）Grok Bot 占 AI 智能体订单约 20%，首次超过 ChatGPT（18%），马斯克转发称「Cool」，56 万曝光",
+   "summary": "一条引用风控公司 Forter 数据的帖子称，2026 年网络周迄今，Grok Bot 处理了约 20% 的 AI 智能体自主下单，客单价约 281 美元；ChatGPT 占 18%，客单价约 241 美元；Meta 的数据因接入自家购物系统被排除。帖子 22 万曝光，马斯克转发并配文「Cool」（56 万曝光），同时发帖「把最难的活交给 Grok Bot，就像雇了个优秀员工」（62 万曝光）。信号：智能体购物从尝鲜走向规模化，商家需要为「Agent 买家」优化商品数据、结账和风控，「智能体友好型店铺」检查与改造工具有机会。",
+   "links": [
+    "https://x.com/i/status/2126876837020368972",
+    "https://x.com/i/status/2126963783973077475",
+    "https://x.com/i/status/2126964230603612423"
+   ],
+   "topic": "forter-cyber-week-grok-bot-20pct-agent-orders",
+   "firstSeen": "2026-11-29T19:01:05+08:00"
   }
  ],
- "lastChecked": "2026-11-29T17:45:16+08:00"
+ "lastChecked": "2026-11-29T19:01:05+08:00"
 }
