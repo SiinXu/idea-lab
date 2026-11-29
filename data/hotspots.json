@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T10:02:08+08:00",
+ "lastUpdated": "2026-11-29T10:10:40+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -56980,7 +56980,19 @@
    ],
    "topic": "delusional-prompts-ambitious-agents",
    "firstSeen": "2026-11-29T10:02:08+08:00"
+  },
+  {
+   "id": "cf4c008912",
+   "title": "Stripe 数据：黑五创下 AI 智能体购物新纪录——Link 智能体交易额比此前单日纪录高 36%，三分之一买家是第一次用 Agent 下单",
+   "summary": "经济学家 Ernie Tedeschi 发布 Stripe 新数据（约 7.8 万曝光）：黑色星期五，Stripe Link 上的智能体交易额比此前单日纪录高 36%，比前一个周五高 95%，零售占比是 10 月平均水平的两倍。a16z 的 Justine Moore（@venturetwins）补充：智能体消费比 9 月涨了近 100 倍，通过 Agent 购物的人里有三分之一是首次尝试；Stripe 联创 John Collison 也转发了这组数据。信号：Agentic Commerce 正从概念进入节日大促主流，面向商家的「Agent 可读」商品目录、智能体结账接入、Agent 流量分析与优化（AEO）都是近期可做的产品方向。",
+   "links": [
+    "https://x.com/i/status/2126761033972727947",
+    "https://x.com/i/status/2126769979509149838",
+    "https://x.com/i/status/2126786580727889989"
+   ],
+   "topic": "stripe-black-friday-agentic-commerce-record",
+   "firstSeen": "2026-11-29T10:10:40+08:00"
   }
  ],
- "lastChecked": "2026-11-29T10:03:19+08:00"
+ "lastChecked": "2026-11-29T10:10:40+08:00"
 }
