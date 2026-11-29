@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T17:29:59+08:00",
+ "lastUpdated": "2026-11-29T17:45:16+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57288,7 +57288,30 @@
    ],
    "topic": "rocket-new-shutdown-arr-discrepancy",
    "firstSeen": "2026-11-29T17:29:59+08:00"
+  },
+  {
+   "id": "4c8ef024d6",
+   "title": "《华尔街日报》：Newsletter 行业增长放缓，Substack 与 beehiiv 过去一年都曾探讨出售；Morning Brew 联合创始人称「AI 收件箱」是史上最大威胁",
+   "summary": "《华尔街日报》报道，邮件打开后的点击率从 2025 年初的 6.5% 以上降到约 4.5%，Substack 增长放缓并有高管离职，beehiiv 未达营收目标，两家平台过去一年都曾探索出售。X 上相关帖约 8 万曝光；Morning Brew 联合创始人表示，从 2015 年起听了无数次「Newsletter 已死」都不担心，但这次不同——能自动摘要、分拣的 AI 收件箱会让读者花更少时间看邮件；另有数据称 Substack 全站付费订阅数下滑。信号：靠打开率变现的 Newsletter 模式承压，「为 AI 收件箱/摘要优化的内容」、多渠道分发和自有社区工具可能成为新机会。",
+   "links": [
+    "https://x.com/i/status/2126858566946738483",
+    "https://x.com/i/status/2126839681962721322",
+    "https://x.com/i/status/2126888955669004489"
+   ],
+   "topic": "wsj-newsletter-slowdown-substack-beehiiv-sale",
+   "firstSeen": "2026-11-29T17:45:16+08:00"
+  },
+  {
+   "id": "04d666731a",
+   "title": "「10 分钟让 ChatGPT 总结亚里士多德 + 3 小时思考，胜过读 3 小时原著」爆帖 123 万曝光，引发 AI 时代「还要不要读原著」大论战",
+   "summary": "一条帖子称：学生 A 花 3 小时读亚里士多德，学生 B 花 10 分钟让 ChatGPT 总结论点、再花 2 小时 50 分钟思考，B 学到的远多于 A。帖子约 123 万曝光、1100 多条回复、600 多条引用。哲学家 Jennifer A. Frey 等人强烈反驳，认为阅读本身就是训练思考；也有人指出文学和文化类书籍的意义在于「改变读者」，无法靠摘要获得。信号：AI 摘要与深度阅读之争进入大众讨论，「带苏格拉底式追问的 AI 伴读」「原文+摘要对照阅读」类产品有话题度。",
+   "links": [
+    "https://x.com/i/status/2126764055331258837",
+    "https://x.com/i/status/2126832488035348895"
+   ],
+   "topic": "chatgpt-summary-vs-reading-aristotle-debate",
+   "firstSeen": "2026-11-29T17:45:16+08:00"
   }
  ],
- "lastChecked": "2026-11-29T17:29:59+08:00"
+ "lastChecked": "2026-11-29T17:45:16+08:00"
 }
