@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T01:42:44+08:00",
+ "lastUpdated": "2026-11-30T02:16:37+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57434,7 +57434,18 @@
    ],
    "topic": "trojanmaxxing-vlm-backdoor-weight-space-programming",
    "firstSeen": "2026-11-30T01:42:44+08:00"
+  },
+  {
+   "id": "1f2f32cb93",
+   "title": "安全研究员 Jeremiah Fowler 发现公开裸奔的数据库：近 20 亿条凭证明文暴露，含密码、Cookie、会话令牌和设备信息，疑来自窃密木马黑市",
+   "summary": "研究员 Jeremiah Fowler 与 ExpressVPN 披露：一个既无密码保护也未加密的公开数据库里存有约 20 亿条凭证，分布在 8471 个文件夹中，全部是明文，包括邮箱、用户名、密码，还有浏览器保存的密码、Cookie、会话令牌和设备信息。约 40 万份文件来自更高级的窃密木马，每个受害者单独一个文件夹（含剪贴板、进程、暴力破解记录等），还出现了数千个暗网 .onion 站点的账号密码。数据量是他今年早些时候披露的 1.49 亿条泄露的 13 倍以上，归属方不明，疑为地下凭证交易市场或研究数据集。登上 HN。信号：会话令牌和 Cookie 泄露可以绕过「只改密码」式的补救，令牌失效、设备绑定、Passkey 迁移和泄露监测服务的需求会进一步上升。",
+   "links": [
+    "https://www.expressvpn.com/research/2billion-credentials-exposed",
+    "https://news.ycombinator.com/item?id=50690043"
+   ],
+   "topic": "fowler-2-billion-credentials-infostealer-db-exposed",
+   "firstSeen": "2026-11-30T02:16:37+08:00"
   }
  ],
- "lastChecked": "2026-11-30T01:42:44+08:00"
+ "lastChecked": "2026-11-30T02:16:37+08:00"
 }
