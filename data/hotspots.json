@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T14:10:18+08:00",
+ "lastUpdated": "2026-11-29T14:40:56+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57135,7 +57135,40 @@
    ],
    "topic": "x-videos-for-you-carousel",
    "firstSeen": "2026-11-29T14:10:18+08:00"
+  },
+  {
+   "id": "32e17a2933",
+   "title": "菲尔兹奖得主 James Maynard 评 AI 版黎曼猜想证明：里面藏着「宝贝」，包括一个比 Deligne 更简单、更具体的韦伊猜想证明",
+   "summary": "2022 年菲尔兹奖得主 James Maynard 谈 Anthropic 数学家 Alpöge 用 Claude 生成、已获 Lean 独立核验的黎曼猜想形式化证明：他认为证明中有不少「宝贝」，其中包括一个比 Pierre Deligne 原证更简单、更具体的韦伊猜想证明，仅凭这一点就已非同寻常（法语转述帖约 41 万曝光、4600+ 赞）。他倾向于认为证明是对的，但真正读懂需要大量功夫；质疑者仍强调目前只是一个 Lean 库，缺少人类可读的论文，并担心可能用到未署名的未发表研究。预测市场随之上调「AI 在 2026 年解决黎曼猜想」的概率。信号：顶级数学家开始为 AI 证明背书，AI 辅助数学、形式化验证（Lean/Mathlib）与「把机器证明翻译成人类可读讲解」的工具和内容有需求。",
+   "links": [
+    "https://x.com/i/status/2126471601936113859",
+    "https://x.com/i/status/2126616263480996163"
+   ],
+   "topic": "maynard-riemann-ai-proof-weil",
+   "firstSeen": "2026-11-29T14:40:56+08:00"
+  },
+  {
+   "id": "f88c18d791",
+   "title": "孟菲斯医院「机器人护士」视频刷屏：探视者直呼「未来太疯狂」，其实是让远程护士做入院、出院和宣教的远程呈现机器人",
+   "summary": "一段在田纳西州孟菲斯 Baptist Memorial 医院拍到的视频在 X 上走红（单帖约 15.6 万曝光、1100+ 赞、近 200 条回复）：探视者第一次撞见「机器人护士」，感叹「未来太疯狂」。实际上这是该院运行多年的远程呈现机器人，让远程护士负责入院、出院和患者宣教等工作，把床边护士腾出来做需要动手的护理，以缓解人手短缺。网友一边称赞效率、尤其适合偏远地区，一边坚持认为艰难时刻没有什么能替代人的手。信号：医护缺人推动「远程护士 + 机器人」模式，虚拟护理排班、远程问诊与患者宣教的 AI 工具有市场。",
+   "links": [
+    "https://x.com/i/status/2126826325646475318",
+    "https://x.com/i/status/2126798354889724314"
+   ],
+   "topic": "memphis-robot-nurse-telepresence",
+   "firstSeen": "2026-11-29T14:40:56+08:00"
+  },
+  {
+   "id": "f36e9dd68c",
+   "title": "超过一半 WordPress 网站明年 1 月将跑在停止支持的 PHP 上：31% 已经过期，PHP 8.2 将于 12 月 31 日停更，登上 HN",
+   "summary": "开发者 Adam Greenough 根据 WordPress.org 统计写长文《The Elephant in the Server Room》：31% 的 WordPress 站点运行的 PHP 版本已不再获得官方修复，等 PHP 8.2 在 12 月 31 日结束支持后，这一比例将升到 53%；仍有 14% 停留在 2022 年就已停更的 PHP 7.4。大量老版本只靠 Linux 发行版、付费支持服务和主机商在背后打补丁，10 月的 PHP2Shell 事件就暴露了这种依赖；WooCommerce、Contact Form 7 等插件也已开始放弃旧 PHP。信号：海量 WordPress 站点面临升级压力，PHP 升级检测、托管迁移、兼容性扫描和代运维服务有现成需求。",
+   "links": [
+    "https://adamgreenough.net/blog/wordpress-php-versions/",
+    "https://news.ycombinator.com/item?id=50683972"
+   ],
+   "topic": "wordpress-php-eol-half",
+   "firstSeen": "2026-11-29T14:40:56+08:00"
   }
  ],
- "lastChecked": "2026-11-29T14:10:18+08:00"
+ "lastChecked": "2026-11-29T14:40:56+08:00"
 }
