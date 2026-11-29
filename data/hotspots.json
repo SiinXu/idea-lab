@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T03:55:46+08:00",
+ "lastUpdated": "2026-11-30T04:27:45+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57477,7 +57477,18 @@
    ],
    "topic": "sweeney-ai-enshittification-speedrun",
    "firstSeen": "2026-11-30T03:55:46+08:00"
+  },
+  {
+   "id": "00d9fb80f8",
+   "title": "HN 热帖：四起美国联邦案件拼出英伟达芯片走私中国的「标准路线」——空壳公司买货、伪造最终用户、经马来西亚/泰国等东南亚港口转运，涉案约 9.74 亿美元",
+   "summary": "AI Lately 梳理了过去一年美国司法部的四起出口管制案件（登上 HN）：自 2025 年 11 月以来已有 11 人被起诉，涉及约 9.74 亿美元被转运的英伟达芯片和服务器。作案手法高度一致：先用名字听起来合法的空壳公司买芯片，再在文件上写一个根本不收货的买家，最后由东南亚中间商经马来西亚、泰国等地转运到中国。案例包括：坦帕一家伪装成房产中介的 Janford Realtor（400 片 A100，另有 50 片 H200 被截获）；德州 Hao Global 把 H100/H200 标成「适配模块」出口，约 1.6 亿美元；Supermicro 相关人员向东南亚中转商卖出 25 亿美元服务器，其中约 5.1 亿美元含 B200/H200 的硬件流入中国；洛杉矶 Earthmade Computer 经吉隆坡转运，约 3 亿美元。已有两人认罪。信号：芯片出口管制执法在加速，东南亚数据中心和服务器转售商面临更严的 KYC 和最终用户审查，合规筛查、供应链溯源类工具需求上升。",
+   "links": [
+    "https://ailately.com/articles/chip-smuggling-route-to-china",
+    "https://news.ycombinator.com/item?id=50690625"
+   ],
+   "topic": "nvidia-chip-smuggling-four-federal-cases-974m",
+   "firstSeen": "2026-11-30T04:27:45+08:00"
   }
  ],
- "lastChecked": "2026-11-30T03:55:46+08:00"
+ "lastChecked": "2026-11-30T04:27:45+08:00"
 }
