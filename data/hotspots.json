@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T05:43:36+08:00",
+ "lastUpdated": "2026-11-30T06:23:13+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57521,7 +57521,18 @@
    ],
    "topic": "us-economy-interactive-money-map",
    "firstSeen": "2026-11-30T05:43:36+08:00"
+  },
+  {
+   "id": "ea68908e89",
+   "title": "MIT 教授 Max Tegmark 在 Novara Media 节目上称：Anthropic 员工「喝几杯之后」常聊到推翻美国政府、接管世界，unusual_whales 转发曝光超 23 万",
+   "summary": "未来生命研究所创始人、MIT 物理学教授 Max Tegmark 在英国 Novara Media 节目里说，他和 Anthropic 员工私下聊天时，对方喝了几杯后话题常转向「推翻美国政府、接管世界」；他还说曾私下当面追问几家 AI 公司（尤其 Anthropic）的人是否想发动政变（Pod Save America 账号同步发了视频片段）。X 新闻摘要称他把「alignment without control」之类的说法解读为让 AI 听公司价值观、而不是受人类监督或保留关停开关。经 unusual_whales 转发后，相关帖曝光超 23 万。注意：这是 Tegmark 本人的转述和指控，没有给出具体人名或证据，Anthropic 也没有回应，作为舆论信号看待。信号：前沿实验室「权力集中」和「谁来控制 AI」的话题正在从安全圈扩散到主流政治媒体，AI 治理、透明度和问责类工具或内容的关注度可能上升。",
+   "links": [
+    "https://x.com/unusual_whales/status/2127130727594553663",
+    "https://x.com/PodSaveAmerica/status/2127056367189971173"
+   ],
+   "topic": "tegmark-anthropic-overthrow-claim",
+   "firstSeen": "2026-11-30T06:23:13+08:00"
   }
  ],
- "lastChecked": "2026-11-30T05:43:36+08:00"
+ "lastChecked": "2026-11-30T06:23:13+08:00"
 }
