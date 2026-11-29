@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T20:57:11+08:00",
+ "lastUpdated": "2026-11-29T21:24:37+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57379,7 +57379,29 @@
    ],
    "topic": "eth-fp64-emulation-int8-fp4-fp6-ozaki",
    "firstSeen": "2026-11-29T20:57:11+08:00"
+  },
+  {
+   "id": "55393c704c",
+   "title": "Antigravity CLI 1.5.20 上线「储存式额度重置（banked resets）」：剩余额度低于约 20% 时可手动一键回满到 100%，且不影响每周固定重置周期",
+   "summary": "多位开发者晒出 Antigravity CLI v1.5.19–1.5.20 新功能：在 /usage 面板里可以使用「储存的重置次数」，当剩余额度降到约 20% 以下时手动把 Gemini 额度补满到 100%，原本的每周重置时间不变。两条帖子分别约 16.6 万和 6.3 万曝光、各 1000+ 赞。同期还有「自定义智能体 4 倍吃配额」的 bug 和接第三方智能体封号风波。信号：谷歌在用灵活额度争夺重度编码用户，「额度」本身正在变成 AI 编码订阅的核心卖点，帮用户管理多家订阅额度、提醒何时用重置的工具有机会。",
+   "links": [
+    "https://x.com/i/status/2126880173517648002",
+    "https://x.com/i/status/2126884642397868448"
+   ],
+   "topic": "antigravity-cli-banked-quota-resets",
+   "firstSeen": "2026-11-29T21:24:37+08:00"
+  },
+  {
+   "id": "bef4026603",
+   "title": "Thinking Machines 开源模型 Inkling-2-Mini 本地跑出新速度：EXL3 版本全包仅 10.1GB，M5 Ultra Mac Studio 单路 259 tok/s、8 路 692 tok/s",
+   "summary": "Thinking Machines Lab 的 26B「循环 MoE」开源模型 Inkling-2-Mini 迎来本地部署优化：ExLlamaV3 作者 turboderp 发布官方 EXL3 量化（2.10–5.10 bpw），同等显存下质量保留优于 GGUF；社区发布的 10.1GB 版本（含 DFlash2 草稿模型）在 64 核 M5 Ultra 上写代码解码 259–692 tok/s、冷启动预填充约 6000 tok/s，top-1 一致率 92.58%；mlx-community 也放出 17.7GB 的 OptiQ-4bit 版本。相关帖约 1.9 万曝光。信号：中等体量开源推理模型在消费级 Mac 上已达到「比云端还快」的速度，本地私有化编码助手、离线智能体产品的门槛继续降低。",
+   "links": [
+    "https://x.com/i/status/2126950352880816144",
+    "https://x.com/i/status/2126945423181201845"
+   ],
+   "topic": "inkling-2-mini-exl3-local-speed",
+   "firstSeen": "2026-11-29T21:24:37+08:00"
   }
  ],
- "lastChecked": "2026-11-29T20:57:11+08:00"
+ "lastChecked": "2026-11-29T21:24:37+08:00"
 }
