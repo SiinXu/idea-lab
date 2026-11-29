@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T08:16:49+08:00",
+ "lastUpdated": "2026-11-29T08:43:27+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -56892,7 +56892,29 @@
    ],
    "topic": "left-to-solve-1300-problems-two-days",
    "firstSeen": "2026-11-29T08:16:49+08:00"
+  },
+  {
+   "id": "f8c6a8f10f",
+   "title": "AWS CTO Werner Vogels 发布「2027 年及以后的技术预测」：计算回归生物、系统自我防御、主权成为非功能性需求",
+   "summary": "Vogels 年度预测长文（约 4000 词）今日登上 HN：五大判断——①受大脑启发的计算与活体神经元芯片（Cortical Labs 用 20 万神经元玩 Doom）；②每个系统都要自带防御，应对 AI 驱动的攻击；③数据/算力「主权」成为与性能、可用性并列的架构要求；④科学家与 AI Agent 协作加速新药与疗法发现；⑤脑机接口让「思维可读」。信号：主权云/合规部署、AI 安全自防御、科研 Agent 工具与神经技术是 2027 年企业与创业的关注方向，适合做趋势解读与选题。",
+   "links": [
+    "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+    "https://news.ycombinator.com/item?id=50681878"
+   ],
+   "topic": "vogels-tech-predictions-2027",
+   "firstSeen": "2026-11-29T08:43:27+08:00"
+  },
+  {
+   "id": "8082cea815",
+   "title": "Show HN：Peat——Neon 开源 Serverless Postgres 的社区分支，跟进 PostgreSQL 18/19 并附带 Kubernetes Operator",
+   "summary": "在 Neon 被 Databricks 收购后，开发者推出独立分支 Peat（声明与 Neon/Databricks 无关），保留存算分离的 Serverless Postgres 架构，升级到最新 PostgreSQL 18 和 19，并提供 K8s Operator 便于自托管。项目刚发布、关注度起步中。信号：大厂收购开源基础设施后，社区分叉与「可自托管替代品」持续出现，自托管 Serverless 数据库、迁移工具与托管服务有机会。",
+   "links": [
+    "https://github.com/Zabaca/peat",
+    "https://news.ycombinator.com/item?id=50682897"
+   ],
+   "topic": "peat-neon-fork-postgres19",
+   "firstSeen": "2026-11-29T08:43:27+08:00"
   }
  ],
- "lastChecked": "2026-11-29T08:16:49+08:00"
+ "lastChecked": "2026-11-29T08:43:27+08:00"
 }
