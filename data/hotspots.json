@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T19:55:06+08:00",
+ "lastUpdated": "2026-11-29T20:41:56+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57347,7 +57347,19 @@
    ],
    "topic": "deepmind-kavukcuoglu-ft-rsi-gemini-leap",
    "firstSeen": "2026-11-29T19:55:06+08:00"
+  },
+  {
+   "id": "f1eeecd565",
+   "title": "Blue Rose Research 民调：65% 美国人反对「无需工作的 AI 世界」，67% 对 AI 主导的未来持负面看法，近 58% 愿意叫停 AI 进展",
+   "summary": "Blue Rose Research 于 11 月 19–20 日对约 2200 名美国成年人做网络民调：65% 反对没有工作的世界、仅 20% 欢迎；67% 负面看待 AI 运转的未来，72% 反对给 AI 法律权利，近 58% 表示如果可以会停止 AI 进展；唯一明显例外是教育，有孩子的家长更认可 AI 对教育有益。X 上随之热议「AI 抢走所有工作后谁来付订阅费」。信号：公众对 AI 的抵触正在变成政治议题，面向大众的 AI 产品更要讲清「帮你保住/升级工作」而不是「替代你」，AI+教育是少数民意正面的切入口。",
+   "links": [
+    "https://bharatramamurti.substack.com/p/how-americans-feel-about-a-world",
+    "https://www.writingruxandrabio.com/p/building-an-unpopular-world",
+    "https://x.com/i/status/2126938870726222226"
+   ],
+   "topic": "blue-rose-poll-world-without-work-ai",
+   "firstSeen": "2026-11-29T20:41:56+08:00"
   }
  ],
- "lastChecked": "2026-11-29T19:55:06+08:00"
+ "lastChecked": "2026-11-29T20:41:56+08:00"
 }
