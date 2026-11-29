@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T19:01:05+08:00",
+ "lastUpdated": "2026-11-29T19:55:06+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57323,7 +57323,31 @@
    ],
    "topic": "forter-cyber-week-grok-bot-20pct-agent-orders",
    "firstSeen": "2026-11-29T19:01:05+08:00"
+  },
+  {
+   "id": "585e91bbbd",
+   "title": "密码学界成立「密码学事件审查组（CIRG）」：Dan Boneh、Matthew Green 等 21 位顶尖密码学家加入，称将就「近期密码分析进展」发表声明，登上 HN",
+   "summary": "新网站 cirg.org 上线，自我介绍是「一群帮助审查和应对密码分析突破的密码学家」，职责包括建议如何披露算法被攻破、如何通知受影响方，以及规划密码学韧性。成员有斯坦福 Dan Boneh、约翰·霍普金斯 Matthew Green、MIT Yael Tauman Kalai、Vinod Vaikuntanathan、Ryan Williams、IBM Vadim Lyubashevsky、密歇根 Chris Peikert 等 21 人，页面显示「声明即将发布」。X 上公布帖约 13 万曝光，有人提醒关注其对「近期密码学进展」的声明；该站也上了 HN。信号：业界在为可能的密码学突破（或 AI 辅助的密码分析）做应急准备，后量子迁移、加密资产清点（crypto inventory）和密钥轮换工具可能迎来需求。",
+   "links": [
+    "https://cirg.org/",
+    "https://x.com/i/status/2126956656768799014",
+    "https://x.com/i/status/2126930542960455867",
+    "https://news.ycombinator.com/item?id=50683945"
+   ],
+   "topic": "cryptography-incident-review-group-cirg-launch",
+   "firstSeen": "2026-11-29T19:55:06+08:00"
+  },
+  {
+   "id": "8ad9d30bfd",
+   "title": "DeepMind 掌门 Koray Kavukcuoglu 接受《金融时报》采访：Gemini 近期能力跃升和发版提速都来自「递归自我改进」",
+   "summary": "据《金融时报》报道，今年 8 月接替 Hassabis 执掌 Google DeepMind 的 Koray Kavukcuoglu 表示，Gemini 最近的能力跳升、以及谷歌更快的模型发布节奏，都来自递归自我改进（让 AI 参与改进 AI 本身）的进展。相关转发帖分别约 5.3 万和 2.4 万曝光。此前他曾表示 AI 智能体已自主掌控部分算力为下一代 Gemini 跑实验。信号：头部实验室开始公开把「AI 造 AI」当作提速来源，模型迭代周期可能继续缩短，依赖单一模型的应用需要做好快速切换和评测。",
+   "links": [
+    "https://x.com/i/status/2126923765707575657",
+    "https://x.com/i/status/2126950032339578938"
+   ],
+   "topic": "deepmind-kavukcuoglu-ft-rsi-gemini-leap",
+   "firstSeen": "2026-11-29T19:55:06+08:00"
   }
  ],
- "lastChecked": "2026-11-29T19:01:05+08:00"
+ "lastChecked": "2026-11-29T19:55:06+08:00"
 }
