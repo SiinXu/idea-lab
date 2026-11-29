@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T03:15:24+08:00",
+ "lastUpdated": "2026-11-30T03:55:46+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57467,7 +57467,17 @@
    ],
    "topic": "magic-pages-eur1-email-nis2",
    "firstSeen": "2026-11-30T03:15:24+08:00"
+  },
+  {
+   "id": "94b4a48bad",
+   "title": "Tim Sweeney：AI 公司正在「极速劣化」（enshittification）——反竞争、监管俘获、媒体买量样样来，但 AI 市场竞争激烈，开发者用脚投票就能逼它们几天内改正",
+   "summary": "Epic Games CEO Tim Sweeney 在 X 发帖（约 27 万曝光、1700+ 赞）：AI 公司正在「速通」平台劣化，包括强加反竞争政策、试图通过监管俘获形成事实卡特尔、给媒体「买好评」，以及 bug 和政治上的反噬。他认为这和智能手机双寡头不同：苹果、谷歌的坏做法延续了 18 年，而 AI 市场高度竞争，有 SpaceXAI、Meta 和中国模型实验室等多家独立玩家，就算想勾结也难。他呼吁开发者保持警惕、大声发声，并点名「Anthropic 削弱模型（nerfing）」和「谷歌封号地狱」是很好的检验案例：只要开发者迅速迁走，公司就会被迫在几天内纠正。信号：开发者对单一模型厂商的信任在下降，多模型路由、可迁移的智能体框架、模型能力回归监测（检测降智）等工具需求上升。",
+   "links": [
+    "https://x.com/TimSweeneyEpic/status/2127109161745895732"
+   ],
+   "topic": "sweeney-ai-enshittification-speedrun",
+   "firstSeen": "2026-11-30T03:55:46+08:00"
   }
  ],
- "lastChecked": "2026-11-30T03:15:24+08:00"
+ "lastChecked": "2026-11-30T03:55:46+08:00"
 }
