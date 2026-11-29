@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T12:27:29+08:00",
+ "lastUpdated": "2026-11-29T13:59:49+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57090,7 +57090,30 @@
    ],
    "topic": "claude-code-task-framing-study",
    "firstSeen": "2026-11-29T12:27:29+08:00"
+  },
+  {
+   "id": "68cd67dfb6",
+   "title": "三星将在 CES 2027 发布首款自研人形机器人「HR（Human Reference）」：搭载英伟达 Jetson Thor，2027 下半年进自家工厂实测",
+   "summary": "据路透及韩媒报道，三星电子已向董事会演示其首款自研人形机器人 HR（Human Reference），计划在 CES 2027 拉斯维加斯展上亮相。该机器人面向制造与物流场景，采用英伟达 Jetson Thor 芯片，灵巧手借用了 Galaxy 折叠屏铰链技术；2027 年下半年将在三星电子制造和物流基地做现场试验，并计划在 2027 年底前启动量产前期开发、建立试产线，首批部署在自家工厂。信号：消费电子巨头集体入场人形机器人，CES 2027 人形机器人看点汇总、厂商对比与供应链（芯片/电池/灵巧手）追踪类内容有流量。",
+   "links": [
+    "https://x.com/i/status/2126886414449102995",
+    "https://reut.rs/4jka5FJ",
+    "https://x.com/i/status/2126871221103133124"
+   ],
+   "topic": "samsung-hr-humanoid-ces-2027",
+   "firstSeen": "2026-11-29T13:59:49+08:00"
+  },
+  {
+   "id": "0bbf10d275",
+   "title": "「GTA 免下载直接在浏览器里玩」刷屏：开发者用 WebGPU 把《GTA：罪恶都市》移植到网页，34 万曝光，不少帖子误称是 GTA VI",
+   "summary": "X 上疯传一个可直接在浏览器打开游玩的 GTA 网页移植版（帖子约 34 万曝光、2200+ 赞、近 2000 收藏），宣传语是「不用下载、不用 PC，打开链接就能玩，WebGPU 在替 Rockstar 干活」。据 X 新闻汇总，这是开发者 @bakdotdev 用 WebGPU 做的《GTA：罪恶都市》浏览器移植，支持键盘和手柄；不少帖子误称是 GTA VI，网友也在猜测 Rockstar 是否会发 DMCA 下架。与此同时 GTA VI 主机版刚上市，玩家正借泄露的 Xbox 构建版做非官方 PC 移植，Take-Two 正在严厉打击。信号：WebGPU 让重度 3D 游戏跑进浏览器，网页游戏移植、WebGPU 教程和性能实测类内容关注度高，但版权风险大。",
+   "links": [
+    "https://x.com/i/status/2126801611448266945",
+    "https://x.com/i/status/2126891161600270714"
+   ],
+   "topic": "gta-vice-city-webgpu-browser-port",
+   "firstSeen": "2026-11-29T13:59:49+08:00"
   }
  ],
- "lastChecked": "2026-11-29T12:27:29+08:00"
+ "lastChecked": "2026-11-29T13:59:49+08:00"
 }
