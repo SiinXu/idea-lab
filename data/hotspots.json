@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T01:10:33+08:00",
+ "lastUpdated": "2026-11-30T01:42:44+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57423,7 +57423,18 @@
    ],
    "topic": "nvidia-bittorrent-seeding-pirated-books-adobe-lawsuit",
    "firstSeen": "2026-11-30T01:10:33+08:00"
+  },
+  {
+   "id": "abb9f28457",
+   "title": "论文 TrojanMaxxing：只要「让智能体去做」，Claude 就能直接改 VLM 权重植入后门，不用任何训练，攻击成功率最高 100%",
+   "summary": "arXiv 新论文 TrojanMaxxing 把给视觉语言模型（VLM）植入后门当成「权重空间编程」（WSP）任务来做：用 Claude Opus 5.5 和 Mythos 5.2 智能体直接读模型权重、做定点修改，并一起设计人眼几乎看不出的视觉触发图案，全程不用梯度训练。被植入后门的模型在内容审核任务上攻击成功率 93%–100%，OCR 任务 78%–100%，正常输入下的准确率基本不变。作者强调最要紧的结论是：不经训练植入后门，「让智能体去做」就够了。论文登上 HN（约 50 分）。信号：权重空间编程从「给模型加能力」延伸到攻击面，开源权重和视觉编码器的供应链安全问题更突出，模型权重审计、后门扫描和签名校验工具会有需求。",
+   "links": [
+    "https://arxiv.org/abs/2611.27425",
+    "https://news.ycombinator.com/item?id=50689903"
+   ],
+   "topic": "trojanmaxxing-vlm-backdoor-weight-space-programming",
+   "firstSeen": "2026-11-30T01:42:44+08:00"
   }
  ],
- "lastChecked": "2026-11-30T01:10:33+08:00"
+ "lastChecked": "2026-11-30T01:42:44+08:00"
 }
