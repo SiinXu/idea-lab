@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T23:56:42+08:00",
+ "lastUpdated": "2026-12-01T00:31:49+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58775,7 +58775,18 @@
    ],
    "topic": "intuitive-surgical-india-factory",
    "firstSeen": "2026-11-30T23:56:42+08:00"
+  },
+  {
+   "id": "061581191f",
+   "title": "Solana 更新「创业需求清单」（Requests for Startups）：列出 11 个希望创业者来做的方向，含链上房价期货、AI 推理市场、防 AI 攻击的安全工具",
+   "summary": "据 X 新闻汇总，Solana 刷新了官方创业需求清单，共 11 个方向，涵盖用于对冲房价的链上房产期货、AI 推理算力市场、应对 AI 驱动攻击的安全工具等；汇总帖约 5.4 万曝光、近 600 收藏。信号：公链生态在主动给「AI × 加密」创业者指方向，适合当找点子清单。",
+   "links": [
+    "https://x.com/i/status/2127374002943652097",
+    "https://x.com/i/status/2127409686865482195"
+   ],
+   "topic": "solana-requests-for-startups-nov-2026",
+   "firstSeen": "2026-12-01T00:31:49+08:00"
   }
  ],
- "lastChecked": "2026-11-30T23:56:42+08:00"
+ "lastChecked": "2026-12-01T00:31:49+08:00"
 }
