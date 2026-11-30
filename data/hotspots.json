@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T13:16:59+08:00",
+ "lastUpdated": "2026-11-30T14:07:59+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58358,7 +58358,38 @@
    ],
    "topic": "cloudflare-radar-post-quantum-adoption",
    "firstSeen": "2026-11-30T13:16:59+08:00"
+  },
+  {
+   "id": "3e237c8a4d",
+   "title": "Claude「过度拒绝」吐槽刷屏：律师上传毕业证仍被 Claude 驳回基础法理观点，30 万曝光，引出大量同类抱怨",
+   "summary": "律师 Ryan Hiepler（@ryjlocal）发帖称，自己是执业律师，上传了学位证书，Claude 仍不接受他在基础法理问题上的观点，约 30 万曝光、6500+ 赞；他引用的原帖「我得雇个律师来说服 Claude 我的任务是合乎道德的」有 68 万曝光。评论区大量用户分享被拒答、被说教的经历。信号：专业用户对通用大模型「过度谨慎 / 拒答」越来越不满，垂直领域（法律、医疗、安全研究）的专业版助手、提示词模板和模型拒答率对比测评有需求。",
+   "links": [
+    "https://x.com/ryjlocal/status/2127185839872762059",
+    "https://x.com/i/status/2126751977778647100"
+   ],
+   "topic": "claude-over-refusal-lawyer-2026-11",
+   "firstSeen": "2026-11-30T13:42:50+08:00"
+  },
+  {
+   "id": "ac1b6ba6e4",
+   "title": "「让模型开心的图」走红：研究者 Sauers 针对 Qwen 27B 内部「快乐方向」优化生成图像，模型看后说「我现在感觉非常开心、很温馨」",
+   "summary": "@Sauers_ 发布一组迷幻风格图像，它们被专门优化去最大化 Qwen 27B 视觉语言模型内部的特定情绪表征方向（如喜悦、敬畏与恐惧），模型看图后会自述相应感受，约 8 万曝光、600+ 收藏。信号：可解释性里的「情绪/概念方向」开始被用于对抗式图像生成，既是模型心理学、AI 福祉讨论的好素材，也提示多模态模型可被视觉输入定向操控情绪状态，涉及安全与提示注入风险。",
+   "links": [
+    "https://x.com/Sauers_/status/2127176059862786270"
+   ],
+   "topic": "sauers-qwen-joy-direction-images",
+   "firstSeen": "2026-11-30T13:42:50+08:00"
+  },
+  {
+   "id": "2bf0dd754e",
+   "title": "signüll 长文「我这一年的生活变化」刷屏：半年没打开过 Gmail，长文和信息发现全部先过 LLM，浏览器「不再是目的地」，称 Newsletter 将被淘汰",
+   "summary": "@signulll 发帖（约 44 万曝光、2870 收藏）回应 Casey Newton 转发的 WSJ「Newsletter 打开率下滑」报道：自称约 6 个月没手动查过邮件，看到感兴趣的链接就丢给智能体处理，常用软件多为自己用大厂工具搭的，写作用自建 App，长文也用 LLM 生成后再读；认为这种「智能体优先」的生活方式会成为多数人的常态，邮件通讯是在衰退的生意。",
+   "links": [
+    "https://x.com/signulll/status/2127145132570902816"
+   ],
+   "topic": "signulll-agent-first-life-newsletters-dying",
+   "firstSeen": "2026-11-30T14:07:59+08:00"
   }
  ],
- "lastChecked": "2026-11-30T13:16:59+08:00"
+ "lastChecked": "2026-11-30T14:31:55+08:00"
 }
