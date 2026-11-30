@@ -1,14 +1,58 @@
 # Idea Lab
-Private idea lab by Incidental AI (noindex). 37 ideas, each with a full detail page at `/idea/<id>/`:
-Business Model Canvas, pricing & unit economics, expected revenue (conservative/base/optimistic, all [assumption]),
-risks + kill criteria, D1–D30 operating plan, automation pipeline, copyable prompt pack, evidence links.
 
-Data: `scripts/ideas.py` + `scripts/green.py` (zh) + `scripts/params.py` (assumed business parameters)
-→ `scripts/detail.py` (detail generator) → `python3 scripts/build.py` → `docs/data.js`, `docs/d/<id>.json`, `docs/idea/<id>/index.html`.
-Non-Chinese text is machine-translated (Argos) and labeled. Top-3 deep playbooks come from biz-greenfield/top3-detailed.md (Chinese only).
+<p align="center">
+  <img src=".github/readme/banner.webp" alt="Idea Lab homepage hero" width="100%">
+</p>
 
-## 更新机制（热点）
+<p align="center">
+  [![Live](https://img.shields.io/badge/live-ideas.incidental.site-2f4f3e?style=flat-square)](https://ideas.incidental.site/)
+  ![Updates](https://img.shields.io/badge/updates-hourly-5a4a32?style=flat-square)
+  ![License](https://img.shields.io/badge/license-unlicensed-555555?style=flat-square)
+</p>
 
-- 生产者：共享电脑上的 Grok Bot 定时任务「Idea Lab 热点每 15 分钟更新」。它筛选热点、写摘要（需要 LLM），再运行 `python3 scripts/hotspots_update.py new.json`，脚本合并数据、重建 `docs/hotspots/data.js`，然后 commit 并 push。GitHub Pages 自动部署。
-- 守护：`.github/workflows/freshness.yml` 每小时检查线上 `lastUpdated`。超过 2 小时没更新时，这次运行会失败，并开一个带 `stale-data` 标签的 issue；数据恢复后 issue 自动关闭。它不生成内容。
-- 注意：没有新热点时脚本不会 push，所以很安静的时段也可能触发告警。
+A private idea lab for one-person companies. Each idea ships with who pays, a 7-day MVP, money, automation, risks and a kill line.
+
+**Live site:** [https://ideas.incidental.site/](https://ideas.incidental.site/) (served with `noindex` — this is a private lab, not a public catalogue)
+
+The homepage currently lists **59 ideas**.
+
+
+## Screenshots
+
+<p align="center">
+  <img src=".github/readme/desktop-light.webp" alt="Idea Lab on a desktop, light theme" width="78%">
+  &nbsp;
+  <img src=".github/readme/mobile-light.webp" alt="Idea Lab on a phone, light theme" width="20%">
+</p>
+
+<p align="center">
+  <img src=".github/readme/desktop-dark.webp" alt="Idea Lab on a desktop, dark theme" width="78%">
+</p>
+
+
+## Highlights
+
+- A full detail page for every idea (`/idea/<id>/`): business model, pricing assumptions, conservative/base/optimistic revenue, risks and kill criteria, a first-month plan, an automation pipeline and a prompt pack
+- A hotspots stream and a heat view that track what is moving
+- Ten-locale UI; non-Chinese text for generated summaries is machine-translated with Argos and labelled as such
+- Greenfield write-ups with longer playbooks sit alongside shorter sparks
+
+## Data sources and licences
+
+Hotspots are collected from public APIs and merged with stored data. Idea body copy and financial figures that are modelled in-repo are assumptions, not audited forecasts. Linked evidence stays with its original publisher. This repository does not ship a licence file.
+
+## Tech stack
+
+- Static pages under `docs/` (GitHub Pages) plus supporting Python build scripts
+- Cloudflare Worker pieces for freshness where configured
+- Argos Translate and OpenCC for offline locale text (no LLM in the unattended path)
+
+## Auto-update
+
+- **Hourly collect** (`12 * * * *`): `unattended-update.yml` pulls new hotspots, rebuilds heat and idea indexes with templates and Argos, then commits if anything changed. On collect failure the job keeps the last good files and still refreshes derived views. No bot session and no LLM.
+- **Hourly watchdog** (`41 * * * *`): `freshness.yml` fails and opens a `stale-data` issue when the live `lastUpdated` is too old; the issue closes itself once data is fresh again. It does not generate content.
+- **Monthly keepalive** (`11 8 1 * *`) so the scheduled workflows are not disabled for inactivity.
+
+## Languages
+
+Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Malay, Vietnamese, French, Spanish and German.
