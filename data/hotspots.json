@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T14:07:59+08:00",
+ "lastUpdated": "2026-11-30T14:43:34+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58389,7 +58389,29 @@
    ],
    "topic": "signulll-agent-first-life-newsletters-dying",
    "firstSeen": "2026-11-30T14:07:59+08:00"
+  },
+  {
+   "id": "6104f5ce22",
+   "title": "谜底揭晓：Qoder/OpenCode 上的神秘编程模型 HungerG 就是阶跃星辰 Step 5，官方发预告「Step 5 即将到来」",
+   "summary": "阶跃星辰（StepFun）官方账号发布 18 秒预告视频「HungerG, step into the light. Step 5 is coming.」（约 8.8 万曝光），确认此前在 Qoder 匿名免费开放、并冲进 OpenCode 周使用量前三的神秘模型 HungerG 是其下一代旗舰 Step 5，正式版将很快发布。信号：国产模型用「匿名盲测→口碑→揭晓」的打法冷启动编程 Agent 场景，值得关注正式版的价格、开源与否和编程基准。",
+   "links": [
+    "https://x.com/i/status/2127248892739948792",
+    "https://x.com/i/status/2127256685752525271"
+   ],
+   "topic": "stepfun-step5-hungerg-reveal",
+   "firstSeen": "2026-11-30T14:43:34+08:00"
+  },
+  {
+   "id": "54b217be3e",
+   "title": "摩根大通：Meta Muse 下载在加速，第二个 1000 万只用约 28 天，11 月 22 日单日下载创 60 万新高",
+   "summary": "J.P. Morgan 研报引用 Sensor Tower 数据称，尽管投资者认为 Muse 热度已退，但其全球采用实际在加速：首个 1000 万下载用了近 40 天，第二个 1000 万仅约 28 天，11/22 单日下载达 60 万的历史峰值（相关帖约 12.8 万曝光）。信号：Meta 个人智能体靠多国本地化接入（新加坡、澳洲、英国等）持续拉新，消费级 Agent 的增长叙事仍在。",
+   "links": [
+    "https://x.com/i/status/2127183827516915884",
+    "https://x.com/i/status/2127238162686833106"
+   ],
+   "topic": "meta-muse-20m-downloads-jpm",
+   "firstSeen": "2026-11-30T14:43:34+08:00"
   }
  ],
- "lastChecked": "2026-11-30T14:31:55+08:00"
+ "lastChecked": "2026-11-30T14:44:09+08:00"
 }
