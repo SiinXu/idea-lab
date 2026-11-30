@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T23:10:44+08:00",
+ "lastUpdated": "2026-11-30T23:23:39+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58699,7 +58699,28 @@
    ],
    "topic": "apple-siri-ai-news-publisher-deals-2026-11",
    "firstSeen": "2026-11-30T23:10:44+08:00"
+  },
+  {
+   "id": "fbccb22dab",
+   "title": "前苹果芯片大将、Nuvia 创始团队再创业：NUVACORE 成立 8 个月即完成超 2 亿美元 A 轮，估值逾 22 亿美元，为「智能体 AI 时代」造新一代 CPU",
+   "summary": "NUVACORE 11 月 30 日官宣正在完成超过 2 亿美元的 A 轮融资，交割后估值超 22 亿美元，由 Coatue 领投、Arm 计划参投，目标是为智能体 AI 时代打造下一代 CPU 技术；TechCrunch 报道称这家公司成立仅 8 个月。据 X 新闻汇总，创始人 Gerard Williams III、John Bruno、Ram Srinivasan 此前创办的 Nuvia 以 14 亿美元被高通收购。信号：智能体工作负载让 CPU（调度、工具调用、沙箱）重新成为瓶颈，「Agent 时代的 CPU」成为芯片融资新叙事，相关基础设施和推理成本优化值得跟踪。",
+   "links": [
+    "https://x.com/NUVACOREAI/status/2127387663217074234",
+    "https://x.com/TechCrunch/status/2127405560488177698"
+   ],
+   "topic": "nuvacore-series-a-agentic-cpu-2026-11",
+   "firstSeen": "2026-11-30T23:23:39+08:00"
+  },
+  {
+   "id": "012e68bddc",
+   "title": "谷歌 Search Console 的生成式 AI 报告将加入点击数据：AI 概览、AI 模式等功能带来的点击可单独查看",
+   "summary": "搜索圈资深记者 Barry Schwartz（rustybrick）援引匿名信源称，谷歌将在 Search Console 的生成式 AI 报告中加入点击数据，覆盖 AI 概览（AI Overviews）、AI 模式（AI Mode）等生成式搜索功能，而不再只显示展示次数（约 5.7 万曝光、300+ 点赞、70 次引用）。信号：站长终于能量化「被 AI 搜索引用后到底带来多少流量」，GEO（生成式引擎优化）效果追踪、AI 搜索流量看板和面向中小站点的 GEO 诊断服务需求会上升。",
+   "links": [
+    "https://x.com/rustybrick/status/2127118728470884432"
+   ],
+   "topic": "gsc-ai-overviews-click-data-2026-11",
+   "firstSeen": "2026-11-30T23:23:39+08:00"
   }
  ],
- "lastChecked": "2026-11-30T23:10:44+08:00"
+ "lastChecked": "2026-11-30T23:23:39+08:00"
 }
