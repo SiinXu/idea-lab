@@ -13,7 +13,13 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    # First heat.js/ideas.js rebuild can spend ~35 min filling the Argos cache
+    # (scripts/hotspots_cache.json). A 40-minute cap cancelled the commit after
+    # a successful rebuild (run 46353349389). Keep this well under 60 min once
+    # the cache is committed, and leave headroom for a cold run.
+    timeout-minutes: 90
+    env:
+      PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,7 +39,7 @@ jobs:
               if p: P.install_from_path(p.download()); print('installed',a,b)
               else: print('missing',a,b)
           PY
-      - name: Collect + merge hotspots, rebuild heat and ideas
+      - name: Collect and merge hotspots
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -46,6 +52,11 @@ jobs:
           done
           if [ "$ok" != 1 ]; then echo "collect failed; skipping new hotspot merge, will still refresh heat/ideas from stored data"; echo '[]' > out/hotspots-new.json; fi
           python3 scripts/hotspots_update.py out/hotspots-new.json --no-push
+      - name: Rebuild heat and ideas (templates + Argos, no LLM)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
           python3 scripts/heat_collect.py
           python3 scripts/heat_build.py
           python3 scripts/ideas_gen.py rules
