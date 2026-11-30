@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T21:53:01+08:00",
+ "lastUpdated": "2026-11-30T22:12:44+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58666,7 +58666,18 @@
    ],
    "topic": "geohot-ai-smarter-than-me-2026-11",
    "firstSeen": "2026-11-30T21:53:01+08:00"
+  },
+  {
+   "id": "ced071965c",
+   "title": "HN 热帖：独立研究者让 Gemini 4 写「编译器」直接生成语言模型 97% 的初始权重，不用一步梯度下降，只训练顶上 1 亿参数网络",
+   "summary": "独立研究者 Youngseong Kim 发布论文页「Weights as Code」（Hacker News 约 90 分）：让前沿 LLM 写一个程序，把 318 亿 token 的语料统计编译成 7.96 GiB 的稀疏表，占模型存储字节的 97% 以上，全程没有梯度更新；之后只用梯度下降训练其上的 1.03 亿参数网络，预训练后还能通过外置编辑层免训练地加入新知识。单卡训练 100 亿 token，在 FineWeb-Edu 上词级困惑度 46.4，比同参数量无表模型（52.1）低 11%，约相当于把网络放大 1.5 倍，10 项零样本任务平均提升 1.2 分。信号：「LLM 直接写权重」（权重空间编程）开始用于从零造模型，低成本小模型、可免训练更新知识的垂直领域模型值得关注。",
+   "links": [
+    "https://weights-as-code.pages.dev/",
+    "https://news.ycombinator.com/item?id=50699217"
+   ],
+   "topic": "weights-as-code-llm-written-weights-2026-11",
+   "firstSeen": "2026-11-30T22:12:44+08:00"
   }
  ],
- "lastChecked": "2026-11-30T21:53:01+08:00"
+ "lastChecked": "2026-11-30T22:12:44+08:00"
 }
