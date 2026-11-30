@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T14:43:34+08:00",
+ "lastUpdated": "2026-11-30T14:53:21+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58411,7 +58411,18 @@
    ],
    "topic": "meta-muse-20m-downloads-jpm",
    "firstSeen": "2026-11-30T14:43:34+08:00"
+  },
+  {
+   "id": "5e7f98e8e5",
+   "title": "「2026 年 11 月的编程模型选择题」梗图刷屏：Opus 搞坏代码库、Astra 6.2 要人盯、Grok Bot 额度不够、用 Neon 怕被封谷歌号",
+   "summary": "一条吐槽帖约 11 万曝光、4500+ 点赞，列出当下几家前沿编程模型各自的痛点：Claude Opus 被指会「破坏代码库」、GPT-6.2 Astra 需要一直盯着、Grok Bot 额度容易用完、Gemini 4 Neon 则让人担心谷歌账号被封；同期讨论中不少开发者转向国产模型（如即将发布的阶跃 Step 5 / HungerG）。信号：编程 Agent 用户的核心痛点已从「能力」转向可靠性、配额和账号风险，多模型路由与额度管理工具有需求。",
+   "links": [
+    "https://x.com/i/status/2127205783758905625",
+    "https://x.com/i/status/2127256453203517839"
+   ],
+   "topic": "nov-2026-coding-model-dilemma-meme",
+   "firstSeen": "2026-11-30T14:53:21+08:00"
   }
  ],
- "lastChecked": "2026-11-30T14:44:09+08:00"
+ "lastChecked": "2026-11-30T14:53:21+08:00"
 }
