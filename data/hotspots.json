@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T08:39:15+08:00",
+ "lastUpdated": "2026-11-30T08:57:41+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57598,7 +57598,18 @@
    ],
    "topic": "agents-make-linux-desktop-viable",
    "firstSeen": "2026-11-30T08:39:15+08:00"
+  },
+  {
+   "id": "2c6bde43d5",
+   "title": "HN 热帖《I Fucking Hate Snaps》：一个单页吐槽站冲到 168 分、130 条评论，Ubuntu 的 Snap 包格式再遭围攻，评论区变成「Ubuntu 还算新手友好发行版吗」大讨论",
+   "summary": "开发者 kennydale 在 HN 发布单页网站 ifuckinghatesnaps.com，专门吐槽 Ubuntu 强推的 Snap 软件包格式，约 4 小时拿到 168 分、130 条评论。高赞评论认为 Ubuntu 至今仍被当作「最适合新手的 Linux」，但包管理体验是噩梦，Snap 本想简化安装却增加了摩擦和复杂度，很多人换到 Arch 或 Debian Testing 后问题「直接消失」；另一派分享 Debian 稳定版多年不坏、用 Backports/chroot 装新版的经验，也有人列举 Arch 的 Plymouth 变更、Plasma X11 弃用、gpg 密钥问题等滚动更新坑。和同一天 X 上「智能体让 Linux 桌面终于能用」的讨论叠加，Linux 桌面易用性成为当晚话题。信号：发行版选择/迁移向导、「Snap→Flatpak/原生包」一键替换脚本、面向新手的 AI Linux 排错助手有现成需求。",
+   "links": [
+    "https://ifuckinghatesnaps.com/",
+    "https://news.ycombinator.com/item?id=50691994"
+   ],
+   "topic": "i-hate-snaps-ubuntu-packaging-debate",
+   "firstSeen": "2026-11-30T08:57:41+08:00"
   }
  ],
- "lastChecked": "2026-11-30T08:39:15+08:00"
+ "lastChecked": "2026-11-30T08:57:41+08:00"
 }
