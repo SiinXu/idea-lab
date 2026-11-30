@@ -70,7 +70,9 @@
 "https://github.com/linjiejim/ohmwork": "h8eb1cad42",
 "https://github.com/dazacode/vilauncher": "hd79a443d1",
 "https://github.com/chunkbuffer/gemma-3-local-ai-win64": "hd5037cd60",
-"https://github.com/sparktart87/localsend-pro": "h2ca28d214"
+"https://github.com/sparktart87/localsend-pro": "h2ca28d214",
+"https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard": "h706765258",
+"https://mashable.com/life/cyber-monday-best-trading-card-deals-2026": "h88c2fba02"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -427,6 +429,16 @@
 "title": "sparktart87/localsend-pro — LocalSend — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.0.6).",
 "link": "https://github.com/sparktart87/localsend-pro",
 "first": "2026-11-30T04:00:00Z"
+},
+"h706765258": {
+"title": "Historic Great Lakes Bulker Departs for Boneyard",
+"link": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+"first": "2026-11-30T05:00:00Z"
+},
+"h88c2fba02": {
+"title": "walmart pokemon cyber monday",
+"link": "https://mashable.com/life/cyber-monday-best-trading-card-deals-2026",
+"first": "2026-11-30T05:00:00Z"
 }
 }
 }
