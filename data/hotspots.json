@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T00:52:35+08:00",
+ "lastUpdated": "2026-12-01T01:29:49+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58826,7 +58826,40 @@
    ],
    "topic": "",
    "firstSeen": "2026-12-01T00:52:35+08:00"
+  },
+  {
+   "id": "03d73f7cd7",
+   "title": "Sierra CEO Bret Taylor 感恩节自造编程语言 Truss：专为「AI 智能体写代码」设计，放弃人类书写便利，强调形式化验证",
+   "summary": "Bret Taylor 发帖介绍个人项目 Truss：传统编程语言为人类作者的书写体验优化，而 Truss 假设代码不再由人手写、而是由 AI 智能体生成，因此不追求写起来方便，而是要求更严格的规格与可验证性（约 5.9 万曝光、400+ 收藏）。信号：「面向 Agent 的编程语言 / 形式化验证」正在成为新话题，可关注配套工具链与验证器。",
+   "links": [
+    "https://x.com/i/status/2127403713572806907",
+    "https://x.com/i/status/2127447408451965369"
+   ],
+   "topic": "bret-taylor-truss-agent-language",
+   "firstSeen": "2026-12-01T01:29:49+08:00"
+  },
+  {
+   "id": "63658a2f51",
+   "title": "YC 初创 Rhem Labs 发布养老护理人形机器人 Rhosie：宣称 100% 自主，「只要被人遥控过一次，机器人就白送你」",
+   "summary": "Rhem Labs 的发布视频开场就讽刺同行：一个戴 VR 头显的人藏在机器人箱子里，直指「把远程人工包装成机器人」；Rhosie 主打居家养老，监测健康、检测跌倒、协助日常活动，并承诺若发现遥控操作即免费赠送。信号：人形机器人行业的「真自主 vs 远程操控」之争正在变成营销卖点，养老护理是落地切口。",
+   "links": [
+    "https://x.com/i/status/2127447642456371452",
+    "https://x.com/i/status/2127449397558481192"
+   ],
+   "topic": "rhem-labs-rhosie-care-robot",
+   "firstSeen": "2026-12-01T01:29:49+08:00"
+  },
+  {
+   "id": "bb3283b8d8",
+   "title": "Verne Robotics 在 AWS re:Invent 发布通用机器人 Ardan：面向企业日常运营工作，主打「让人想拥抱」的亲和外观",
+   "summary": "Verne Robotics 在 re:Invent 创业广场展出 Ardan，定位为「维持企业运转的工作」而造的通用机器人，采用粉、黄等亲和配色设计；发布视频约 4.7 万曝光。信号：服务/商用机器人开始在云厂商大会上集中亮相，「外观亲和度」成为差异化方向。",
+   "links": [
+    "https://x.com/i/status/2127417389834740215",
+    "https://x.com/i/status/2127432568882819104"
+   ],
+   "topic": "verne-robotics-ardan-reinvent",
+   "firstSeen": "2026-12-01T01:29:49+08:00"
   }
  ],
- "lastChecked": "2026-12-01T00:52:35+08:00"
+ "lastChecked": "2026-12-01T01:29:49+08:00"
 }
