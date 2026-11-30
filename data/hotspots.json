@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T21:03:42+08:00",
+ "lastUpdated": "2026-11-30T21:16:06+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58591,7 +58591,28 @@
    ],
    "topic": "komca-ai-music-registration-2026-11",
    "firstSeen": "2026-11-30T21:03:42+08:00"
+  },
+  {
+   "id": "c315686f59",
+   "title": "密码学家 Nadim Kobeissi 称已拿到 Anthropic 即将发布的密码分析成果：「非常重大」、全靠提示 Claude 做出，24 小时内公布，确认与 RSA 无关",
+   "summary": "Cryptocat 作者、密码学家 Nadim Kobeissi 发帖称已拿到 Anthropic 本周要发布的密码分析结果副本：「是的，确实有成果，而且非常重大」，并称出于对作者的尊重，在 Anthropic 公布前不透露细节，预计 24 小时内、最迟本周发布（约 35 万曝光、4100+ 点赞、500+ 转发）。BitcoinNews 等转述称，该发现完全是通过提示 Claude 得到的，且 Kobeissi 确认不涉及 RSA，平息了「AI 破解 2048 位 RSA」的传闻。信号：AI 做出可发表的密码学突破即将落地，后量子/格密码迁移评估、加密资产安全审计与「AI 科研发现」解读内容会迎来关注高峰。",
+   "links": [
+    "https://x.com/kaepora/status/2127356379153211694",
+    "https://x.com/BitcoinNewsCom/status/2127368925562183965"
+   ],
+   "topic": "anthropic-cryptanalysis-kobeissi-2026-11",
+   "firstSeen": "2026-11-30T21:16:06+08:00"
+  },
+  {
+   "id": "b9c93d578b",
+   "title": "AI 云双雄 Nebius 和 CoreWeave 面临被踢出纳斯达克 100：较高点暴跌约七成，市值跌到入选门槛边缘，今天收盘定生死",
+   "summary": "据 liquidtrading 发帖（约 39 万曝光），英伟达投资的 AI 云公司 Nebius（$NBIS）和 CoreWeave（$CRWV）6 月才被纳入纳斯达克 100，如今市值分别约 262 亿和 246 亿美元，接近前 125 名的门槛；按年度调整规则，11 月 30 日收盘时排在 125 名之外的成分股将被剔除，结果 12 月 1 日公布，除非周一股价大幅反弹。信号：「新云」（Neocloud）估值泡沫在退潮，GPU 算力租赁价格可能继续下行，对需要算力的小团队是好消息，算力比价/租赁聚合工具有机会。",
+   "links": [
+    "https://x.com/liquidtrading/status/2127118935485038932"
+   ],
+   "topic": "nebius-coreweave-nasdaq100-removal-risk-2026-11",
+   "firstSeen": "2026-11-30T21:16:06+08:00"
   }
  ],
- "lastChecked": "2026-11-30T21:03:42+08:00"
+ "lastChecked": "2026-11-30T21:16:06+08:00"
 }
