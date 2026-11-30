@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T03:27:57+08:00",
+ "lastUpdated": "2026-12-01T03:44:16+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59046,7 +59046,29 @@
    ],
    "topic": "qwen4-35b-a3b-sglang-leak",
    "firstSeen": "2026-12-01T03:27:57+08:00"
+  },
+  {
+   "id": "076e018e87",
+   "title": "Anthropic 用 Claude 自建软件替换第三方依赖：Amodei 称公司正尽可能把外部软件换成内部工具，这一进程「被 Claude 加速」",
+   "summary": "据 TechCrunch 报道及 Amodei 新文章（相关快讯约 18 万曝光），Anthropic 正在「尽可能多地替换第三方依赖」，改用 Claude 协助开发的内部软件，Amodei 表示这项工作因 Claude 而明显提速。这呼应了近期「AI 让写软件变便宜、SaaS 高毛利时代终结」的讨论。信号：大企业「自建替代采购」趋势若扩散，通用 SaaS 承压，而帮企业快速自建内部工具的平台与服务受益。",
+   "links": [
+    "https://x.com/i/status/2127400667891531901",
+    "https://x.com/i/status/2127441445212848538"
+   ],
+   "topic": "anthropic-replace-third-party-software-inhouse",
+   "firstSeen": "2026-12-01T03:44:16+08:00"
+  },
+  {
+   "id": "33fa86d4c3",
+   "title": "加拿大安大略省发布 AI 产业战略与数据中心新规：电网接入优先考虑经济收益与社区投入，目标创造 11.5 万个工作岗位",
+   "summary": "安大略省公布 AI 产业战略和《数据中心手册》（快讯约 2.2 万曝光），对数据中心接入电网设定严格规则，优先看重经济效益、社区投资和数据留在本地；省政府称计划将保护加拿大数据主权和电费用户利益，每年带来约 1.7 万个新岗位，总目标 11.5 万个。信号：数据中心审批从「抢项目」转向「换条件」，电力、主权数据与本地就业成为 AI 基建的谈判筹码。",
+   "links": [
+    "https://x.com/i/status/2127412067510726680",
+    "https://x.com/i/status/2127432723983704506"
+   ],
+   "topic": "ontario-ai-strategy-data-centre-playbook",
+   "firstSeen": "2026-12-01T03:44:16+08:00"
   }
  ],
- "lastChecked": "2026-12-01T03:27:57+08:00"
+ "lastChecked": "2026-12-01T03:44:16+08:00"
 }
