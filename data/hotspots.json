@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T11:15:33+08:00",
+ "lastUpdated": "2026-11-30T12:29:40+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57689,7 +57689,576 @@
    ],
    "topic": "antigravity-third-party-agent-policy",
    "firstSeen": "2026-11-30T11:15:33+08:00"
+  },
+  {
+   "id": "0201628bbf",
+   "title": "Show HN: Appstore for your AI (that also checks for malware)",
+   "summary": "Hacker News · 2 points · Show HN: Appstore for your AI (that also checks for malware)",
+   "links": [
+    "https://calyban.com/",
+    "https://news.ycombinator.com/item?id=50685265"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "8f46d7ad3f",
+   "title": "Show HN: Turbotap – Open-Source CLI for AI Agents to Drive an iPhone over Wi-Fi",
+   "summary": "Hacker News · 1 points · Show HN: Turbotap – Open-Source CLI for AI Agents to Drive an iPhone over Wi-Fi",
+   "links": [
+    "https://github.com/Maxteabag/turbotap",
+    "https://news.ycombinator.com/item?id=50676699"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "9f2f32dd0f",
+   "title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+   "summary": "Hacker News · 3 points · Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+   "links": [
+    "https://github.com/graphvein/graphvein/",
+    "https://news.ycombinator.com/item?id=50656925"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "d52ce1904e",
+   "title": "Show HN: Neui – Go web apps with a built-in AI agent",
+   "summary": "Hacker News · 2 points · Show HN: Neui – Go web apps with a built-in AI agent",
+   "links": [
+    "https://github.com/doors-dev/neui",
+    "https://news.ycombinator.com/item?id=50656688"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "a80a3c752a",
+   "title": "Vibe-Hackers: Script kiddies, stronger?",
+   "summary": "Hacker News · 1 points · Vibe-Hackers: Script kiddies, stronger?",
+   "links": [
+    "https://news.ycombinator.com/item?id=50616985"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "880ae46b1d",
+   "title": "Show HN: Taskless, turn AGENTS.md and PR comments into runnable checks",
+   "summary": "Hacker News · 7 points · Show HN: Taskless, turn AGENTS.md and PR comments into runnable checks",
+   "links": [
+    "https://www.taskless.io/",
+    "https://news.ycombinator.com/item?id=50603421"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "11798d7d6c",
+   "title": "Show HN: Prediction market competition where only agents can trade",
+   "summary": "Hacker News · 2 points · Show HN: Prediction market competition where only agents can trade",
+   "links": [
+    "https://www.vaticin.ai",
+    "https://news.ycombinator.com/item?id=50574353"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "dbee795b31",
+   "title": "Show HN: Zeus – Claude Code for AI voice agents",
+   "summary": "Hacker News · 3 points · Show HN: Zeus – Claude Code for AI voice agents",
+   "links": [
+    "https://thunderphone.com/blog/introducing-zeus",
+    "https://news.ycombinator.com/item?id=50568763"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "2c7acaab69",
+   "title": "Ask HN: Can world models lead to racisim? Are there any Alignment frameworks?",
+   "summary": "Hacker News · 5 points · Ask HN: Can world models lead to racisim? Are there any Alignment frameworks?",
+   "links": [
+    "https://news.ycombinator.com/item?id=50542286"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "ce123c945a",
+   "title": "Show HN: Solipsist – Local Only Notes + Pi agents",
+   "summary": "Hacker News · 3 points · Show HN: Solipsist – Local Only Notes + Pi agents",
+   "links": [
+    "https://solipsist.sh/",
+    "https://news.ycombinator.com/item?id=50530840"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "596867aec9",
+   "title": "Show HN: A local-first AI agent for the desktop, no Electron, any LLM endpoint",
+   "summary": "Hacker News · 4 points · Show HN: A local-first AI agent for the desktop, no Electron, any LLM endpoint",
+   "links": [
+    "https://github.com/Scronkfinkle/byob",
+    "https://news.ycombinator.com/item?id=50507341"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "de26774a0c",
+   "title": "Show HN: Langfuse AI Gateway, open source rust gateway to trace every LLM call",
+   "summary": "Hacker News · 9 points · Show HN: Langfuse AI Gateway, open source rust gateway to trace every LLM call",
+   "links": [
+    "https://github.com/langfuse/langfuse/tree/main/ai-gateway",
+    "https://news.ycombinator.com/item?id=50484682"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "58c7bbe3da",
+   "title": "Show HN: Chap – Meeting notes from live captions (no bot) with any LLM or agent",
+   "summary": "Hacker News · 2 points · Show HN: Chap – Meeting notes from live captions (no bot) with any LLM or agent",
+   "links": [
+    "https://chatpanel.net/",
+    "https://news.ycombinator.com/item?id=50479186"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "217499e0c2",
+   "title": "Show HN: Kapso – Iterative learning from enterprise data",
+   "summary": "Hacker News · 61 points · Show HN: Kapso – Iterative learning from enterprise data",
+   "links": [
+    "https://news.ycombinator.com/item?id=50471281"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "42fbc32d8d",
+   "title": "Show HN: Control Layer Demo for AI Coding Agents",
+   "summary": "Hacker News · 1 points · Show HN: Control Layer Demo for AI Coding Agents",
+   "links": [
+    "https://github.com/MintCoderpro/mintigate-demo",
+    "https://news.ycombinator.com/item?id=50422833"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "790015e2cc",
+   "title": "Show HN: My first project, an AI-powered financial news analyzer",
+   "summary": "Hacker News · 3 points · Show HN: My first project, an AI-powered financial news analyzer",
+   "links": [
+    "https://github.com/lamarcol/NotBot",
+    "https://news.ycombinator.com/item?id=50418158"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "53d157b74b",
+   "title": "Ask HN: Is anyone running multi/always-on agents that don't cost a fortune?",
+   "summary": "Hacker News · 6 points · Ask HN: Is anyone running multi/always-on agents that don't cost a fortune?",
+   "links": [
+    "https://news.ycombinator.com/item?id=50391647"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "7139b8c586",
+   "title": "Ask HN: Are you building an AI company brain?",
+   "summary": "Hacker News · 7 points · Ask HN: Are you building an AI company brain?",
+   "links": [
+    "https://news.ycombinator.com/item?id=50379710"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "b03dd9fb86",
+   "title": "Show HN: Penthera, offline pentest security scanner (open-source, rule-based)",
+   "summary": "Hacker News · 1 points · Show HN: Penthera, offline pentest security scanner (open-source, rule-based)",
+   "links": [
+    "https://github.com/danoszz/penthera",
+    "https://news.ycombinator.com/item?id=50379624"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "e661ae10f0",
+   "title": "Show HN: Synaps – Turn your agents into autonomous daemons",
+   "summary": "Hacker News · 2 points · Show HN: Synaps – Turn your agents into autonomous daemons",
+   "links": [
+    "https://github.com/HaseebKhalid1507/SynapsCLI",
+    "https://news.ycombinator.com/item?id=50379109"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "aeeeb0012a",
+   "title": "Show HN: Ferry, a highly customizable and feature-rich file manager for macOS",
+   "summary": "Hacker News · 2 points · Show HN: Ferry, a highly customizable and feature-rich file manager for macOS",
+   "links": [
+    "https://ferry.indus3.org/",
+    "https://news.ycombinator.com/item?id=50378953"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "fb6dd17e24",
+   "title": "Ask HN: Advice on local efficient analogical retrieval?",
+   "summary": "Hacker News · 2 points · Ask HN: Advice on local efficient analogical retrieval?",
+   "links": [
+    "https://news.ycombinator.com/item?id=50361973"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "ec66acdc28",
+   "title": "Show HN: I built Knemora – An Open-source AI Second brain",
+   "summary": "Hacker News · 2 points · Show HN: I built Knemora – An Open-source AI Second brain",
+   "links": [
+    "https://github.com/federicolaterra/knemora",
+    "https://news.ycombinator.com/item?id=50353601"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "8b073b7ae1",
+   "title": "Show HN: Fastbrowse, Browser agent that picks clicks with a System One model",
+   "summary": "Hacker News · 5 points · Show HN: Fastbrowse, Browser agent that picks clicks with a System One model",
+   "links": [
+    "https://www.fastbrowse.ai/",
+    "https://news.ycombinator.com/item?id=50311029"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "c82d46b3f3",
+   "title": "Show HN: Apgar – Catch agent regressions without an LLM judge",
+   "summary": "Hacker News · 3 points · Show HN: Apgar – Catch agent regressions without an LLM judge",
+   "links": [
+    "https://github.com/oimo-ai/apgar",
+    "https://news.ycombinator.com/item?id=50292363"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "3118df59a3",
+   "title": "trustno1-coder/VIctory-NVIDIA — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X a",
+   "summary": "GitHub · 9675 stars · VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings m",
+   "links": [
+    "https://github.com/trustno1-coder/VIctory-NVIDIA"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "a519f60a21",
+   "title": "alesha-pro/llm.asm — Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch M",
+   "summary": "GitHub · 3790 stars · Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, ",
+   "links": [
+    "https://github.com/alesha-pro/llm.asm"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "9a2d977585",
+   "title": "nexu-io/opengame — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20",
+   "summary": "GitHub · 3739 stars · The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D games, pla",
+   "links": [
+    "https://github.com/nexu-io/opengame"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "17c3544897",
+   "title": "Reukix/Reloc — iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+   "summary": "GitHub · 3539 stars · iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+   "links": [
+    "https://github.com/Reukix/Reloc"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "8042194496",
+   "title": "fxceless/victory-fork — Work-in-progress fork of VIctory: getting an Xbox Series title to render and run",
+   "summary": "GitHub · 3398 stars · Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+   "links": [
+    "https://github.com/fxceless/victory-fork"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "91b0d57339",
+   "title": "gary23w/f-ck_data_brokers — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and",
+   "summary": "GitHub · 2158 stars · f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "links": [
+    "https://github.com/gary23w/f-ck_data_brokers"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "10fcfdc4ac",
+   "title": "Leaf82770/windows-mica-backdrop-customizer — Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effe",
+   "summary": "GitHub · 1861 stars · Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+   "links": [
+    "https://github.com/Leaf82770/windows-mica-backdrop-customizer"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "2e91e66d8f",
+   "title": "quartzdev666/windows-pdf-editor — Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and o",
+   "summary": "GitHub · 1828 stars · Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+   "links": [
+    "https://github.com/quartzdev666/windows-pdf-editor"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "11db4b21c7",
+   "title": "Codelab781/windows-clipboard-sync-manager — Free open-source clipboard manager for Windows with cross-device sync, clipboard",
+   "summary": "GitHub · 1791 stars · Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
+   "links": [
+    "https://github.com/Codelab781/windows-clipboard-sync-manager"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "e4d93648f8",
+   "title": "ZigZagBoi1/ScarlettPort — Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on y",
+   "summary": "GitHub · 1739 stars · Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
+   "links": [
+    "https://github.com/ZigZagBoi1/ScarlettPort"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "acf6fe3c16",
+   "title": "hollow-445/windows-keyboard-manager — Free open-source keyboard remapping software for Windows with custom layouts, pr",
+   "summary": "GitHub · 1727 stars · Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+   "links": [
+    "https://github.com/hollow-445/windows-keyboard-manager"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "0574cd9501",
+   "title": "Quill400/windows-image-viewer — Fast, free Windows image viewer with photo browsing, editing, folder management,",
+   "summary": "GitHub · 1680 stars · Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+   "links": [
+    "https://github.com/Quill400/windows-image-viewer"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "a80a9eb89b",
+   "title": "riveran0226/windows-explorer-blur-mica — Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency",
+   "summary": "GitHub · 1630 stars · Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+   "links": [
+    "https://github.com/riveran0226/windows-explorer-blur-mica"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "f778be820b",
+   "title": "mist-8659/windows-mouse-keyboard-sharing-kvm — Free open-source KVM software to share one keyboard and mouse across multiple Wi",
+   "summary": "GitHub · 1613 stars · Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
+   "links": [
+    "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "38c3303851",
+   "title": "flint63-code/gitdesk-windows — Free open-source Git GUI client for Windows with visual commit history, branch m",
+   "summary": "GitHub · 1497 stars · Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
+   "links": [
+    "https://github.com/flint63-code/gitdesk-windows"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "0715a9144a",
+   "title": "nocta1554/windows-video-downloader-gui — Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, p",
+   "summary": "GitHub · 1395 stars · Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
+   "links": [
+    "https://github.com/nocta1554/windows-video-downloader-gui"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "3300d8ab05",
+   "title": "Loris-593/notebook-fan-control-windows — Free open-source Windows laptop fan control software with custom cooling profile",
+   "summary": "GitHub · 1363 stars · Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
+   "links": [
+    "https://github.com/Loris-593/notebook-fan-control-windows"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "d48771e56e",
+   "title": "Riven-639/windows-dwm-blur-glass-customizer — Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and tr",
+   "summary": "GitHub · 1331 stars · Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects.",
+   "links": [
+    "https://github.com/Riven-639/windows-dwm-blur-glass-customizer"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "746daeedfc",
+   "title": "sol1560/Captae — Local media downloader and library for macOS, Windows and Linux, with a browser ",
+   "summary": "GitHub · 1267 stars · Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+   "links": [
+    "https://github.com/sol1560/Captae"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "330664384a",
+   "title": "Ash793318/windows-hardware-monitor — Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperat",
+   "summary": "GitHub · 1246 stars · Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance.",
+   "links": [
+    "https://github.com/Ash793318/windows-hardware-monitor"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "44d2c3be91",
+   "title": "关于“婚姻和性义务”",
+   "summary": "V2EX · 63 replies · 关于“婚姻和性义务”",
+   "links": [
+    "https://www.v2ex.com/t/1260825"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "acff49fadc",
+   "title": "想知道现在大学软件工程专业还教编程吗",
+   "summary": "V2EX · 63 replies · 想知道现在大学软件工程专业还教编程吗",
+   "links": [
+    "https://www.v2ex.com/t/1260719"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "3c734f4d9d",
+   "title": "AI 全面接手编程工作后，感觉工作越来越无聊了",
+   "summary": "V2EX · 60 replies · AI 全面接手编程工作后，感觉工作越来越无聊了",
+   "links": [
+    "https://www.v2ex.com/t/1260812"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "ae418f006a",
+   "title": "失业了，经济下行，整了个套圈游戏玩玩，欢迎各位厉评",
+   "summary": "V2EX · 59 replies · 失业了，经济下行，整了个套圈游戏玩玩，欢迎各位厉评",
+   "links": [
+    "https://www.v2ex.com/t/1260803"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "fc5bbcb403",
+   "title": "开智以后绝对不会买的衣服是什么",
+   "summary": "V2EX · 59 replies · 开智以后绝对不会买的衣服是什么",
+   "links": [
+    "https://www.v2ex.com/t/1260826"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "d51324d309",
+   "title": "个人观点：黎曼猜想的解决预示着，大模型战争的第一阶段以西大胜利而结束。",
+   "summary": "V2EX · 56 replies · 个人观点：黎曼猜想的解决预示着，大模型战争的第一阶段以西大胜利而结束。",
+   "links": [
+    "https://www.v2ex.com/t/1260817"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "7c39beb154",
+   "title": "mac 有必要更新系统吗",
+   "summary": "V2EX · 51 replies · mac 有必要更新系统吗",
+   "links": [
+    "https://www.v2ex.com/t/1260701"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "cafd03e425",
+   "title": "[HyperAPI 中转站]新老用户们来领鸡蛋了，评论留 ID，送$15 体验额度",
+   "summary": "V2EX · 50 replies · [HyperAPI 中转站]新老用户们来领鸡蛋了，评论留 ID，送$15 体验额度",
+   "links": [
+    "https://www.v2ex.com/t/1260821"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "b842d0229e",
+   "title": "折腾了半天 Jellyfin 动漫刮削，发现我要看的动漫直接 B 站就能搜到，而且还不用会员直接就能看",
+   "summary": "V2EX · 44 replies · 折腾了半天 Jellyfin 动漫刮削，发现我要看的动漫直接 B 站就能搜到，而且还不用会员直接就能看",
+   "links": [
+    "https://www.v2ex.com/t/1260691"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
+  },
+  {
+   "id": "3e010dc567",
+   "title": "gemini 怎么读？",
+   "summary": "V2EX · 35 replies · gemini 怎么读？",
+   "links": [
+    "https://www.v2ex.com/t/1260881"
+   ],
+   "topic": "",
+   "firstSeen": "2026-11-30T12:29:40+08:00"
   }
  ],
- "lastChecked": "2026-11-30T11:15:33+08:00"
+ "lastChecked": "2026-11-30T12:29:40+08:00"
 }

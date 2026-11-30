@@ -1,0 +1,432 @@
+{
+"byLink": {
+"https://joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate": "claude-rubin-dwarf-planet-candidate",
+"https://radar.cloudflare.com/post-quantum": "h595ecc572",
+"https://cyrusjavan.com/posts/solving-with-uniqueness": "h175557652",
+"https://twitter.com/andrewcurran_/status/2127127873802911864": "h37d5b5bae",
+"https://bencane.com/posts/2026-11-25-failover-often": "bencane-failover-use-it-often",
+"https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions": "h356352b03",
+"https://arxiv.org/abs/2611.33896": "h6542b3c9f",
+"https://kudmitry.com/articles/self-hosted-software-development-factory": "h7aad53884",
+"https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee": "h85f24221f",
+"https://bannedfromgoogle.com": "bannedfromgoogle-migration-guide",
+"https://arxiv.org/abs/2611.27425": "trojanmaxxing-vlm-backdoor-weight-space-programming",
+"https://expressvpn.com/research/2billion-credentials-exposed": "fowler-2-billion-credentials-infostealer-db-exposed",
+"https://umr.io/blog/charlie-munger-harvard-speech": "h6abdf78f7",
+"https://computer.rip/2026-11-22-mass-destruction-of-weapons.html": "h0ee8d5a71",
+"https://madrigalgames.com/blog/so-i-rewrote-my-game-in-c3": "h8dfb4568c",
+"https://jannis.io/why-i-cant-sell-you-a-eur1-email-inbox": "magic-pages-eur1-email-nis2",
+"https://idw-online.de/en/news881452": "he475c4a6d",
+"https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4": "hbff1c51cc",
+"https://dynomight.net/thanks-6": "h0ce6e4ed1",
+"https://governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot": "h9280724fb",
+"https://health.clevelandclinic.org/ozempic-babies": "hd2d2f78d4",
+"https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now": "h83e9f7409",
+"https://hyperties.org/machine/games/zork": "h3fb4d6d3d",
+"https://vedder.io/misc/end_of_robot_learning.html": "hd8879da5f",
+"https://github.com/abedegno/borland-reborn": "hd3e1deb2f",
+"https://healeycodes.com/the-math-behind-counter-strike-surfing": "ha00e3ae89",
+"https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios": "h19bf7cb31",
+"https://ailately.com/articles/chip-smuggling-route-to-china": "nvidia-chip-smuggling-four-federal-cases-974m",
+"https://tldraw.dev/blog/a-review-of-design-tool-hover-areas": "h5c1691e6e",
+"https://marmot.gaurav.zip": "h42921899d",
+"https://v2ex.com/t/1260825": "44d2c3be91",
+"https://v2ex.com/t/1260719": "acff49fadc",
+"https://v2ex.com/t/1260812": "3c734f4d9d",
+"https://v2ex.com/t/1260803": "ae418f006a",
+"https://v2ex.com/t/1260826": "fc5bbcb403",
+"https://v2ex.com/t/1260817": "d51324d309",
+"https://v2ex.com/t/1260701": "7c39beb154",
+"https://v2ex.com/t/1260821": "cafd03e425",
+"https://v2ex.com/t/1260881": "3e010dc567",
+"https://v2ex.com/t/1260856": "h69d1b1306",
+"https://baltimoreravens.com/news/how-to-watch-listen-live-stream-ravens-vs-texans-week-12": "hd8fc03d02",
+"https://github.com/trustno1-coder/victory-nvidia": "3118df59a3",
+"https://github.com/alesha-pro/llm.asm": "a519f60a21",
+"https://github.com/nexu-io/opengame": "9a2d977585",
+"https://github.com/reukix/reloc": "17c3544897",
+"https://github.com/fxceless/victory-fork": "8042194496",
+"https://github.com/gary23w/f-ck_data_brokers": "91b0d57339",
+"https://github.com/leaf82770/windows-mica-backdrop-customizer": "10fcfdc4ac",
+"https://github.com/quartzdev666/windows-pdf-editor": "2e91e66d8f",
+"https://github.com/codelab781/windows-clipboard-sync-manager": "11db4b21c7",
+"https://github.com/zigzagboi1/scarlettport": "e4d93648f8",
+"https://github.com/hollow-445/windows-keyboard-manager": "acf6fe3c16",
+"https://github.com/quill400/windows-image-viewer": "0574cd9501",
+"https://github.com/riveran0226/windows-explorer-blur-mica": "a80a9eb89b",
+"https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm": "f778be820b",
+"https://github.com/flint63-code/gitdesk-windows": "38c3303851",
+"https://github.com/nocta1554/windows-video-downloader-gui": "0715a9144a",
+"https://github.com/loris-593/notebook-fan-control-windows": "3300d8ab05",
+"https://github.com/riven-639/windows-dwm-blur-glass-customizer": "d48771e56e",
+"https://github.com/sol1560/captae": "746daeedfc",
+"https://github.com/ash793318/windows-hardware-monitor": "330664384a",
+"https://github.com/leaf7684/windows-modern-media-player": "hc08629816",
+"https://github.com/red2076-arch/waifu2x-image-upscaler-windows": "h7497bd93a",
+"https://github.com/doubleghosty/cool_fox": "hd0312d4a8",
+"https://github.com/lsernau/grh-lean": "hf63f4cad1",
+"https://github.com/beautifulrem/tdl-next": "hd91ba0d87",
+"https://github.com/zizc3/vi-patch": "heb73a5827",
+"https://github.com/linjiejim/ohmwork": "h8eb1cad42",
+"https://github.com/dazacode/vilauncher": "hd79a443d1",
+"https://github.com/chunkbuffer/gemma-3-local-ai-win64": "hd5037cd60",
+"https://github.com/sparktart87/localsend-pro": "h2ca28d214"
+},
+"topics": {
+"claude-rubin-dwarf-planet-candidate": {
+"title": "Claude and I found a dwarf planet candidate",
+"link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+"first": "2026-11-30T04:00:00Z"
+},
+"h595ecc572": {
+"title": "Post-Quantum Encryption Adoption",
+"link": "https://radar.cloudflare.com/post-quantum",
+"first": "2026-11-30T04:00:00Z"
+},
+"h175557652": {
+"title": "Sudoku's Hidden Rule",
+"link": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+"first": "2026-11-30T04:00:00Z"
+},
+"h37d5b5bae": {
+"title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+"link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+"first": "2026-11-30T04:00:00Z"
+},
+"bencane-failover-use-it-often": {
+"title": "If you want failover to work well, use it often",
+"link": "https://bencane.com/posts/2026-11-25-failover-often/",
+"first": "2026-11-30T04:00:00Z"
+},
+"h356352b03": {
+"title": "Cyanobacterium can adapt to simulated Martian conditions",
+"link": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+"first": "2026-11-30T04:00:00Z"
+},
+"h6542b3c9f": {
+"title": "Researchers make AI text generation up to 7.5x faster without changing output",
+"link": "https://arxiv.org/abs/2611.33896",
+"first": "2026-11-30T04:00:00Z"
+},
+"h7aad53884": {
+"title": "Self-hosted software development factory",
+"link": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+"first": "2026-11-30T04:00:00Z"
+},
+"h85f24221f": {
+"title": "How to Brew Solar Powered Coffee",
+"link": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
+"first": "2026-11-30T04:00:00Z"
+},
+"bannedfromgoogle-migration-guide": {
+"title": "Banned from Google?",
+"link": "https://bannedfromgoogle.com/",
+"first": "2026-11-30T04:00:00Z"
+},
+"trojanmaxxing-vlm-backdoor-weight-space-programming": {
+"title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+"link": "https://arxiv.org/abs/2611.27425",
+"first": "2026-11-30T04:00:00Z"
+},
+"fowler-2-billion-credentials-infostealer-db-exposed": {
+"title": "Nearly 2B credentials exposed in a publicly accessible database",
+"link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+"first": "2026-11-30T04:00:00Z"
+},
+"h6abdf78f7": {
+"title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+"link": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+"first": "2026-11-30T04:00:00Z"
+},
+"h0ee8d5a71": {
+"title": "Mass Destruction of Weapons",
+"link": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
+"first": "2026-11-30T04:00:00Z"
+},
+"h8dfb4568c": {
+"title": "So, I rewrote my game in C3",
+"link": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+"first": "2026-11-30T04:00:00Z"
+},
+"magic-pages-eur1-email-nis2": {
+"title": "Why I can't sell you a €1 email inbox",
+"link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+"first": "2026-11-30T04:00:00Z"
+},
+"he475c4a6d": {
+"title": "Microplastics in household dust",
+"link": "https://idw-online.de/en/news881452",
+"first": "2026-11-30T04:00:00Z"
+},
+"hbff1c51cc": {
+"title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+"link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+"first": "2026-11-30T04:00:00Z"
+},
+"h0ce6e4ed1": {
+"title": "Underrated reasons to be thankful VI",
+"link": "https://dynomight.net/thanks-6/",
+"first": "2026-11-30T04:00:00Z"
+},
+"h9280724fb": {
+"title": "New York Ban AI Chatbot Toys for 5 Years",
+"link": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+"first": "2026-11-30T04:00:00Z"
+},
+"hd2d2f78d4": {
+"title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+"link": "https://health.clevelandclinic.org/ozempic-babies",
+"first": "2026-11-30T04:00:00Z"
+},
+"h83e9f7409": {
+"title": "\"This message has been on the screen for almost two hours now.\"",
+"link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+"first": "2026-11-30T04:00:00Z"
+},
+"h3fb4d6d3d": {
+"title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+"link": "https://hyperties.org/machine/games/zork/",
+"first": "2026-11-30T04:00:00Z"
+},
+"hd8879da5f": {
+"title": "The End of Robot Learning and the Last Research Agenda",
+"link": "https://vedder.io/misc/end_of_robot_learning.html",
+"first": "2026-11-30T04:00:00Z"
+},
+"hd3e1deb2f": {
+"title": "Borland's DOS compilers, rebuilt from their own binaries",
+"link": "https://github.com/abedegno/borland-reborn",
+"first": "2026-11-30T04:00:00Z"
+},
+"ha00e3ae89": {
+"title": "The Math Behind Counter-Strike Surfing",
+"link": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+"first": "2026-11-30T04:00:00Z"
+},
+"h19bf7cb31": {
+"title": "Porting Old Llamasoft Games to iOS",
+"link": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+"first": "2026-11-30T04:00:00Z"
+},
+"nvidia-chip-smuggling-four-federal-cases-974m": {
+"title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+"link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+"first": "2026-11-30T04:00:00Z"
+},
+"h5c1691e6e": {
+"title": "An exhaustive review of design tool hover areas",
+"link": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+"first": "2026-11-30T04:00:00Z"
+},
+"h42921899d": {
+"title": "Marmot, an Alternative Go Compiler",
+"link": "https://marmot.gaurav.zip/",
+"first": "2026-11-30T04:00:00Z"
+},
+"44d2c3be91": {
+"title": "关于“婚姻和性义务”",
+"link": "https://www.v2ex.com/t/1260825",
+"first": "2026-11-30T04:00:00Z"
+},
+"acff49fadc": {
+"title": "想知道现在大学软件工程专业还教编程吗",
+"link": "https://www.v2ex.com/t/1260719",
+"first": "2026-11-30T04:00:00Z"
+},
+"3c734f4d9d": {
+"title": "AI 全面接手编程工作后，感觉工作越来越无聊了",
+"link": "https://www.v2ex.com/t/1260812",
+"first": "2026-11-30T04:00:00Z"
+},
+"ae418f006a": {
+"title": "失业了，经济下行，整了个套圈游戏玩玩，欢迎各位厉评",
+"link": "https://www.v2ex.com/t/1260803",
+"first": "2026-11-30T04:00:00Z"
+},
+"fc5bbcb403": {
+"title": "开智以后绝对不会买的衣服是什么",
+"link": "https://www.v2ex.com/t/1260826",
+"first": "2026-11-30T04:00:00Z"
+},
+"d51324d309": {
+"title": "个人观点：黎曼猜想的解决预示着，大模型战争的第一阶段以西大胜利而结束。",
+"link": "https://www.v2ex.com/t/1260817",
+"first": "2026-11-30T04:00:00Z"
+},
+"7c39beb154": {
+"title": "mac 有必要更新系统吗",
+"link": "https://www.v2ex.com/t/1260701",
+"first": "2026-11-30T04:00:00Z"
+},
+"cafd03e425": {
+"title": "[HyperAPI 中转站]新老用户们来领鸡蛋了，评论留 ID，送$15 体验额度",
+"link": "https://www.v2ex.com/t/1260821",
+"first": "2026-11-30T04:00:00Z"
+},
+"3e010dc567": {
+"title": "gemini 怎么读？",
+"link": "https://www.v2ex.com/t/1260881",
+"first": "2026-11-30T04:00:00Z"
+},
+"h69d1b1306": {
+"title": "做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码",
+"link": "https://www.v2ex.com/t/1260856",
+"first": "2026-11-30T04:00:00Z"
+},
+"hd8fc03d02": {
+"title": "reddit nfl",
+"link": "https://www.baltimoreravens.com/news/how-to-watch-listen-live-stream-ravens-vs-texans-week-12",
+"first": "2026-11-30T04:00:00Z"
+},
+"3118df59a3": {
+"title": "trustno1-coder/VIctory-NVIDIA — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps o",
+"link": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+"first": "2026-11-30T04:00:00Z"
+},
+"a519f60a21": {
+"title": "alesha-pro/llm.asm — Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (3",
+"link": "https://github.com/alesha-pro/llm.asm",
+"first": "2026-11-30T04:00:00Z"
+},
+"9a2d977585": {
+"title": "nexu-io/opengame — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee",
+"link": "https://github.com/nexu-io/opengame",
+"first": "2026-11-30T04:00:00Z"
+},
+"17c3544897": {
+"title": "Reukix/Reloc — iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+"link": "https://github.com/Reukix/Reloc",
+"first": "2026-11-30T04:00:00Z"
+},
+"8042194496": {
+"title": "fxceless/victory-fork — Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+"link": "https://github.com/fxceless/victory-fork",
+"first": "2026-11-30T04:00:00Z"
+},
+"91b0d57339": {
+"title": "gary23w/f-ck_data_brokers — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo",
+"link": "https://github.com/gary23w/f-ck_data_brokers",
+"first": "2026-11-30T04:00:00Z"
+},
+"10fcfdc4ac": {
+"title": "Leaf82770/windows-mica-backdrop-customizer — Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+"link": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+"first": "2026-11-30T04:00:00Z"
+},
+"2e91e66d8f": {
+"title": "quartzdev666/windows-pdf-editor — Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interfac",
+"link": "https://github.com/quartzdev666/windows-pdf-editor",
+"first": "2026-11-30T04:00:00Z"
+},
+"11db4b21c7": {
+"title": "Codelab781/windows-clipboard-sync-manager — Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing",
+"link": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+"first": "2026-11-30T04:00:00Z"
+},
+"e4d93648f8": {
+"title": "ZigZagBoi1/ScarlettPort — Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recomp",
+"link": "https://github.com/ZigZagBoi1/ScarlettPort",
+"first": "2026-11-30T04:00:00Z"
+},
+"acf6fe3c16": {
+"title": "hollow-445/windows-keyboard-manager — Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold act",
+"link": "https://github.com/hollow-445/windows-keyboard-manager",
+"first": "2026-11-30T04:00:00Z"
+},
+"0574cd9501": {
+"title": "Quill400/windows-image-viewer — Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+"link": "https://github.com/Quill400/windows-image-viewer",
+"first": "2026-11-30T04:00:00Z"
+},
+"a80a9eb89b": {
+"title": "riveran0226/windows-explorer-blur-mica — Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+"link": "https://github.com/riveran0226/windows-explorer-blur-mica",
+"first": "2026-11-30T04:00:00Z"
+},
+"f778be820b": {
+"title": "mist-8659/windows-mouse-keyboard-sharing-kvm — Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
+"link": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
+"first": "2026-11-30T04:00:00Z"
+},
+"38c3303851": {
+"title": "flint63-code/gitdesk-windows — Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
+"link": "https://github.com/flint63-code/gitdesk-windows",
+"first": "2026-11-30T04:00:00Z"
+},
+"0715a9144a": {
+"title": "nocta1554/windows-video-downloader-gui — Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
+"link": "https://github.com/nocta1554/windows-video-downloader-gui",
+"first": "2026-11-30T04:00:00Z"
+},
+"3300d8ab05": {
+"title": "Loris-593/notebook-fan-control-windows — Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
+"link": "https://github.com/Loris-593/notebook-fan-control-windows",
+"first": "2026-11-30T04:00:00Z"
+},
+"d48771e56e": {
+"title": "Riven-639/windows-dwm-blur-glass-customizer — Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects.",
+"link": "https://github.com/Riven-639/windows-dwm-blur-glass-customizer",
+"first": "2026-11-30T04:00:00Z"
+},
+"746daeedfc": {
+"title": "sol1560/Captae — Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assis",
+"link": "https://github.com/sol1560/Captae",
+"first": "2026-11-30T04:00:00Z"
+},
+"330664384a": {
+"title": "Ash793318/windows-hardware-monitor — Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance.",
+"link": "https://github.com/Ash793318/windows-hardware-monitor",
+"first": "2026-11-30T04:00:00Z"
+},
+"hc08629816": {
+"title": "leaf7684/windows-modern-media-player — Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
+"link": "https://github.com/leaf7684/windows-modern-media-player",
+"first": "2026-11-30T04:00:00Z"
+},
+"h7497bd93a": {
+"title": "Red2076-arch/waifu2x-image-upscaler-windows — Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+"link": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+"first": "2026-11-30T04:00:00Z"
+},
+"hd0312d4a8": {
+"title": "DoubleGhosty/cool_fox — cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+"link": "https://github.com/DoubleGhosty/cool_fox",
+"first": "2026-11-30T04:00:00Z"
+},
+"hf63f4cad1": {
+"title": "lsernau/grh-lean — A short Lean 4 proof of the Generalized Riemann Hypothesis",
+"link": "https://github.com/lsernau/grh-lean",
+"first": "2026-11-30T04:00:00Z"
+},
+"hd91ba0d87": {
+"title": "beautifulrem/tdl-next — A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+"link": "https://github.com/beautifulrem/tdl-next",
+"first": "2026-11-30T04:00:00Z"
+},
+"heb73a5827": {
+"title": "ZiZc3/VI-Patch — VI patches for PS5",
+"link": "https://github.com/ZiZc3/VI-Patch",
+"first": "2026-11-30T04:00:00Z"
+},
+"h8eb1cad42": {
+"title": "linjiejim/ohmwork — 交互式电子电路学堂：用可以动手拨弄的仿真学电路",
+"link": "https://github.com/linjiejim/ohmwork",
+"first": "2026-11-30T04:00:00Z"
+},
+"hd79a443d1": {
+"title": "dazacode/vilauncher — VILauncher by the VIPortLive team: install, update and play community game projects. You bring your own game build.",
+"link": "https://github.com/dazacode/vilauncher",
+"first": "2026-11-30T04:00:00Z"
+},
+"hd5037cd60": {
+"title": "chunkbuffer/gemma-3-local-ai-win64 — Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.",
+"link": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
+"first": "2026-11-30T04:00:00Z"
+},
+"h2ca28d214": {
+"title": "sparktart87/localsend-pro — LocalSend — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.0.6).",
+"link": "https://github.com/sparktart87/localsend-pro",
+"first": "2026-11-30T04:00:00Z"
+}
+}
+}
