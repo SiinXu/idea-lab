@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T02:53:20+08:00",
+ "lastUpdated": "2026-12-01T03:16:09+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58980,7 +58980,40 @@
    ],
    "topic": "eu-industrial-ai-blueprint-snabe",
    "firstSeen": "2026-12-01T02:53:20+08:00"
+  },
+  {
+   "id": "6ae2c167ee",
+   "title": "OpenAI 提出给超级智能「设上限」：AI 相对人类能有多聪明应受限制，上限随安全措施可信度和人类能力提升再逐步放宽",
+   "summary": "OpenAI 发文提出两条原则，主张「人必须掌控未来」：AI 应扩展而非削弱人的能动性，因此既要继续做更聪明的 AI，也要给超级智能设限（官方帖约 10 万曝光）。Sam Altman 进一步表示，需要限制超级智能相对人类的聪明程度，远超人类理解的系统可能也超出人类控制；近期的限速因素是可监控性与对齐（约 14 万曝光）。信号：继 Anthropic 推迟训练、呼吁立法之后，头部实验室集体转向「主动限速」叙事，AI 安全评估、可监控性工具需求或进一步上升。",
+   "links": [
+    "https://x.com/i/status/2127474840118702200",
+    "https://x.com/i/status/2127475421830852976"
+   ],
+   "topic": "openai-superintelligence-limits-principles",
+   "firstSeen": "2026-12-01T03:16:09+08:00"
+  },
+  {
+   "id": "3814a51b7f",
+   "title": "Belfort Labs 发布 Bel-0：号称首个端到端加密大模型，基于全同态加密运行 Llama 3.1 8B，服务器全程看不到明文",
+   "summary": "在 ChatGPT 发布四周年当天，Belfort Labs 发布研究预览版 Bel-0：用户的提示和回答在模型计算过程中始终保持加密，只有用户设备能解密，平台方和云厂商都无法读取，可在浏览器试用（发布帖约 37 万曝光）。有开发者指出它在英伟达 B200 上运行 8B 模型、全程不在服务器解密，目前速度约每秒 1.7 个 token。信号：隐私敏感行业（医疗、法律、金融）的「加密推理」从论文走向可用产品，虽慢但方向值得跟踪。",
+   "links": [
+    "https://x.com/i/status/2127403163921899857",
+    "https://x.com/i/status/2127409161810133357"
+   ],
+   "topic": "belfort-bel-0-fhe-encrypted-llm",
+   "firstSeen": "2026-12-01T03:16:09+08:00"
+  },
+  {
+   "id": "d0b2d8ba41",
+   "title": "英伟达扩大国家安全与出口合规计划：要求非美国新兴云厂商强制接入 Fleet Intelligence 追踪 GPU 位置，出货后继续实地核查",
+   "summary": "据《纽约时报》及快讯（约 9 万曝光），英伟达为打击芯片走私，要求非美国的 neocloud 服务商使用其 Fleet Intelligence 工具验证 GPU 所在位置，目前已覆盖超 10 万块数据中心 GPU；公司还将继续做出货后核查，并新设全球情报/国家安全副总裁职位。此举发生在黄仁勋 12 月 1 日赴国会闭门问询之前。信号：GPU 合规追踪正变成算力租赁出海的硬门槛。",
+   "links": [
+    "https://x.com/i/status/2127453353219338601",
+    "https://x.com/i/status/2127403067100520791"
+   ],
+   "topic": "nvidia-export-compliance-fleet-intelligence-expansion",
+   "firstSeen": "2026-12-01T03:16:09+08:00"
   }
  ],
- "lastChecked": "2026-12-01T02:53:20+08:00"
+ "lastChecked": "2026-12-01T03:16:09+08:00"
 }
