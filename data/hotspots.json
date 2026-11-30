@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T22:12:44+08:00",
+ "lastUpdated": "2026-11-30T23:00:51+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58677,7 +58677,18 @@
    ],
    "topic": "weights-as-code-llm-written-weights-2026-11",
    "firstSeen": "2026-11-30T22:12:44+08:00"
+  },
+  {
+   "id": "aaf3553105",
+   "title": "Blender Guru 创始人 Andrew Price 预言：6 个月内用 Blender 的智能体将多过人类，它会像 FFmpeg 一样变成看不见的底层工具",
+   "summary": "Blender Guru / Poliigon 创始人 Andrew Price 发帖称，6 个月内使用 Blender 的 AI 智能体很可能会多过人类用户，很多人甚至不知道自己装了它——只知道让 ChatGPT 做动画就能得到动画，Blender 对他们就像 FFmpeg：从不碰、也看不到（约 5 万曝光、800+ 点赞、90+ 回复）。Blender 教程作者 Gleb Alexandrov 反驳：Blender 不是 FFmpeg，要对视觉作品有艺术掌控仍需一个能看到成形过程的创作空间，「用提示词描述视觉就像用舞蹈描述建筑」（350+ 点赞）。信号：专业创作软件正被智能体当作「后端」调用，Blender/3D 工具的 MCP 接入、提示词生成 3D 动画的模板与服务，以及「人机协作」的可视化编辑界面都有机会。",
+   "links": [
+    "https://x.com/andrewpprice/status/2127325588021289215",
+    "https://x.com/gleb_alexandrov/status/2127353315323453761"
+   ],
+   "topic": "blender-agents-outnumber-humans-2026-11",
+   "firstSeen": "2026-11-30T23:00:51+08:00"
   }
  ],
- "lastChecked": "2026-11-30T22:12:44+08:00"
+ "lastChecked": "2026-11-30T23:00:51+08:00"
 }
