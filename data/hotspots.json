@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T17:28:50+08:00",
+ "lastUpdated": "2026-11-30T17:46:01+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58484,7 +58484,18 @@
    ],
    "topic": "peter-shor-internet-dead-ai-slop",
    "firstSeen": "2026-11-30T17:28:50+08:00"
+  },
+  {
+   "id": "f1a2d46377",
+   "title": "AWS 在 re:Invent 推出 Quick Docs / Sheets / Slides：「智能体优先」的文档、表格和幻灯片，正面挑战 Office 与 Google Workspace",
+   "summary": "AWS 11 月 30 日宣布 AWS Quick 大更新：新增 Quick Docs、Quick Sheets、Quick Slides 三件套，按「智能体优先」架构设计、实时连接企业数据，让人和 Agent 在同一份文档里从初稿协作到定稿；同时推出覆盖 7 个行业的智能体/插件/连接器/技能目录，与惠普合作把 Quick 带到 AI PC 上做混合推理，并接入 Kiro、加入主动助理和语音模式。3M、安联、宝马、GoDaddy 等已在使用。信号：办公套件正被按 Agent 重写，围绕「Agent 可读写的文档/表格」做模板、行业技能包和数据连接器的中小团队有机会。",
+   "links": [
+    "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+    "https://news.ycombinator.com/item?id=50697450"
+   ],
+   "topic": "aws-quick-docs-sheets-slides-reinvent-2026",
+   "firstSeen": "2026-11-30T17:46:01+08:00"
   }
  ],
- "lastChecked": "2026-11-30T17:28:50+08:00"
+ "lastChecked": "2026-11-30T17:46:01+08:00"
 }
