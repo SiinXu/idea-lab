@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T19:42:00+08:00",
+ "lastUpdated": "2026-11-30T20:38:15+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58517,7 +58517,49 @@
    ],
    "topic": "eu-ai-envoy-industrial-blueprint-2026-11",
    "firstSeen": "2026-11-30T19:42:00+08:00"
+  },
+  {
+   "id": "e4e1751d68",
+   "title": "谷歌官方回应 Antigravity 封号风波：「用 Gemini / Antigravity 不会导致账号被封」，称是自动安全检测误报、类比银行风控",
+   "summary": "周末大批开发者刚为 Antigravity 做身份验证就被封谷歌账号后，谷歌产品负责人 Vamsi Batchu 发帖给出官方说明（约 7 万曝光、1000+ 点赞、170+ 回复）：使用 Gemini 或 Antigravity 不会让谷歌账号/Gmail 被封，此次是自动安全信号的罕见误报，类似银行反欺诈警报。《The Pragmatic Engineer》作者 Gergely Orosz 回怼（约 7 万曝光、2300+ 点赞）：银行不会凭自动信号直接停掉整个账户，而且有正当申诉流程，谷歌没有。信号：「平台单点依赖风险」重新成为开发者痛点——账号备份/迁移、多供应商 AI 编程工具切换、云账号风控申诉指南类工具和内容有需求。",
+   "links": [
+    "https://x.com/vamsibatchuk/status/2127248981067464743",
+    "https://x.com/GergelyOrosz/status/2127288635904892942"
+   ],
+   "topic": "google-antigravity-ban-official-response-2026-11",
+   "firstSeen": "2026-11-30T20:38:15+08:00"
+  },
+  {
+   "id": "d98dead138",
+   "title": "Artificial Analysis 最新智能排行：前 10 名被 Anthropic、OpenAI、谷歌包揽，Claude Fable 5.2 以 65 分居首",
+   "summary": "据流传的 Artificial Analysis 智能指数（按不同模型去重）榜单，前 10 全部来自三家：Claude Fable 5.2（65）、GPT-6.2 Astra（62）、Gemini 4 Neon（62）、Gemini 4 Carbon（60）、Claude Opus 5.5（59）、GPT-6.2 Sol（57）等（该帖约 10 万曝光、80+ 回复）。LMArena 联合创始人 Anastasios Angelopoulos 同日发帖称 Arena 厂商排名为 Anthropic、谷歌、OpenAI，「谷歌这波回归很猛」。信号：头部三强差距收窄、开源与其他厂商被挤出前十，多模型路由、按任务选模型的成本/效果对比工具更有价值。",
+   "links": [
+    "https://x.com/EinsteinBTC1/status/2127296571750625645",
+    "https://x.com/ml_angelopoulos/status/2127253831708966950"
+   ],
+   "topic": "artificial-analysis-top10-big3-2026-11",
+   "firstSeen": "2026-11-30T20:38:15+08:00"
+  },
+  {
+   "id": "6b2e033531",
+   "title": "SK 海力士据报将在英特尔俄亥俄 New Albany 园区建首座美国 DRAM 晶圆厂，独立运营、12 月动工",
+   "summary": "据韩国《每日经济新闻》报道（半导体博主 Jukan 转述，约 6 万曝光），SK 海力士计划在英特尔位于俄亥俄州 New Albany 的厂址建设其首座美国 DRAM 前道晶圆厂，原定 10 月动工因美国选举推迟，此前传闻的合资方案取消、改为独立运营；X 新闻汇总称其拟 12 月动工以赶在年底前拿到美国税收抵免，消息带动股价大涨约 11%，美光、闪迪等存储股同步反弹。信号：AI 带动的 HBM/DRAM 需求继续推动产能本土化，存储涨价与供应链追踪类数据产品有关注度。",
+   "links": [
+    "https://x.com/jukan05/status/2127319162397794420"
+   ],
+   "topic": "sk-hynix-ohio-dram-fab-2026-11",
+   "firstSeen": "2026-11-30T20:38:15+08:00"
+  },
+  {
+   "id": "6e9521cc43",
+   "title": "美国 MATCH 法案引欧洲强烈反弹：要求荷兰等盟友 150 天内跟进对华光刻机出口管制，被批「直接攻击 ASML」",
+   "summary": "两党提出的 H.R. 8170「MATCH 法案」要求荷兰等盟友在 150 天内对齐美国对 ASML 光刻机等先进设备的出口限制，否则面临处罚。评论员 Arnaud Bertrand 发长帖称这本该是欧洲的「巨大丑闻」——欧洲唯一真正世界级的科技公司 ASML 正被美国用域外立法决定能卖给谁、甚至哪些机器能维修（约 20 万曝光、4200+ 点赞、近 1200 转发）。信号：芯片出口管制进一步域外化，半导体供应链合规、出口管制条款追踪与解读服务需求上升。",
+   "links": [
+    "https://x.com/RnaudBertrand/status/2127249506404347942"
+   ],
+   "topic": "us-match-act-asml-2026-11",
+   "firstSeen": "2026-11-30T20:38:15+08:00"
   }
  ],
- "lastChecked": "2026-11-30T19:42:00+08:00"
+ "lastChecked": "2026-11-30T20:38:15+08:00"
 }
