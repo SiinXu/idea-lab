@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T16:32:05+08:00",
+ "lastUpdated": "2026-11-30T17:28:50+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58473,7 +58473,18 @@
    ],
    "topic": "yc-rfs-13-ideas-update-2026-11",
    "firstSeen": "2026-11-30T16:32:05+08:00"
+  },
+  {
+   "id": "198333c30c",
+   "title": "量子算法先驱 Peter Shor：「互联网正式死了，被 AI 杀死的」——搜一首狄金森谜语诗，谷歌结果被 AI 生成内容淹没",
+   "summary": "Shor 算法提出者、MIT 教授 Peter Shor 发帖称「The Internet is officially dead, killed by AI」（约 33 万曝光、2300+ 点赞）。据 X 新闻汇总，起因是他在谷歌搜索艾米莉·狄金森的谜语诗「A winged spark doth soar about」时，结果被 AI 生成的错误/垃圾内容占据；网友调侃这是「Dead Internet 假说的 AI 辅助证明」。信号：「AI 垃圾内容污染搜索」从网民抱怨扩散到顶级学者，带溯源/可信来源标注的搜索、原始资料检索和内容真伪检测工具仍有需求。",
+   "links": [
+    "https://x.com/i/status/2127195683803586799",
+    "https://x.com/i/status/2127242316729426265"
+   ],
+   "topic": "peter-shor-internet-dead-ai-slop",
+   "firstSeen": "2026-11-30T17:28:50+08:00"
   }
  ],
- "lastChecked": "2026-11-30T16:32:05+08:00"
+ "lastChecked": "2026-11-30T17:28:50+08:00"
 }
