@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T07:31:50+08:00",
+ "lastUpdated": "2026-11-30T08:08:58+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57554,7 +57554,29 @@
    ],
    "topic": "nikita-bier-agents-blocked-custom-chromium",
    "firstSeen": "2026-11-30T07:31:50+08:00"
+  },
+  {
+   "id": "d29d74c643",
+   "title": "「我和 Claude 发现了一颗矮行星候选体」：Rubin 天文台数据 + 测试 500 亿条轨道，在公开档案里找回 2013–2019 年的 13 张旧图像，直径约 590 公里、已报小行星中心，HN 上升中",
+   "summary": "Joshua Wolk（Macrogrants，合作者 Will DePue、Luke Farritor）发文：他们和 Claude 在智利鲁宾天文台 2025 年银河拥挤区域的数据里发现一个天体线索，但一周内在旧巡天里都找不到；期间新发布的 Claude Fable 5.2 发现了轨道代码里的一个 bug，修好后他们用约 500 亿条候选轨道去比对公开的旧望远镜图像，命中一条——该天体出现在 2013–2019 年暗能量相机（DECam）和 CFHT 的 13 张档案图像中，加上 2025 年观测共 12 年轨迹，单一轨道拟合误差在 0.08 角秒以内。估计直径约 590 公里（462–707 公里，可能超过 1000 公里），目前距离约为冥王星的两倍，轨道 32–79 AU、周期约 410 年，按大小约排太阳系已知天体第 50 位，是矮行星的边缘候选；已提交小行星中心，由 Rubin 太阳系团队天文学家 Mario Juric 核实。信号：「AI + 公开科学数据档案」让小团队也能做出真发现，类似的公开数据挖掘（天文、基因、气候）和「AI 科研助手」工具值得关注。",
+   "links": [
+    "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "https://news.ycombinator.com/item?id=50693649"
+   ],
+   "topic": "claude-rubin-dwarf-planet-candidate",
+   "firstSeen": "2026-11-30T08:08:58+08:00"
+  },
+  {
+   "id": "7ed8d8b312",
+   "title": "Antigravity 秒封后续：当事人 @itsnoahd 账号已解封，称原因是账号长期不用 + 激活了赠送试用触发风控，并非 Antigravity 本身；但「一个 AI 产品连坐封掉 Gmail/Drive/相册」的批评仍在扩散",
+   "summary": "前天因为给谷歌智能体 IDE Antigravity 做身份验证而被整个封号的开发者 @itsnoahd 发更新（约 40 万曝光）：账号已经解封；他说这几周一直在和 DeepMind 的人沟通，对方（含 Logan Kilpatrick 团队）很重视反馈，并澄清根因是几件事叠加——这个账号很久没用，再加上激活了别人赠送的试用，触发了欺诈风控，而不是使用 Antigravity 本身导致。不过安全从业者 Paul Walsh 等人的帖子（近 10 万曝光）仍在批评：谷歌因为单个 AI 产品的「疑似违规」就封掉用户的 Gmail、Drive、Google Photos 等全部服务，在证明违规之前就把人锁在整个数字生活之外。信号：大平台「一号通」风控的连带风险成为开发者共识，账号隔离、数据备份/导出自动化、申诉指南类工具和内容有需求。",
+   "links": [
+    "https://x.com/itsnoahd/status/2127063986550034473",
+    "https://x.com/Paul__Walsh/status/2127132270763082224"
+   ],
+   "topic": "antigravity-ban-unbanned-followup",
+   "firstSeen": "2026-11-30T08:08:58+08:00"
   }
  ],
- "lastChecked": "2026-11-30T07:31:50+08:00"
+ "lastChecked": "2026-11-30T08:08:58+08:00"
 }
