@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T21:27:44+08:00",
+ "lastUpdated": "2026-11-30T21:46:44+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58623,7 +58623,29 @@
    ],
    "topic": "nvdriver-rust-open-nvidia-driver-2026-11",
    "firstSeen": "2026-11-30T21:27:44+08:00"
+  },
+  {
+   "id": "f2b4c97b67",
+   "title": "Snapdeal 创始人 Kunal Bahl：大多数人很快会用 AI 智能体订机票和酒店，品牌忠诚和精美界面将失效，最低价 + 最干净 API 的平台通吃",
+   "summary": "Snapdeal / Titan Capital 联合创始人 Kunal Bahl 发帖称，大多数人很快会通过 AI 智能体预订机票和酒店；当智能体替人购物时，品牌忠诚度和花哨 UI 不再重要，价格最低、API 最干净的平台会拿走不成比例的需求（约 3 万曝光、450+ 点赞、100+ 回复）。有用户回复称已提前体验某「智能体原生 OTA」6 周、订了 5 趟行程（含 1 趟国际），「所有摩擦都消失了」，最大好处是打理行李、选座等附加项。信号：旅游/酒店供给侧需要「对智能体友好」的 API 和结构化数据，面向小酒店、民宿、旅行社的 Agent-ready 改造（MCP/开放 API、llms.txt、实时价格库存）是一周内可落地的服务。",
+   "links": [
+    "https://x.com/1kunalbahl/status/2127323178494054819",
+    "https://x.com/ku1deep/status/2127333140024996147"
+   ],
+   "topic": "ai-agents-travel-booking-kunal-bahl-2026-11",
+   "firstSeen": "2026-11-30T21:46:44+08:00"
+  },
+  {
+   "id": "eba37f589e",
+   "title": "开发 8 年的 Roc 编程语言发布首个正式版本 0.1.0：主打「快、友好、函数式」，编译快过 Go、运行接近 Rust",
+   "summary": "Roc 语言作者 Richard Feldman 11 月 30 日宣布，历经 8 年开发的 Roc 发布首个编号版本 0.1.0，登上 Hacker News。Roc 的口号是「fast, friendly, functional」，目标是编译速度快过 Go、生成程序运行速度接近 Rust，并提供主流语言没有的安全与可靠性保证；0.1.0 可编译为独立二进制（自带热重载）或 WebAssembly，结合 Hindley-Milner 类型推断、纯度推断和静态分派，并用独特的「平台 + 应用」体系在底层语言之上构建而不靠有损的 FFI。信号：新语言在 AI 编程时代仍有开发者关注，Roc 入门教程、与 AI 编程助手配合的模板会有早期流量。",
+   "links": [
+    "https://rtfeldman.com/roc-0.1.0",
+    "https://news.ycombinator.com/item?id=50698834"
+   ],
+   "topic": "roc-lang-0-1-0-2026-11",
+   "firstSeen": "2026-11-30T21:46:44+08:00"
   }
  ],
- "lastChecked": "2026-11-30T21:27:44+08:00"
+ "lastChecked": "2026-11-30T21:46:44+08:00"
 }
