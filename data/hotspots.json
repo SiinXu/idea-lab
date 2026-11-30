@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T05:17:13+08:00",
+ "lastUpdated": "2026-12-01T05:29:27+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59123,7 +59123,29 @@
    ],
    "topic": "bug-bounty-site-prompt-injects-hackbots",
    "firstSeen": "2026-12-01T05:17:13+08:00"
+  },
+  {
+   "id": "9afb324f0c",
+   "title": "113KB 纯汇编操作系统升级：无 Linux、无磁盘，裸机 CPU 跑 2.5B 模型，一句「flappy bird」就现场写出汇编游戏、汇编并运行",
+   "summary": "开发者 Alexey Fateev 发布新版 zero-app-os（约 6 万曝光）：整个多重引导内核仅 115,160 字节、19,138 行手写 NASM，开机直接进入 64 位长模式并唤醒所有 CPU 核心，在裸机 CPU 上运行 2.5B 的 MiniCPM 模型；用户输入提示后，模型现场生成 x86-64 汇编程序、运行时汇编并启动，还能修复自身的 CPU 故障。训练复盘：纯 SFT 在留出提示上编译成功率为 0，改用 4 张 RTX 3090、对 16 个裸机 QEMU KVM「判官」跑 120 步 GRPO 后，零样本编译率升到 56.2%。信号：「模型即操作系统」的极简实验继续走红，可验证环境 + 强化学习是让小模型学会专业任务的有效路径。",
+   "links": [
+    "https://x.com/i/status/2127470584405565897",
+    "https://x.com/i/status/2127470593767510400"
+   ],
+   "topic": "zero-app-os-113kb-assembly-2b-llm",
+   "firstSeen": "2026-12-01T05:29:27+08:00"
+  },
+  {
+   "id": "3babdf45fe",
+   "title": "德国火箭公司 Isar Aerospace 发布 50 吨级部分可复用重型火箭 Spectrum Super Heavy，目标 2031 年首飞",
+   "summary": "Isar Aerospace 在慕尼黑新总部公布 Spectrum Super Heavy（快讯约 7.8 万曝光）：部分可复用的重型运载火箭，近地轨道运力约 50 吨，采用不锈钢贮箱和甲烷/液氧发动机，目标 2031 年首飞。欧洲航天圈评论称欧洲「急需一枚大型可复用火箭」，2031 年目标虽激进但值得期待。信号：欧洲在发射主权上加速追赶 SpaceX，商业航天供应链与发射服务迎来新一轮机会。",
+   "links": [
+    "https://x.com/i/status/2127388517944754194",
+    "https://x.com/i/status/2127438144349909482"
+   ],
+   "topic": "isar-aerospace-spectrum-super-heavy",
+   "firstSeen": "2026-12-01T05:29:27+08:00"
   }
  ],
- "lastChecked": "2026-12-01T05:17:13+08:00"
+ "lastChecked": "2026-12-01T05:29:27+08:00"
 }
