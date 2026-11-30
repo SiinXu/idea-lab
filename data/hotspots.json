@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T03:44:16+08:00",
+ "lastUpdated": "2026-12-01T03:59:23+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59068,7 +59068,18 @@
    ],
    "topic": "ontario-ai-strategy-data-centre-playbook",
    "firstSeen": "2026-12-01T03:44:16+08:00"
+  },
+  {
+   "id": "c67c23ac0b",
+   "title": "Hugging Face 开源 Inkling-2-Mini-pi-adapted：把 Thinking Machines 小模型专门适配开源编程智能体 Pi，同样成绩用时从 60 分钟降到 25 分钟",
+   "summary": "Hugging Face 发布 Inkling-2-Mini 针对 Pi 编程框架的强化学习微调版，同时公开 GGUF、训练配方、评测轨迹和数据（发布帖约 5.4 万曝光）。官方数据：在 1 小时预算内 Terminal-Bench 2.1 pass@3 从 56.2% 升到 70.8%，25 分钟即可达到原模型 60 分钟的成绩；两者都能解的任务上输出 token 少 38–40%、工具调用少 22–33%，SWE-bench Pro 困难子集 pass@1 从 66.7 升到 70.6。信号：「模型 × 特定智能体框架」的专项适配成为开源小模型提效新路径，本地编程智能体更实用。",
+   "links": [
+    "https://x.com/i/status/2127438618348146891",
+    "https://x.com/i/status/2127428970312516033"
+   ],
+   "topic": "hf-inkling-2-mini-pi-adapted",
+   "firstSeen": "2026-12-01T03:59:23+08:00"
   }
  ],
- "lastChecked": "2026-12-01T03:44:16+08:00"
+ "lastChecked": "2026-12-01T03:59:23+08:00"
 }
