@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T09:26:20+08:00",
+ "lastUpdated": "2026-11-30T09:46:17+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57620,7 +57620,19 @@
    ],
    "topic": "designers-must-ship-frontend",
    "firstSeen": "2026-11-30T09:26:20+08:00"
+  },
+  {
+   "id": "490f49711c",
+   "title": "彭博深度：亚马逊在 AWS 之外的数据中心测试 Trainium 芯片、适配第三方网络设备，准备直接卖给其他公司，召回前 AWS 高管 Mike Clayville 制定销售策略，首批交付预计 2027 年底",
+   "summary": "彭博 11 月 29 日发布长篇报道《亚马逊的 AI 芯片野心让它走上与英伟达竞争之路》：亚马逊正在 AWS 以外的数据中心测试自研 Trainium AI 芯片，并让它兼容第三方网络设备，为直接对外销售做准备；已召回前 AWS 高管 Mike Clayville 负责制定销售策略，首批发往客户自建数据中心的出货预计在 2027 年底，最初卖的是开箱即用的 Trainium 整机系统，之后可能连 Graviton CPU 一起卖。背景：亚马逊 Q3 财报称芯片业务同比三位数增长，Graviton 和 Trainium 的收入承诺各增长 20 倍以上，并开源了让 PyTorch 代码直接跑在 Trainium 上的 TorchNeuron。X 上相关帖子约 4 万曝光。信号：英伟达之外的 AI 算力供给多元化在加速，Trainium/TPU 推理成本对比、迁移指南、多芯片推理部署工具有内容和工具机会。",
+   "links": [
+    "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+    "https://x.com/i/status/2127179500282896793",
+    "https://www.aboutamazon.com/news/company-news/amazon-custom-chips-demand-q3-2026-earnings"
+   ],
+   "topic": "amazon-trainium-direct-sales-bloomberg",
+   "firstSeen": "2026-11-30T09:46:17+08:00"
   }
  ],
- "lastChecked": "2026-11-30T09:26:20+08:00"
+ "lastChecked": "2026-11-30T09:46:17+08:00"
 }
