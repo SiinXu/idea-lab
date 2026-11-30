@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T13:10:51+08:00",
+ "lastUpdated": "2026-11-30T13:16:59+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57691,6 +57691,63 @@
    "firstSeen": "2026-11-30T11:15:33+08:00"
   },
   {
+   "id": "4505b253ce",
+   "title": "「AI 何时取代你的职业」散点图刷屏：John LeFevre 用美国劳工统计局薪资数据 + Grok 估算各职业被 AI 接管的年份，406 万曝光、1450+ 回复争论不休",
+   "summary": "前投行人 John LeFevre 发布一张散点图：横轴为美国劳工统计局（BLS）各职业薪资，纵轴为 Grok 估算的「AI 能完成该职业大部分工作」的年份。帖子约 406 万曝光、6200+ 赞、4400+ 收藏、1450+ 回复，跟帖有人挑出「飞行员看起来很安全」等结论，也有大量人质疑 Grok 估算缺乏依据。信号：「我的工作会不会被 AI 取代」仍是大众最高流量话题之一；可做按职业查询的 AI 替代风险/技能转型工具、职业对比可视化页面或面向普通人的转岗建议内容。",
+   "links": [
+    "https://x.com/i/status/2127063491098161172",
+    "https://x.com/i/status/2127102737813004638"
+   ],
+   "topic": "ai-job-replacement-chart-lefevre",
+   "firstSeen": "2026-11-30T11:45:42+08:00"
+  },
+  {
+   "id": "6542b3c9f0",
+   "title": "Floodgates：循环（looped）语言模型自推测解码新方法，在 7 个模型、5 个基准上最高提速 7.5 倍且输出无损，代码已开源",
+   "summary": "arXiv 论文《Looped Models are Fast Multi-Token Predictors》提出 Floodgates：在循环语言模型的浅层循环后附加一段 mask token，用 LoRA 训练其并行草拟多个未来 token，再由深层循环验证。作者称在 7 个模型、5 个基准、多种 batch 和贪心/采样解码下，它在多数情况下是最快的无损解码方法，最高 7.5 倍加速；代码在 GitHub（MisakiTaro0414/floodgates）。HN 上以「AI 文本生成快 7.5 倍且不改变输出」登上首页。信号：推理成本/速度优化仍是热门方向，适合做论文解读、推理加速方法对比与本地部署实测内容。",
+   "links": [
+    "https://arxiv.org/abs/2611.33896",
+    "https://news.ycombinator.com/item?id=50694426",
+    "https://github.com/MisakiTaro0414/floodgates"
+   ],
+   "topic": "floodgates-looped-model-decoding",
+   "firstSeen": "2026-11-30T11:45:42+08:00"
+  },
+  {
+   "id": "7aad538848",
+   "title": "HN 热帖《自托管软件开发工厂》：开发者在家用常开主机 + VPN + 每项目一台虚拟机，让一群编码智能体 24 小时干活，从硬件、网络、虚拟化到 harness 全流程拆解",
+   "summary": "Dmitry Kudryavtsev 发文介绍他 vibe coding 出的「远程、智能体化、完全自托管的软件开发工厂」：把原来跑在 MacBook 上的多台虚拟机迁到家里一台常开机器，通过 VPN 随时接入，每个项目一台 VM，里面跑编码智能体 harness，自己只负责监控和验收。文章按硬件、网络、虚拟化、软件、harness 分层讲解，登上 HN 首页。信号：「个人 24/7 智能体工位」从云端转向自托管家用服务器，适合做搭建教程、硬件/方案清单、远程监控面板等工具或内容。",
+   "links": [
+    "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+    "https://news.ycombinator.com/item?id=50693617"
+   ],
+   "topic": "self-hosted-agent-dev-factory",
+   "firstSeen": "2026-11-30T11:45:42+08:00"
+  },
+  {
+   "id": "356352b03f",
+   "title": "蓝藻能在模拟火星条件下存活并适应：用模拟火星土壤浸出液 + 合成人尿 + 纯 CO₂ 培养，生长与膜脂组成明显改变，为深空生命支持系统铺路",
+   "summary": "意大利卡利亚里大学团队的实验显示，蓝藻 Synechococcus nidulans CCALA 188 在由模拟火星风化层浸出液和合成人尿配成的培养液、加压纯二氧化碳大气下仍能存活，并显著改变生化组成和膜脂结构。研究面向利用当地资源（ISRU）的生物再生生命支持系统，登上 HN 首页。信号：太空生物制造/火星生命支持是航天热度之外的硬科技科普素材，适合做科普图解、太空农业/生命支持方向追踪内容。",
+   "links": [
+    "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+    "https://news.ycombinator.com/item?id=50693623"
+   ],
+   "topic": "cyanobacteria-mars-conditions",
+   "firstSeen": "2026-11-30T11:45:42+08:00"
+  },
+  {
+   "id": "2a05b3b306",
+   "title": "Simon Willison 上 Lenny 播客谈「AI 编程悖论」：近 6 个月 98% 代码由 AI 写，却比以往更累、更耗脑",
+   "summary": "27 年工程经验的 Simon Willison 第二次做客 Lenny Rachitsky 播客，称过去半年 98% 的代码由 AI 生成，但自己从未如此忙碌、智力上如此疲惫；还谈到工程师面对的「深蓝时刻」焦虑、放不下 AI 的「AI 狂热」状态、每个工程师都需要一个营销合伙人、提示注入或许能被解决，以及用一句话提示氛围编程做出第一款游戏。预告帖 8 万+ 曝光，引发对「AI 自动化日常编码、反而加重关键决策负担」的讨论。信号：AI 编程疲劳/开发者心理与「工程师+营销」组合是开发者内容和工具的选题方向。",
+   "links": [
+    "https://x.com/i/status/2127139254367338638",
+    "https://x.com/i/status/2127200261739618540",
+    "https://youtu.be/izuAcwXLDso"
+   ],
+   "topic": "simon-willison-lenny-ai-coding-paradox",
+   "firstSeen": "2026-11-30T12:27:49+08:00"
+  },
+  {
    "id": "0201628bbf",
    "title": "Show HN: Appstore for your AI (that also checks for malware)",
    "summary": "Hacker News · 2 points · Show HN: Appstore for your AI (that also checks for malware)",
@@ -58268,7 +58325,40 @@
    ],
    "topic": "",
    "firstSeen": "2026-11-30T13:10:51+08:00"
+  },
+  {
+   "id": "bff1c51cc2",
+   "title": "传英伟达 Q4 再砍 20–30% 游戏显卡供货：RTX 50 缺货或持续到明年 1 月，板卡厂已在涨价、转推 RTX 3060/3050",
+   "summary": "VideoCardz 援引国内渠道论坛「板卡频道」称，英伟达已通知显卡合作伙伴，将 2026 年 11 月至 2027 年 1 月这一季度的游戏/消费级 GPU 配额再削减 20–30%（标注为传闻，未说明涉及哪些型号、是否限于中国市场）。此前已有厂商建议经销商主推老款 RTX 3060/3050，七彩虹上调了 RTX 50 系渠道价。登上 HN 首页。信号：AI 算力挤占消费级显卡产能，装机/二手显卡价格追踪、云游戏和云 GPU 租用替代方案是可做的内容和工具方向。",
+   "links": [
+    "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+    "https://news.ycombinator.com/item?id=50694304"
+   ],
+   "topic": "nvidia-gaming-gpu-supply-cut-q4-2026",
+   "firstSeen": "2026-11-30T13:16:59+08:00"
+  },
+  {
+   "id": "d8879da5f1",
+   "title": "HN 热帖《机器人学习的终结与最后的研究议程》：机器人学习正被「苦涩的教训」吞没，将走 LLM 老路——大规模模仿学习预训练 + 仿真 RL 后训练",
+   "summary": "Kyle Vedder 撰文认为，机器人学习会像大语言模型一样被规模化路线收编：先用模仿学习做大规模预训练，再在仿真环境里用强化学习做后训练；剩下真正值得做的研究是把 RL 引入训练栈，走「真实→传统仿真→真实」的闭环。文章回顾了 LLM 从网络语料模仿学习到精选数据 + RL 后训练的演进，并类比到机器人。信号：具身智能/人形机器人热度下，「仿真数据 + RL 后训练」相关工具、数据集和科普解读有内容与产品空间。",
+   "links": [
+    "https://vedder.io/misc/end_of_robot_learning.html",
+    "https://news.ycombinator.com/item?id=50692592"
+   ],
+   "topic": "end-of-robot-learning-vedder",
+   "firstSeen": "2026-11-30T13:16:59+08:00"
+  },
+  {
+   "id": "595ecc5724",
+   "title": "Cloudflare Radar 后量子加密采用率页面登上 HN 热榜：实时展示互联网流量中后量子加密（PQ）握手的占比",
+   "summary": "Cloudflare Radar 的「Post-Quantum Encryption Adoption」页面在 HN 获得 160+ 分，按流量展示经 Cloudflare 的 HTTPS 连接中使用后量子密钥交换的比例及趋势，引发对浏览器、服务端和各国 PQ 迁移进度的讨论。信号：「先存后解」威胁推动后量子迁移进入实操阶段，适合做站点 PQ 支持检测工具、迁移清单和科普内容。",
+   "links": [
+    "https://radar.cloudflare.com/post-quantum",
+    "https://news.ycombinator.com/item?id=50693569"
+   ],
+   "topic": "cloudflare-radar-post-quantum-adoption",
+   "firstSeen": "2026-11-30T13:16:59+08:00"
   }
  ],
- "lastChecked": "2026-11-30T13:10:51+08:00"
+ "lastChecked": "2026-11-30T13:16:59+08:00"
 }
