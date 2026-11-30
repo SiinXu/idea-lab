@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T21:46:44+08:00",
+ "lastUpdated": "2026-11-30T21:53:01+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58645,7 +58645,28 @@
    ],
    "topic": "roc-lang-0-1-0-2026-11",
    "firstSeen": "2026-11-30T21:46:44+08:00"
+  },
+  {
+   "id": "25de172961",
+   "title": "Anthropic CEO Amodei 发布《We Must Pace the Frontier》第二部分：提出 AI 立法五原则，含「递归自我改进限速」，并宣布下一代模型预训练推迟至少 6 周",
+   "summary": "Dario Amodei 11 月 30 日发帖介绍新文章（发帖约 1 小时即近 5 万曝光、900+ 点赞、240+ 回复）：延续第一部分「必须放慢 AI 前沿进展、让安全跟上」的主张，第二部分提出 AI 立法五项原则，包括对「递归自我改进」设速度上限，确保人类始终参与 AI 研发环节；同时公开 Anthropic 自己采取的措施，例如把下一代模型的预训练推迟至少 6 周以加强安全与对齐。X 新闻汇总还提到暂缓模型发布、训练后增加 14 天等待期、调派数十名员工转做安全等。信号：头部实验室主动「踩刹车」并推动立法，AI 安全合规、模型发布治理与政策解读内容会持续升温。",
+   "links": [
+    "https://x.com/DarioAmodei/status/2127395811915145423"
+   ],
+   "topic": "amodei-pace-the-frontier-part2-2026-11",
+   "firstSeen": "2026-11-30T21:53:01+08:00"
+  },
+  {
+   "id": "79a82678cb",
+   "title": "George Hotz（geohot）博文《AI 现在比我聪明了》：Astra 6.2 小块代码写得比他好，Gemini Neon 写 GPU 内核超过他，Fable 5.2 指挥一群 Opus 做出更快的服务器",
+   "summary": "tinygrad 创始人 George Hotz 发文称，Astra 6.2 是第一个在编程「微操」上超过他的模型：他让各模型做 CMU 10-411 第一周作业，只有 Astra 零失败隐藏测试，代码长度只有 Kimi、Opus、GLM 的三分之一；Gemini Neon 是第一个写 GPU 内核比他强的模型，「我一直设想的 tinygrad 内核搜索原来就是一个 LLM」；他还让 Fable 5.2 指挥多个 Opus 开发基于 tinygrad 的推理服务器，性能超过他自己能做到的。他承认此前认为这套方法会见顶是错的，并称这让他更认真看待 AI 安全（Hacker News 热帖）。信号：顶级工程师公开「认输」，多模型分工协作（一个模型当指挥、多个当执行）正成为高阶用法，相关编排工具与实战教程有需求。",
+   "links": [
+    "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+    "https://news.ycombinator.com/item?id=50699176"
+   ],
+   "topic": "geohot-ai-smarter-than-me-2026-11",
+   "firstSeen": "2026-11-30T21:53:01+08:00"
   }
  ],
- "lastChecked": "2026-11-30T21:46:44+08:00"
+ "lastChecked": "2026-11-30T21:53:01+08:00"
 }
