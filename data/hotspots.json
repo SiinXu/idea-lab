@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T03:59:23+08:00",
+ "lastUpdated": "2026-12-01T04:11:50+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59079,7 +59079,18 @@
    ],
    "topic": "hf-inkling-2-mini-pi-adapted",
    "firstSeen": "2026-12-01T03:59:23+08:00"
+  },
+  {
+   "id": "e92711a143",
+   "title": "加拿大太空网络公司 Kepler Communications 完成 4.3 亿美元 D 轮：Georgian 领投，扩建「天上的实时数据中继与算力」星座",
+   "summary": "多伦多的 Kepler Communications 宣布 4.3 亿美元（约 6.15 亿加元）D 轮融资，由 Georgian 领投，被称为加拿大创业史上最大的融资之一（官方帖与投资方帖）。资金将用于扩建其约 33 颗卫星的光学数据中继网络、增加星上算力，并推进「主权 ISR」（情报、监视与侦察）能力，目标成为「天上的算力首选」。信号：太空数据中继与在轨计算正成为国防与 AI 基础设施交叉的融资热点。",
+   "links": [
+    "https://x.com/i/status/2127405293776867344",
+    "https://x.com/i/status/2127389117176774779"
+   ],
+   "topic": "kepler-communications-430m-series-d",
+   "firstSeen": "2026-12-01T04:11:50+08:00"
   }
  ],
- "lastChecked": "2026-12-01T03:59:23+08:00"
+ "lastChecked": "2026-12-01T04:11:50+08:00"
 }
