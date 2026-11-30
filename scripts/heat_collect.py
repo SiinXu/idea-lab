@@ -57,6 +57,7 @@ def main():
             for r in rows:lines.append({'ts':ts,'src':k,'title':r['title'][:200],'link':r['link'],'rank':r['rank'],'p':r['p'],'raw':r['raw'],**({'disc':r['disc']} if r.get('disc') else {}),**({'geo':r['geo']} if r.get('geo') else {})})
             stat[k]=len(rows)
         except Exception as e:stat[k]='ERR '+str(e)[:80]
+    os.makedirs('data/heat', exist_ok=True)
     p=f'data/heat/{ts[:7]}.jsonl'
     if not dry:
         seen=set()
