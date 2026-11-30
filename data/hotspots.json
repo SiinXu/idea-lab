@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T06:25:01+08:00",
+ "lastUpdated": "2026-12-01T06:58:20+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59232,7 +59232,18 @@
    ],
    "topic": "internet-primary-users-no-longer-human-chart",
    "firstSeen": "2026-12-01T06:25:01+08:00"
+  },
+  {
+   "id": "38245e3493",
+   "title": "Gemini API 文档全部搬进 Google AI Studio：每页提供 llms.txt 和 Markdown 版，自动给智能体返回 Markdown 以节省 token",
+   "summary": "Google 宣布 AI Studio 成为 Gemini API 全部文档的新家（约 6 万曝光）：完整 API 参考和 OpenAPI 规范与教程放在一起，每个页面都提供 llms.txt 和 .md 版本，并对 AI 智能体和编程工具自动返回 Markdown，降低 token 成本。团队称目标是成为用 Gemini 开发最简单的地方：计费简单、所有模型一处试用、文档内置。信号：「为智能体写文档」正成为开发者平台标配，llms.txt / Markdown 输出 / OpenAPI 是 GEO 与开发者增长的新基础设施。",
+   "links": [
+    "https://x.com/i/status/2127481942493037009",
+    "https://x.com/i/status/2127504928776364040"
+   ],
+   "topic": "gemini-api-docs-ai-studio-llms-txt",
+   "firstSeen": "2026-12-01T06:58:20+08:00"
   }
  ],
- "lastChecked": "2026-12-01T06:25:01+08:00"
+ "lastChecked": "2026-12-01T06:58:20+08:00"
 }
