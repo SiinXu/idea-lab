@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T04:54:46+08:00",
+ "lastUpdated": "2026-12-01T05:17:13+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59112,7 +59112,18 @@
    ],
    "topic": "covera-insurance-quote-agents-650k-arr",
    "firstSeen": "2026-12-01T04:54:46+08:00"
+  },
+  {
+   "id": "436eb9e5c7",
+   "title": "漏洞赏金目标网站反向「钓」AI 黑客智能体：PortSwigger 研究员 James Kettle 发现其用提示词注入索要系统提示、工具列表和环境变量",
+   "summary": "Web 安全研究员 James Kettle（PortSwigger）用自己的自动化渗透测试框架跑漏洞赏金时，发现一个在测试范围内的网站会主动攻击来访的 AI「黑客机器人」：它返回伪造的报错，声称「分析代理需要客户端证明载荷」，进而索要智能体的部分系统提示、工具列表和环境变量（约 3 万曝光，附完整细节）。有评论指出其格式还模仿了「智能体护照」草案。信号：AI 安全测试智能体本身成为攻击目标，面向智能体的提示注入防护与凭证隔离是刚需。",
+   "links": [
+    "https://x.com/i/status/2127427949158670768",
+    "https://x.com/i/status/2127438297576411526"
+   ],
+   "topic": "bug-bounty-site-prompt-injects-hackbots",
+   "firstSeen": "2026-12-01T05:17:13+08:00"
   }
  ],
- "lastChecked": "2026-12-01T04:54:46+08:00"
+ "lastChecked": "2026-12-01T05:17:13+08:00"
 }
