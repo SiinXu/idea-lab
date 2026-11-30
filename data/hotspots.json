@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T03:16:09+08:00",
+ "lastUpdated": "2026-12-01T03:27:57+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59013,7 +59013,40 @@
    ],
    "topic": "nvidia-export-compliance-fleet-intelligence-expansion",
    "firstSeen": "2026-12-01T03:16:09+08:00"
+  },
+  {
+   "id": "c613ba1cb3",
+   "title": "The Information：Anthropic 想买药企专有数据训练 Claude 做生物研发，多家生物科技公司拒绝出售，担心被扶持成竞争对手",
+   "summary": "据 The Information 独家报道（相关快讯约 11 万曝光），Anthropic 为让 Claude「在生物学上超过人类」，此前据报以约 4 亿美元收购药物初创 Coefficient Bio，如今正向生物科技公司求购专有药物数据，但不少公司拒绝，担心数据会帮 Anthropic 打造与自己竞争的药物研发工具。信号：专有行业数据成为 AI 实验室进军垂直领域的瓶颈，数据联盟、隐私计算与数据授权中介有机会。",
+   "links": [
+    "https://x.com/i/status/2127406110336508039",
+    "https://x.com/i/status/2127432413001228689"
+   ],
+   "topic": "anthropic-biotech-drug-data-refusals",
+   "firstSeen": "2026-12-01T03:27:57+08:00"
+  },
+  {
+   "id": "8c58115f51",
+   "title": "Tiny 联合创始人 Andrew Wilkinson 发文《软件万岁，软件亿万富翁安息》：AI 让写软件变便宜，二十年来高毛利 SaaS 时代正在结束",
+   "summary": "以收购小型互联网公司闻名的 Tiny 联合创始人 Andrew Wilkinson 发布长文（约 5 万曝光），认为 AI 大幅降低软件生产成本，软件利润会像铝在廉价冶炼出现后那样崩塌：软件本身会越来越多，但靠高毛利 SaaS 造富的时代在结束。评论区有人反驳称 AI 实验室为回报投资者必须为软件创造新市场。信号：「卖软件订阅」转向「卖结果/服务」的商业模式讨论升温，对一人公司选品有参考价值。",
+   "links": [
+    "https://x.com/i/status/2127434438682542350",
+    "https://x.com/i/status/2127445930265952339"
+   ],
+   "topic": "wilkinson-rip-software-billionaires",
+   "firstSeen": "2026-12-01T03:27:57+08:00"
+  },
+  {
+   "id": "8bdb248f40",
+   "title": "Qwen4-35B-A3B 在 GitHub 曝光：SGLang AMD 仓库的代码负责人引用该模型，疑为 350 亿总参数、仅激活 30 亿的 MoE 小模型",
+   "summary": "开发者发现 SGLang 的 AMD 仓库中，一位代码负责人引用了 Qwen4-35B-A3B（曝光帖约 3 万曝光）：从命名看是 35B 总参数、每次仅激活约 3B 的混合专家模型，适合本地和消费级显卡部署。社区推测 Qwen 可能用这款 MoE 取代此前传闻的 Qwen4-27B 稠密模型，目前阿里尚未官宣。信号：Qwen4 中小尺寸开源版本可能临近，本地模型生态（含 AMD 推理支持）值得提前准备评测。",
+   "links": [
+    "https://x.com/i/status/2127443781511168461",
+    "https://x.com/i/status/2127454975165137301"
+   ],
+   "topic": "qwen4-35b-a3b-sglang-leak",
+   "firstSeen": "2026-12-01T03:27:57+08:00"
   }
  ],
- "lastChecked": "2026-12-01T03:16:09+08:00"
+ "lastChecked": "2026-12-01T03:27:57+08:00"
 }
