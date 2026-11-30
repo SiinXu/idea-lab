@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T05:43:09+08:00",
+ "lastUpdated": "2026-12-01T05:58:43+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59178,7 +59178,39 @@
    ],
    "topic": "halmos-codex-antibacterial-peptides-lab-api",
    "firstSeen": "2026-12-01T05:43:09+08:00"
+  },
+  {
+   "id": "e84f460a5c",
+   "title": "Anthropic 推出 Claude Projects 测试版：给一个大任务，Claude 当「协调者」自动拆成多个线程并行执行",
+   "summary": "Anthropic 宣布 Projects 在 Team 和 Enterprise 方案开放测试（官方帖约 18 万曝光）：把项目从静态资料夹变成可执行的工作区，用户只需给出高层需求，比如回复一份 RFP 招标书或做一次代码迁移，Claude 就会把工作拆分成多个线程并行推进，再汇总结果。信号：主流 AI 产品正从单轮对话转向「项目级多智能体编排」，面向企业的流程模板、任务拆解与结果审核工具会有新需求。",
+   "links": [
+    "https://x.com/i/status/2127510153205608636"
+   ],
+   "topic": "claude-projects-beta-parallel-coordinator",
+   "firstSeen": "2026-12-01T05:58:43+08:00"
+  },
+  {
+   "id": "25ea7f29b2",
+   "title": "Claude Security 插件可作为 GitHub Action 运行：自动审查 PR 漏洞、给出可直接提交的修复，并可阻止合并",
+   "summary": "Anthropic 宣布 Claude Code 的 Claude Security 插件现在可以作为 GitHub Action 运行（官方帖约 19 万曝光）：自动检查每个 Pull Request 中的 SQL 注入等漏洞，提出可一键提交的修复，必要时阻止合并；还支持对扫描器结果分诊、收缩攻击面、实时查看扫描。开发者调侃「让它来审我十分钟前让 Claude Code 写的烂 PR」。信号：AI 写代码、AI 审代码的闭环进入 CI 流水线，继 OpenAI Codex Security 之后，AI 安全审计成为模型厂商的标配。",
+   "links": [
+    "https://x.com/i/status/2127487260300079139",
+    "https://x.com/i/status/2127503205689151878"
+   ],
+   "topic": "claude-security-plugin-github-action",
+   "firstSeen": "2026-12-01T05:58:43+08:00"
+  },
+  {
+   "id": "75bcd177f5",
+   "title": "美光股价重回 700 美元：KB 证券称 AI 内存需求「仍被低估」，DRAM 需求增速 25% 远超供给 18%",
+   "summary": "韩国 KB 证券报告称 AI 带来的内存需求仍被低估，预计全球 DRAM 需求增长约 25%，而供给只增长约 18%，价格将大幅上涨。美光（$MU）当日涨约 8%，收在 700 美元附近，自 11 月 25 日低点已反弹约 26%，但近一个月仍跌约 20%（相关快讯约 9 万曝光）。信号：AI 存储「超级周期」叙事回暖，HBM/DRAM 供需缺口会继续推高内存价格，影响 AI 服务器与消费电子成本。",
+   "links": [
+    "https://x.com/i/status/2127469867364446220",
+    "https://x.com/i/status/2127432471440441824"
+   ],
+   "topic": "micron-700-ai-memory-underestimated-kb",
+   "firstSeen": "2026-12-01T05:58:43+08:00"
   }
  ],
- "lastChecked": "2026-12-01T05:43:09+08:00"
+ "lastChecked": "2026-12-01T05:58:43+08:00"
 }
