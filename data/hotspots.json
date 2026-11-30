@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T09:58:53+08:00",
+ "lastUpdated": "2026-11-30T10:41:32+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57654,7 +57654,29 @@
    ],
    "topic": "adversarial-image-hijacks-neuron-inkling2mini",
    "firstSeen": "2026-11-30T09:58:53+08:00"
+  },
+  {
+   "id": "2ce2605344",
+   "title": "Microchip 宣布分拆数据中心业务为独立上市公司 PMC Solutions：2027 年 4 月 1 日起独立运营，12–18 个月内 IPO，母公司保留至少 80% 股权",
+   "summary": "芯片厂商 Microchip Technology 周日宣布，将把专注数据中心的业务部门分拆为独立公司 PMC Solutions，2027 年 4 月 1 日开始独立运营，并计划在 12–18 个月内上市，IPO 后 Microchip 仍持有至少 80% 股份。X 上相关快讯各约 2.4 万曝光。背景：AI 数据中心对存储控制器、PCIe/CXL 交换芯片等互联硬件需求激增，芯片公司纷纷把数据中心业务单独估值。信号：AI 基础设施「卖铲子」链条继续被资本市场重估，数据中心互联/存储芯片赛道的科普、对比和投资追踪内容有受众。",
+   "links": [
+    "https://x.com/i/status/2127168278090928217",
+    "https://x.com/i/status/2127153703253909776"
+   ],
+   "topic": "microchip-spins-off-pmc-solutions",
+   "firstSeen": "2026-11-30T10:41:32+08:00"
+  },
+  {
+   "id": "21c790dee9",
+   "title": "印度太空初创 Astrobase 完成 7500 万美元 A 轮：Peak XV 领投、阿布扎比投资局跟投，造采用全流量分级燃烧发动机的大型可复用火箭，目标成为印度首家复用火箭的私企",
+   "summary": "班加罗尔太空科技公司 Astrobase 宣布完成约 7500 万美元（约 70 亿卢比）A 轮融资，由 Peak XV Partners 领投，阿布扎比投资局（ADIA）、Groww 创始人的 Stargazer Fund 和 All In Capital 参投，是印度太空科技领域规模最大的机构融资之一。公司在做大型可复用运载火箭，核心是全流量分级燃烧（full-flow staged combustion，与 SpaceX 猛禽发动机同类）推进架构，目标是成为印度第一家实现火箭复用的私营公司，并把太空运输能力做到每年 1000 吨，让印度跻身全球前三大发射国家。信号：可复用火箭从美国扩散到印度等新兴市场，商业航天融资与发射服务追踪、新兴航天公司对比类内容有关注度。",
+   "links": [
+    "https://x.com/i/status/2127203133013315770",
+    "https://x.com/i/status/2127198706923688383"
+   ],
+   "topic": "astrobase-75m-series-a-reusable-rockets-india",
+   "firstSeen": "2026-11-30T10:41:32+08:00"
   }
  ],
- "lastChecked": "2026-11-30T09:58:53+08:00"
+ "lastChecked": "2026-11-30T10:41:32+08:00"
 }
