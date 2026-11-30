@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T08:08:58+08:00",
+ "lastUpdated": "2026-11-30T08:39:15+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57576,7 +57576,29 @@
    ],
    "topic": "antigravity-ban-unbanned-followup",
    "firstSeen": "2026-11-30T08:08:58+08:00"
+  },
+  {
+   "id": "ea7b0d73fc",
+   "title": "HN 上升中：「被谷歌封号了怎么办？」指南站 bannedfromgoogle.com 上线——一步步把 Gmail、谷歌登录、身份验证器、Chrome 密码、Google Voice 迁出去，约 40 分钟冲到 140+ 分",
+   "summary": "紧接着 Antigravity 连坐封号风波，开发者 ondas 在 HN 发布 bannedfromgoogle.com：主张「申诉值得提，但不是业务连续性方案」，分「已被封」和「提前准备」两条路径；先处理最致命的五个依赖——Google Authenticator（唯一的两步验证）、「用谷歌登录」的第三方账号、作为所有账号找回邮箱的 Gmail、只存在 Chrome 同步里的密码、绑定短信验证的 Google Voice 号码；另有登录审计清单、Google Takeout 数据导出和分层的「降低单账号依赖」检查表，并明确声明任何恢复服务都无法保证解封。作者在评论区按网友建议当晚补充内容。信号：大平台「一号通」风控的连带风险正在变成普通用户的焦虑，账号依赖审计、自动备份/导出、迁移向导类小工具和内容（含中文版、苹果/微软账号版）有一周内可做的机会。",
+   "links": [
+    "https://bannedfromgoogle.com/",
+    "https://news.ycombinator.com/item?id=50693315"
+   ],
+   "topic": "bannedfromgoogle-migration-guide",
+   "firstSeen": "2026-11-30T08:39:15+08:00"
+  },
+  {
+   "id": "d6d5fb2fda",
+   "title": "「有了 AI 智能体，Linux 桌面终于能用了」：开发者称第一次把 Linux 当主力桌面，智能体让它「好玩又可行」，同时吐槽没智能体时易用性是噩梦，X 上引发 Linux 桌面新一轮争论",
+   "summary": "X 用户（id 884616503898910722）发帖称大学之后第一次认真把 Linux 当主力桌面系统而不是服务器用，靠 AI 智能体帮忙配置排错才变得「好玩且可行」，但也质问「没有智能体之前你们是怎么忍的」，称各方面生产力下降约 3 倍；帖子约 1.6 万曝光、480 赞、76 条回复，另一条「不用 Linux 就像……」的反讽帖也有近 500 赞，X 新闻将其归为「AI 智能体复兴 Linux 桌面实验与争论」话题。信号：智能体正在把「高门槛但可脚本化」的系统变得大众可用，面向 Linux 新手的智能体配置助手、桌面环境一键调优脚本、「用 AI 迁移到 Linux」教程是可快速切入的方向。",
+   "links": [
+    "https://x.com/i/status/2127132031591313707",
+    "https://x.com/i/status/2127163032300147138"
+   ],
+   "topic": "agents-make-linux-desktop-viable",
+   "firstSeen": "2026-11-30T08:39:15+08:00"
   }
  ],
- "lastChecked": "2026-11-30T08:08:58+08:00"
+ "lastChecked": "2026-11-30T08:39:15+08:00"
 }
