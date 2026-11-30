@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T21:16:06+08:00",
+ "lastUpdated": "2026-11-30T21:27:44+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58612,7 +58612,18 @@
    ],
    "topic": "nebius-coreweave-nasdaq100-removal-risk-2026-11",
    "firstSeen": "2026-11-30T21:16:06+08:00"
+  },
+  {
+   "id": "9527fb677a",
+   "title": "HN 热帖：nvdriver——用 Rust 净室重写的开源英伟达 GPU Linux 内核驱动，号称可直接替换官方闭源驱动并解除 P2P、NVENC 等软件限制",
+   "summary": "QuixiAI 开源 nvdriver（nvidia_rs.ko），登上 Hacker News（约 80 分、近 50 条评论）。README 称它是 no_std Rust 编写的净室驱动，可作为英伟达闭源内核驱动的直接替代，原封不动跑 CUDA、PyTorch、cuDNN、NCCL、llama.cpp、nvidia-smi 等官方用户态；同时去掉闭源驱动里的「人为软件锁」：消费级卡 PCIe P2P、默认开启 Resizable BAR、GPUDirect RDMA、不限 NVENC 会话、vGPU 无需授权，并支持 Maxwell/Pascal/Volta 老卡，还声称可把 V100 显存带宽提升 26%。信号：二手/消费级显卡「解锁变强」是本地大模型玩家的刚需，但兼容性和稳定性待验证；面向本地 AI 的旧卡组网、P2P 多卡推理教程和评测有流量。",
+   "links": [
+    "https://github.com/QuixiAI/nvdriver",
+    "https://news.ycombinator.com/item?id=50698903"
+   ],
+   "topic": "nvdriver-rust-open-nvidia-driver-2026-11",
+   "firstSeen": "2026-11-30T21:27:44+08:00"
   }
  ],
- "lastChecked": "2026-11-30T21:16:06+08:00"
+ "lastChecked": "2026-11-30T21:27:44+08:00"
 }
