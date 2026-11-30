@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T01:29:49+08:00",
+ "lastUpdated": "2026-12-01T01:45:58+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58859,7 +58859,40 @@
    ],
    "topic": "verne-robotics-ardan-reinvent",
    "firstSeen": "2026-12-01T01:29:49+08:00"
+  },
+  {
+   "id": "487473e9d7",
+   "title": "Cursor 正式更名为 Grok Build：SpaceXSI 把两款编程产品合一，新版桌面与网页统一、支持多智能体编排和手机远程操控",
+   "summary": "官方账号与社区帖子宣布 Cursor 正在变成 Grok Build：桌面端与网页端统一成更快更轻的应用，新增可自主编排多智能体的 Projects、可从手机远程控制本地和云端智能体，继续接入 Grok、Anthropic、OpenAI、谷歌等前沿模型，原有对话与模型设置全部保留。信号：AI 编程工具进入品牌整合期，用户迁移、插件与教程内容存在短期需求。",
+   "links": [
+    "https://x.com/i/status/2127438621678698603",
+    "https://x.com/i/status/2127428745271132427"
+   ],
+   "topic": "cursor-rebrands-grok-build",
+   "firstSeen": "2026-12-01T01:45:58+08:00"
+  },
+  {
+   "id": "e3ebe4d127",
+   "title": "英伟达宣布在以色列建设超 20 万块 GPU 的 AI 工厂：联手 Crusoe、Highrise AI、Nebius、SDS AI，分期上线至 2030 年",
+   "summary": "英伟达与 Crusoe、Highrise AI、Nebius、SDS AI 合作，在以色列分阶段部署 20 万块以上 GPU（含 Blackwell 与 Rubin），为当地初创公司、企业和研究机构扩充算力，相关帖子约 10 万曝光。信号：「主权 AI / 国家级 AI 工厂」继续扩散，算力租赁与本地化 AI 基础设施仍在加码。",
+   "links": [
+    "https://x.com/i/status/2127448635785072839",
+    "https://x.com/i/status/2127449015042109710"
+   ],
+   "topic": "nvidia-israel-200k-gpu-ai-factory",
+   "firstSeen": "2026-12-01T01:45:58+08:00"
+  },
+  {
+   "id": "f1a1eaaa3d",
+   "title": "前 a16z、Bessemer 合伙人创办的 Chemistry 宣布 5 亿美元二期基金：两年投了约 30 家公司，含 Decagon、Granola",
+   "summary": "Ethan Kurzweil、Mark Goldberg、Kristina Shen 三位合伙人宣布 Chemistry 完成 5 亿美元 Fund II；基金成立两年来已投资约 30 家公司，包括 AI 客服 Decagon、AI 会议笔记 Granola、Atoms、Wafer 等。信号：早期 AI 应用层仍有大额新基金进场，客服、会议、生产力赛道持续受青睐。",
+   "links": [
+    "https://x.com/i/status/2127448127032418312",
+    "https://x.com/i/status/2127449623371641245"
+   ],
+   "topic": "chemistry-vc-fund-ii-500m",
+   "firstSeen": "2026-12-01T01:45:58+08:00"
   }
  ],
- "lastChecked": "2026-12-01T01:31:10+08:00"
+ "lastChecked": "2026-12-01T01:45:58+08:00"
 }
