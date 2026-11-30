@@ -1,0 +1,65 @@
+name: Unattended hotspots update
+# Public APIs + templates + Argos. No bot session, no LLM.
+# Writes docs/hotspots/data.js, heat.js, ideas.js and keeps last good files on failure.
+on:
+  schedule:
+    - cron: "12 * * * *"   # hourly, offset from the watchdog
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: idea-lab-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with: { path: ~/.local/share/argos-translate, key: argos-idealab-v1 }
+      - name: Install Argos + OpenCC
+        run: |
+          pip install argostranslate opencc-python-reimplemented
+          python3 - <<'PY'
+          import argostranslate.package as P
+          P.update_package_index(); av=P.get_available_packages()
+          inst={(p.from_code,p.to_code) for p in P.get_installed_packages()}
+          for a,b in [('zh','en')]+[('en',x) for x in ['zh','ja','ko','ms','vi','fr','es','de']]:
+              if (a,b) in inst: continue
+              p=next((p for p in av if p.from_code==a and p.to_code==b),None)
+              if p: P.install_from_path(p.download()); print('installed',a,b)
+              else: print('missing',a,b)
+          PY
+      - name: Collect + merge hotspots, rebuild heat and ideas
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          mkdir -p out
+          ok=0
+          for i in 1 2 3; do
+            if python3 scripts/hotspots_collect.py --out out/hotspots-new.json; then ok=1; break; fi
+            echo "collect attempt $i failed"; sleep $((i*15))
+          done
+          if [ "$ok" != 1 ]; then echo "collect failed; skipping new hotspot merge, will still refresh heat/ideas from stored data"; echo '[]' > out/hotspots-new.json; fi
+          python3 scripts/hotspots_update.py out/hotspots-new.json --no-push
+          python3 scripts/heat_collect.py
+          python3 scripts/heat_build.py
+          python3 scripts/ideas_gen.py rules
+          python3 scripts/ideas_gen.py apply out/ideas-gen.json out/ideas-score.json
+      - name: Commit and push (rebase + retry); keep last good on empty diff
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/hotspots.json data/heat data/hot-ideas.json scripts/hotspots_cache.json docs/hotspots
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "hotspots: unattended update $(date -u +%Y-%m-%dT%H:%MZ)"
+          for n in 1 2 3 4 5; do
+            git pull --rebase origin master && git push origin HEAD:master && exit 0
+            echo "push/rebase failed attempt $n"; sleep $((n*5))
+          done
+          echo "push failed after retries" >&2
+          exit 1

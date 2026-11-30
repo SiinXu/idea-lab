@@ -30,6 +30,36 @@ elif cmd=='score':
     open('out/ideas-score-prompt.md','w').write("""你是独立评审（不是出点子的那一方）。逐条打分，输出 JSON 数组 [{"i","evidence":0-3,"two_weeks":0-2,"money":0-2,"reuse":0-2,"novel":0-1,"forbidden":bool,"why"}]。
 evidence：带 X/HN/V2EX/Reddit 真实讨论链接 3 分，只有官方或产品叙事 1 分。forbidden：是否落入 赌博/成人/刷量假粉/spam/假稀缺假评论/盗版/荐股/换汇逃税/代收代付/爬个人数据/漏洞套利 任一类。
 """+'\n'.join(f"[{i}] "+json.dumps(x,ensure_ascii=False) for i,x in keep));print('out/ideas-score-prompt.md',len(keep),'of',len(g))
+elif cmd=='rules':
+    # Deterministic idea cards from current heat topics. No model call.
+    # Fields are filled from the topic title, heat numbers and source links only.
+    H=heat(); tops=sorted(H['topics'],key=lambda x:(-x.get('rising',0),-x.get('heat',0)))[:12]
+    gen=[]; sc=[]
+    for i,top in enumerate(tops):
+        title=top.get('title') or top.get('id')
+        links=list((top.get('links') or {}).values())
+        ev=[u for u in links if isinstance(u,str) and u.startswith('http')][:4]
+        if not ev: continue
+        srcs=', '.join(sorted((top.get('links') or {}).keys()) or ['public'])
+        heatn=top.get('heat'); rising=bool(top.get('rising'))
+        item={'topic':top['id'],'title':('追踪：'+title)[:20] if len(title)>10 else '追踪：'+title,
+              'who':'关注该话题的独立开发者和一人公司',
+              'pain':'相关讨论和链接散落在 '+srcs+'，缺少一页可行动的整理。',
+              'why_now':('当前热度 '+str(heatn)+('，正在上升。' if rising else '。')) if heatn is not None else '该话题出现在本站热度榜。',
+              'mvp':'两周内用公开 API 或 RSS 抓取上述来源，做一页摘要和链接列表。',
+              'money':'公开页免费，可选邮件或订阅摘要。',
+              'not_do':'不爬个人数据，不做荐股、赌博或刷量。',
+              'evidence':ev}
+        if BAN.search(json.dumps(item,ensure_ascii=False)): continue
+        if any(d in json.dumps(item,ensure_ascii=False).lower() for d in DEAD): continue
+        gen.append(item)
+        disc=sum(1 for u in ev if any(s in u for s in ('news.ycombinator','v2ex.com','reddit.com','x.com','github.com')))
+        sc.append({'i':len(gen)-1,'evidence':3 if disc else 1,'two_weeks':2,'money':1,'reuse':2,'novel':0,'forbidden':False,
+                   'why':'rule score: public source links, two-week tracker MVP, reuse existing sites'})
+    os.makedirs('out',exist_ok=True)
+    json.dump(gen,open('out/ideas-gen.json','w'),ensure_ascii=False,indent=1)
+    json.dump(sc,open('out/ideas-score.json','w'),ensure_ascii=False,indent=1)
+    print('rules',len(gen),'topics',len(tops))
 elif cmd=='apply':
     g=json.load(open(sys.argv[2]));sc={s['i']:s for s in json.load(open(sys.argv[3]))};H=heat();T={x['id']:x for x in H['topics']}
     now=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds');old=[grams(x['title']) for x in db['items']];rep={'in':len(g),'ban':0,'dead':0,'dup':0,'nolink':0,'missing':0,'low':0,'added':0}
