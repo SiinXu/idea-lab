@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T05:29:27+08:00",
+ "lastUpdated": "2026-12-01T05:43:09+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59145,7 +59145,40 @@
    ],
    "topic": "isar-aerospace-spectrum-super-heavy",
    "firstSeen": "2026-12-01T05:29:27+08:00"
+  },
+  {
+   "id": "98e397a8e0",
+   "title": "OpenRouter 上 Google 模型日消费首超 Anthropic：Gemini 4 Neon 发布后反超，结束 Anthropic 今年全年的领先",
+   "summary": "OpenRouter 官方称，昨日用户在 Google 模型上的花费首次超过 Anthropic（2026 年首次），Google 也成为全平台总消费第一的模型厂商（官方帖约 28 万曝光、3000+ 赞）。外部统计显示 Google 在两家合计消费中占 51.5%，主要受 11 月 18 日发布的 Gemini 4 Neon 带动，开发者称赞其速度、编程能力和性价比，适合智能体工作流。信号：模型 API 市场份额正按「性价比 + 智能体适配」快速洗牌，多模型路由、成本监控和模型切换工具的需求继续上升。",
+   "links": [
+    "https://x.com/i/status/2127441848339988867",
+    "https://x.com/i/status/2127451017260245190"
+   ],
+   "topic": "openrouter-google-overtakes-anthropic-spend",
+   "firstSeen": "2026-12-01T05:43:09+08:00"
+  },
+  {
+   "id": "2ccf62a3cb",
+   "title": "CoreWeave 以替 Meta 运行的英伟达 GPU 作抵押，筹组 43 亿美元贷款：利率约 7%，远低于其无担保债近 18% 的收益率",
+   "summary": "AI 云厂商 CoreWeave 开始推介一笔 43 亿美元、6 年期的担保贷款，由摩根士丹利和三菱日联牵头，抵押物是其为 Meta 运行的英伟达 GPU 及合同现金流，初步利率约 7%–7.5%（SOFR+325 基点），而其无担保债券上周收益率接近 18%（快讯合计超 12 万曝光）。信号：「GPU 即抵押品」的算力融资正成为 AI 基础设施的主流资金来源，大客户长约能显著降低融资成本，也让市场更关注 GPU 折旧与残值风险。",
+   "links": [
+    "https://x.com/i/status/2127384025866416483",
+    "https://x.com/i/status/2127385909150527786"
+   ],
+   "topic": "coreweave-4-3b-gpu-backed-loan-meta",
+   "firstSeen": "2026-12-01T05:43:09+08:00"
+  },
+  {
+   "id": "abe3446e5b",
+   "title": "软件工程师用 Codex 几周内设计出可用的抗菌肽：Halmos Labs 让 AI 智能体直接下单湿实验验证",
+   "summary": "Halmos Labs CTO Linus von Ekensteen Löfgren 从几乎不懂抗菌肽起步，用 OpenAI Codex 检索文献、提出 40 条针对大肠杆菌和金黄色葡萄球菌的候选肽，并通过 Halmos 的「Physical Validation API」在 11 月 3 日下单实验室测试，11 月 22 日拿到结果，其中 5 条有效（演示视频约 1.8 万曝光）。评论认为关键不在 AI 能做多少活，而在它开始接触计算机之外的世界。信号：「智能体 + 实验室 API」让非专业人士也能跑通科研闭环，云实验室/湿实验即服务是新的创业方向。",
+   "links": [
+    "https://x.com/i/status/2127447569668206913",
+    "https://x.com/i/status/2127453912525385890"
+   ],
+   "topic": "halmos-codex-antibacterial-peptides-lab-api",
+   "firstSeen": "2026-12-01T05:43:09+08:00"
   }
  ],
- "lastChecked": "2026-12-01T05:29:27+08:00"
+ "lastChecked": "2026-12-01T05:43:09+08:00"
 }
