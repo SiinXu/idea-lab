@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T09:46:17+08:00",
+ "lastUpdated": "2026-11-30T09:58:53+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57632,7 +57632,29 @@
    ],
    "topic": "amazon-trainium-direct-sales-bloomberg",
    "firstSeen": "2026-11-30T09:46:17+08:00"
+  },
+  {
+   "id": "fdcda3f90b",
+   "title": "前 OpenAI 研究员 Will DePue 访谈片段刷屏：称两家实验室人员大量互相流动、「一半员工在互相约会」，并称「Anthropic 不喜欢招中国人，所以 OpenAI 的中国员工多得多」，34 万曝光引争议",
+   "summary": "一段约 70 秒的播客片段在 X 上传播（约 34 万曝光、近千收藏）：主持人 Sabrina Halper 问 OpenAI 和 Anthropic 是否仍本质不同、Anthropic 是否有更多有效利他主义（EA）者，前 OpenAI 研究员 Will DePue 回答两家「交叉流动非常多」，大量员工在两边都工作过，并半开玩笑说两家一半员工在互相约会；另一条引用帖（约 1.2 万曝光）单独摘出他的说法「OpenAI 的中国员工多得多，因为 Anthropic 不喜欢招中国人」。这是他个人的说法，Anthropic 未见回应。DePue 也是今天「Claude 发现矮行星候选体」一文的合作者。信号：前沿实验室招聘偏好和地缘政治立场是华人 AI 从业者的高关注话题，各实验室招聘政策对比、华人 AI 求职信息整理类内容有流量。",
+   "links": [
+    "https://x.com/i/status/2127128848441778410",
+    "https://x.com/i/status/2127203168048312549"
+   ],
+   "topic": "depue-openai-anthropic-hiring-claims",
+   "firstSeen": "2026-11-30T09:58:53+08:00"
+  },
+  {
+   "id": "83572a5b84",
+   "title": "「对抗图像」刷屏 X：一张五颜六色的图专门劫持开源小模型 Inkling 2 Mini 里的某一个神经元，86 万曝光、6400 赞，网友称「人类大脑里可能也有这种图」",
+   "summary": "X 用户发帖展示一张专门针对开源多模态模型 Inkling 2 Mini 中某个特定神经元的对抗图像（adversarial image）：图片看起来只是色彩斑斓的抽象纹理，却能精准激活模型内部的单个神经元，从而劫持其判断；原帖约 86 万曝光、6425 赞、3100+ 收藏，作者跟帖称「人类大概也存在这样的图」（约 4.4 万曝光），X 新闻称之为「笔记本大小的 AI 模型被彩色图像劫持神经元」。结合本周 HN 上 TrojanMaxxing（一次性给视觉语言模型植入后门）等研究，视觉模型的可解释性与安全性成为热点。信号：面向开发者的「视觉模型对抗鲁棒性测试」小工具、可解释性可视化教程、AI 安全科普内容有机会。",
+   "links": [
+    "https://x.com/i/status/2126562224617759105",
+    "https://x.com/i/status/2126591692891414572"
+   ],
+   "topic": "adversarial-image-hijacks-neuron-inkling2mini",
+   "firstSeen": "2026-11-30T09:58:53+08:00"
   }
  ],
- "lastChecked": "2026-11-30T09:46:17+08:00"
+ "lastChecked": "2026-11-30T09:58:53+08:00"
 }
