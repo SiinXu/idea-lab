@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T10:41:32+08:00",
+ "lastUpdated": "2026-11-30T11:15:33+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -57676,7 +57676,20 @@
    ],
    "topic": "astrobase-75m-series-a-reusable-rockets-india",
    "firstSeen": "2026-11-30T10:41:32+08:00"
+  },
+  {
+   "id": "527c6322d1",
+   "title": "Antigravity 封号风波里的「官方规则」被扒出：个人订阅只能自己用 agy，让 Claude Code、Codex 等其他智能体驱动 agy 即便每步人工批准也违规，需改用 Gemini API Key；开发者吐槽「现在脚本本来就是 Claude 写的」",
+   "summary": "针对时间线上「Antigravity 封号」的恐慌，一条约 5.3 万曝光、119 条回复的帖子整理了谷歌的官方口径：允许在 Zed、T3 Code 等交互式客户端里自己给 Antigravity 发提示，或在自己的脚本/CI 里运行 agy -p；但在消费级 OAuth 登录（Free、Plus、Pro、Ultra）下，不允许让其他编程智能体（Codex、Claude Code、自主循环或后台队列）驱动你个人登录的 agy，即使每一步都有人工批准；其他智能体要用 Gemini，应改用 AI Studio 或 Vertex AI 的 API Key。谷歌开发者论坛上也已有多起「agy 因违反服务条款被 403 禁用」的申诉帖和关于 OpenCode 等第三方 ACP 封装是否合规的追问。开发者反弹：「自己写脚本跑 agy 可以、让 Claude 写的脚本跑就不行，这两者根本是一回事」（约 170 赞），还有人称如果这样做会被封谷歌账号就是「致命问题」。信号：订阅额度 vs API 计费的边界之争蔓延到所有 AI 编程工具，「各家订阅能否被第三方智能体调用」的合规对照表、多工具编排时的账号风险提示和 API Key 成本估算器有需求。",
+   "links": [
+    "https://x.com/i/status/2127009024767865268",
+    "https://x.com/i/status/2127169314247635114",
+    "https://x.com/i/status/2127098523556663421",
+    "https://discuss.ai.google.dev/t/appeal-antigravity-cli-agy-403-disabled-for-tos-violation/199890"
+   ],
+   "topic": "antigravity-third-party-agent-policy",
+   "firstSeen": "2026-11-30T11:15:33+08:00"
   }
  ],
- "lastChecked": "2026-11-30T10:41:32+08:00"
+ "lastChecked": "2026-11-30T11:15:33+08:00"
 }
