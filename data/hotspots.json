@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T02:10:20+08:00",
+ "lastUpdated": "2026-12-01T02:27:12+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58914,7 +58914,18 @@
    ],
    "topic": "fastlane-ai-ugc-1m-arr",
    "firstSeen": "2026-12-01T02:10:20+08:00"
+  },
+  {
+   "id": "75cda18321",
+   "title": "AlikeLabs 结束隐身：借鉴蚂蚁「信息素」式协作（stigmergy）让多个 AI 智能体在共享环境里留痕协同，获 a16z Speedrun 等 550 万美元",
+   "summary": "来自牛津、MIT 协作研究背景的团队发布 Alike：智能体不靠反复互发消息，而是在共享空间留下「痕迹」，据此判断别人在做什么，避免重复劳动和冲突；官方称已有 3 万多个智能体在用（发布帖约 1.8 万曝光）。据 X 新闻汇总，公司获 a16z Speedrun 等 550 万美元投资。信号：多智能体协作的「协调层」正在成为独立创业方向。",
+   "links": [
+    "https://x.com/i/status/2127447077084971290",
+    "https://x.com/i/status/2127454317544378464"
+   ],
+   "topic": "alikelabs-stigmergy-agent-coordination",
+   "firstSeen": "2026-12-01T02:27:12+08:00"
   }
  ],
- "lastChecked": "2026-12-01T02:10:20+08:00"
+ "lastChecked": "2026-12-01T02:27:12+08:00"
 }
