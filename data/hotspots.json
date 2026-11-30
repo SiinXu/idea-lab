@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T23:23:39+08:00",
+ "lastUpdated": "2026-11-30T23:44:14+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -58720,7 +58720,51 @@
    ],
    "topic": "gsc-ai-overviews-click-data-2026-11",
    "firstSeen": "2026-11-30T23:23:39+08:00"
+  },
+  {
+   "id": "0252f9014b",
+   "title": "Anthropic CEO Amodei 上 CNN 被 Anderson Cooper 追问「没人投票同意这场社会巨变」，他回答「完全同意，我对此深感不安」",
+   "summary": "CNN 采访片段在 X 上热传（单条约 42 万曝光）：Cooper 指出 AI 带来的巨大社会变化没有经过任何公众投票，Amodei 承认没人选举他或 Sam Altman 来做这些决定，并表示对少数公司掌握这种权力深感不适。评论两极：有人称赞坦诚，有人认为是「一边加速一边表态」。信号：AI 公司治理与民主授权的讨论正在从圈内走向大众媒体。",
+   "links": [
+    "https://x.com/i/status/2127077627647193220",
+    "https://x.com/i/status/2127418854833836365"
+   ],
+   "topic": "amodei-cnn-cooper-nobody-voted",
+   "firstSeen": "2026-11-30T23:44:14+08:00"
+  },
+  {
+   "id": "82c1524c4a",
+   "title": "Andy Burnham 在英国议会听证会上宣读 AI 安全研究所来信：「按目前轨迹，AI 能力的进步可能快过我们监督和控制它的能力」",
+   "summary": "据 X 新闻汇总，英国 AI 安全研究所（AISI）上周末致信指出，AI 公司正用 AI 开发更强的模型，进展出现加速迹象，并存在递归自我改进的风险；信中称「虽然高度不确定，但我们认为照当前路线，AI 能力可能超过监督与控制能力」。视频片段约 4.8 万曝光。信号：政府安全机构首次公开表态「监管可能跟不上」，前沿 AI 监管议题升温。",
+   "links": [
+    "https://x.com/i/status/2127414959546184106",
+    "https://x.com/i/status/2127423496103817588"
+   ],
+   "topic": "uk-aisi-letter-oversight-burnham",
+   "firstSeen": "2026-11-30T23:44:14+08:00"
+  },
+  {
+   "id": "3b0253cd57",
+   "title": "期刊主编 Daniel Lemire 晒投稿量曲线：AI 让学者「隔天一篇论文」，学术期刊投稿量自 ChatGPT 后翻倍",
+   "summary": "知名计算机科学家、期刊编辑 Daniel Lemire 发帖晒出自己每周收到的稿件数量，称过去高产教授一年也就几篇扎实论文，如今 AI 能生成带图表和讨论的完整论文，发表作为能力证明的含金量正在被稀释（约 3.3 万曝光）。信号：审稿、学术诚信检测、期刊分流工具存在明确需求。",
+   "links": [
+    "https://x.com/i/status/2127376640959304086",
+    "https://x.com/i/status/2127425733895028876"
+   ],
+   "topic": "lemire-ai-academic-submissions-surge",
+   "firstSeen": "2026-11-30T23:44:14+08:00"
+  },
+  {
+   "id": "5c7426f834",
+   "title": "LayerZero 推出自家高速公链 Zero，首日即原生上线 USDT：号称可扩展至每秒 200 万笔交易",
+   "summary": "Tether 官方宣布 USD₮ 在 Zero 主网首日上线，作为链上标准代币直接集成，用户可在互联链之间转移 USDT 而无需拆分流动性，延续 USDT0 跨链方案。信号：稳定币支付与高吞吐结算链的竞争加剧，跨境支付类应用可关注。",
+   "links": [
+    "https://x.com/i/status/2127407324763439534",
+    "https://x.com/i/status/2127423494350663843"
+   ],
+   "topic": "layerzero-zero-usdt-launch",
+   "firstSeen": "2026-11-30T23:44:14+08:00"
   }
  ],
- "lastChecked": "2026-11-30T23:23:39+08:00"
+ "lastChecked": "2026-11-30T23:45:00+08:00"
 }
