@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T16:29:28+08:00",
+ "lastUpdated": "2026-12-01T16:46:48+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59623,7 +59623,18 @@
    ],
    "topic": "larpgpt-ai-possession-battle-app-funding",
    "firstSeen": "2026-12-01T16:29:28+08:00"
+  },
+  {
+   "id": "df6ac37f64",
+   "title": "独立游戏开发者抛出「请不起 20 个配音演员，用 AI 配音公平吗？」引爆游戏圈 AI 配音之争",
+   "summary": "独立开发者 Piana 发帖称一个人做游戏根本请不起 20 位配音演员，而 AI 几乎零成本就能完成，原帖约 26 万曝光；配音演员（如 Dawn M. Bennett）回应可采用分成合约——她为独立游戏《Freedom Planet》配音时没有预付费用，至今仍在拿分成（该回帖约 5 万曝光），开发者与玩家也纷纷加入讨论。信号：小团队用 AI 配音的需求真实存在，但声誉风险高；「真人声优授权 + AI 扩写台词」、按分成付费的声优撮合平台、带授权说明的 AI 配音工具都可能是机会。",
+   "links": [
+    "https://x.com/i/status/2127370658988298259",
+    "https://x.com/i/status/2127535951983546524"
+   ],
+   "topic": "indie-gamedev-ai-voice-acting-debate",
+   "firstSeen": "2026-12-01T16:46:48+08:00"
   }
  ],
- "lastChecked": "2026-12-01T16:29:28+08:00"
+ "lastChecked": "2026-12-01T16:46:48+08:00"
 }
