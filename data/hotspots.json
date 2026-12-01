@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T16:46:48+08:00",
+ "lastUpdated": "2026-12-01T17:23:01+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59634,7 +59634,19 @@
    ],
    "topic": "indie-gamedev-ai-voice-acting-debate",
    "firstSeen": "2026-12-01T16:46:48+08:00"
+  },
+  {
+   "id": "594cac1097",
+   "title": "Hetzner 正式推出自有 Inference API：欧洲云厂商下场做 OpenAI/Anthropic 兼容的大模型推理",
+   "summary": "Hetzner 于 2026 年 12 月 1 日发布新闻稿《Taking control of AI: Hetzner introduces its own Inference API》，HN 上刚冒头。官方文档显示：在 Hetzner Console 创建带消费上限的 Inference Token 后即可调用，接口兼容 OpenAI 与 Anthropic 格式，请求发往 inference.hetzner.com/v1/chat/completions；此前的免费推理实验将于 12 月 8 日关闭。第三方博客称其在欧盟服务器上提供 Qwen3.6、Qwen3.8 等模型（以官方为准）。信号：低价云厂商把推理做成标准件，欧盟数据驻留 + 低价推理会吸引 GDPR 敏感的中小企业；可做多家推理商比价/路由、欧盟合规 AI 网关、一键从 OpenAI 迁移的工具。",
+   "links": [
+    "https://www.hetzner.com/pressroom/",
+    "https://docs.hetzner.com/ai/inference-api/getting-started/quickstart/",
+    "https://www.hetzner.com/blog/inference-experiment/"
+   ],
+   "topic": "hetzner-inference-api-launch",
+   "firstSeen": "2026-12-01T17:23:01+08:00"
   }
  ],
- "lastChecked": "2026-12-01T16:46:48+08:00"
+ "lastChecked": "2026-12-01T17:23:01+08:00"
 }
