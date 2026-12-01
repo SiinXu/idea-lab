@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T21:17:16+08:00",
+ "lastUpdated": "2026-12-01T21:39:05+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59801,7 +59801,19 @@
    ],
    "topic": "ibm-granite-docling-v2",
    "firstSeen": "2026-12-01T21:17:16+08:00"
+  },
+  {
+   "id": "9b4a1acdc6",
+   "title": "「不是我退订的，是我的智能体」：创业者 Minh-Phuc Tran 称 AI 智能体把 Vercel、Sentry、Mixpanel、PostHog 换成自建版，Pieter Levels 附和 SaaS 定价将被智能体倒逼",
+   "summary": "创业者 Minh-Phuc Tran（@phuctm97）在 X 上说，Vercel、Sentry、Mixpanel、PostHog 最近都被移出他的技术栈，而做决定的是他的 AI 智能体：它们需要的定制能力这些 SaaS 要么没有、要么锁在企业版里，自建反而更快更便宜，他预言「至少 95% 的 SaaS 会因此消失」。Pieter Levels（@levelsio）跟帖称，智能体很快会发现大多数 PaaS、分析和监控类 SaaS 定价过高且利用率很低，要么降价要么拿出让智能体认可的价值；Marc Lou 也发帖讨论「没转向智能体优先的 SaaS 正在死去」。信号：「卖给智能体」的 SaaS 需要可被程序比价的定价与 API，可做 SaaS 成本审计/替代建议工具、开源自托管替代品一键部署模板。",
+   "links": [
+    "https://x.com/phuctm97/status/2127730410960658743",
+    "https://x.com/levelsio/status/2127744658990408059",
+    "https://x.com/marclou/status/2127716325938049532"
+   ],
+   "topic": "agents-cancel-saas-build-own",
+   "firstSeen": "2026-12-01T21:39:05+08:00"
   }
  ],
- "lastChecked": "2026-12-01T21:17:16+08:00"
+ "lastChecked": "2026-12-01T21:39:05+08:00"
 }
