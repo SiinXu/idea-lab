@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T06:58:20+08:00",
+ "lastUpdated": "2026-12-01T08:15:08+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59243,7 +59243,30 @@
    ],
    "topic": "gemini-api-docs-ai-studio-llms-txt",
    "firstSeen": "2026-12-01T06:58:20+08:00"
+  },
+  {
+   "id": "0e3bf56e0a",
+   "title": "密码学事件审查组 CIRG 发布首份声明：Anthropic 找到攻击模格（Module-LWE）的量子拟多项式时间算法，但对 NIST 后量子标准的实际威胁仍是「天文级」",
+   "summary": "由 Dan Boneh 等顶尖密码学家组成的 CIRG 发布对 Anthropic 格密码研究的初步评估（HN 首页约 180 分）：Anthropic 11 月 16 日向他们披露的最主要成果，是一种针对部分 Ring-/Module-LWE 问题的量子拟多项式时间攻击算法；但用于 NIST 标准 ML-KEM、ML-DSA 时所需计算量远超已知攻击，规模属于「galactic（天文级）」，且需要大规模量子计算。经典攻击和对非结构化格的量子攻击均无改进。CIRG 建议继续推进后量子迁移，选最高安全级别、采用混合方案并做「密码敏捷」设计，并呼吁 NIST 尽快标准化更多不同数学基础的方案。Anthropic 同时在 GitHub 公开了论文。信号：前沿 AI 实验室开始产出顶级数学/密码学成果，后量子迁移与密码敏捷工具需求升温。",
+   "links": [
+    "https://cirg.org/statements/1/",
+    "https://news.ycombinator.com/item?id=50707834",
+    "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+   ],
+   "topic": "cirg-statement-anthropic-lattice-quantum-attack",
+   "firstSeen": "2026-12-01T08:15:08+08:00"
+  },
+  {
+   "id": "4ee521ffb0",
+   "title": "usb2shell（CVE-2026-98232）：插入恶意 U 盘即可让 Linux 内核以 root 执行命令，无需登录或挂载，6.5 及以上内核受影响",
+   "summary": "Drivesec 披露 Linux SCSI 核心 scsi_cdl_enable() 的栈越界漏洞：内核自动扫描新接入的 USB 存储设备时触发，恶意设备可读取最多 64 字节内核栈并改写 1 字节，研究者在开启 KASLR 的 Debian 默认内核上，通过真实 USB 口实现了 root 命令执行（HN 首页约 85 分）。Linux 6.5 及以上受影响，已在 6.6.158、6.12.112、6.18.54、7.2.8 和 7.3 修复；暂时无法升级的可禁止不可信端口加载 usb-storage 和 uas。信号：物理接触类攻击重新受关注，自助终端、工控机、共享电脑等场景需要尽快补丁与 USB 管控。",
+   "links": [
+    "https://usb2shell.com/",
+    "https://news.ycombinator.com/item?id=50706614"
+   ],
+   "topic": "usb2shell-cve-2026-98232-linux-usb-root",
+   "firstSeen": "2026-12-01T08:15:08+08:00"
   }
  ],
- "lastChecked": "2026-12-01T06:58:20+08:00"
+ "lastChecked": "2026-12-01T08:15:08+08:00"
 }
