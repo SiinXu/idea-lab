@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T22:44:01+08:00",
+ "lastUpdated": "2026-12-01T23:14:55+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59897,7 +59897,17 @@
    ],
    "topic": "openai-chatgpt-codex-shared-usage-pool",
    "firstSeen": "2026-12-01T22:44:01+08:00"
+  },
+  {
+   "id": "4aa45c506d",
+   "title": "谷歌更新 Antigravity 服务条款平息封号风波：允许从其他智能体框架调用 AGY，违规只停 AGY 权限且可申诉，不再波及整个谷歌账号",
+   "summary": "Google DeepMind 的 Antigravity 负责人 Varun Mohan 发帖（约 1.5 万点赞）称，此前条款引起混淆，现已修订：明确允许开发者从其他智能体框架调用 AGY 框架；违反条款只会影响 AGY 的使用权限，并有申诉恢复的路径，不会影响更广泛的谷歌账号。此前「验证身份后被封谷歌账号」引发开发者强烈不满。信号：AI 编程工具厂商开始在开放性和账号安全上让步，可关注多智能体框架编排、跨工具工作流，以及 AI 工具条款/风控变更追踪类内容。",
+   "links": [
+    "https://x.com/_mohansolo/status/2127598572006744189"
+   ],
+   "topic": "antigravity-terms-update-appeal",
+   "firstSeen": "2026-12-01T23:14:55+08:00"
   }
  ],
- "lastChecked": "2026-12-01T22:44:01+08:00"
+ "lastChecked": "2026-12-01T23:14:55+08:00"
 }
