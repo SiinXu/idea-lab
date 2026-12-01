@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T06:02:17+08:00",
+ "lastUpdated": "2026-12-02T06:41:02+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60223,7 +60223,18 @@
    ],
    "topic": "gemini-4-neon-chat-history-blunt-rating-trend",
    "firstSeen": "2026-12-02T06:02:17+08:00"
+  },
+  {
+   "id": "4aae0320da",
+   "title": "UC Berkeley、CMU 与 Impossible Inc. 推出机器人开发智能体 Cléo：从一次真实观察自动生成仿真、训练实时机器人技能",
+   "summary": "据 X 新闻汇总，来自 UC Berkeley、卡内基梅隆大学和 Impossible Inc. 的团队发布 Cléo，这是一个机器人开发智能体，借助前沿大模型，仅凭一次真实世界观察就能构建仿真环境、生成训练数据并训练可实时运行的机器人技能。信号：「智能体替代机器人工程师写仿真和训练流程」正在成型，机器人技能自动生成平台、面向小工厂/实验室的低门槛机器人编程服务、仿真数据生成工具是值得关注的方向。",
+   "links": [
+    "https://x.com/i/status/2127857433678958677",
+    "https://x.com/i/status/2127845681163599947"
+   ],
+   "topic": "cleo-robot-dev-agent-sim-from-observation",
+   "firstSeen": "2026-12-02T06:41:02+08:00"
   }
  ],
- "lastChecked": "2026-12-02T06:02:17+08:00"
+ "lastChecked": "2026-12-02T06:41:02+08:00"
 }
