@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T14:41:16+08:00",
+ "lastUpdated": "2026-12-01T15:01:05+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59465,7 +59465,19 @@
    ],
    "topic": "calacanis-company-claude-to-grok-bot",
    "firstSeen": "2026-12-01T14:41:16+08:00"
+  },
+  {
+   "id": "cc6c4d7ec2",
+   "title": "百度开源 ERNIE Unlimited SVG：MIT 协议、总 33.4 亿 / 激活约 5 亿参数，本地把任意图片转成分层可编辑的 SVG",
+   "summary": "百度发布并开源 Unlimited-SVG（相关帖合计约 4.6 万曝光）：不逐像素描摹，而是先识别图像中的物体、轮廓、颜色及元素间关系，再一笔一笔重建为坐标精确、分图层、可完全编辑的 SVG。模型为 3.34B 总参数 / 约 0.5B 激活的 MoE，基于 DeepSeek-OCR + DeepEncoder，可把 2048×2048 整图（不切块）压到 1024 个视觉 token，单张本地 GPU 即可实时生成超 1 万 token 的复杂 SVG，采用 MIT 协议。信号：图转矢量进入开源可本地部署阶段，Logo/图标矢量化、设计稿还原、可编辑插画与印刷生产工具有新机会。",
+   "links": [
+    "https://x.com/i/status/2127586476217033116",
+    "https://x.com/i/status/2127594465800204412",
+    "https://x.com/i/status/2127642642498666781"
+   ],
+   "topic": "baidu-ernie-unlimited-svg-open-source",
+   "firstSeen": "2026-12-01T15:01:05+08:00"
   }
  ],
- "lastChecked": "2026-12-01T14:41:16+08:00"
+ "lastChecked": "2026-12-01T15:01:05+08:00"
 }
