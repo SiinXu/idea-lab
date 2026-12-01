@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T10:06:31+08:00",
+ "lastUpdated": "2026-12-01T10:28:39+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59358,7 +59358,21 @@
    ],
    "topic": "truffle-personal-ai-computer-nightly-lora",
    "firstSeen": "2026-12-01T10:06:31+08:00"
+  },
+  {
+   "id": "d28bd4f23b",
+   "title": "英国首相 Burnham 在议会确认：DWP（就业与养老金部）网络攻击是「AI 驱动」的，称其为「转折点」",
+   "summary": "据 BBC、卫报、TechCrunch（11 月 30 日）：首相 Andy Burnham 告诉议员，导致英国 DWP 养老金与福利线上服务下线的网络攻击使用了人工智能工具，依据是攻击活动的速度和特征；常规福利与养老金照常发放，但申请人暂时无法在线提交或更新申请，目前没有证据显示个人数据被窃，因停机错过更新或预约也不会被处罚。X 上相关视频帖约 12.8 万曝光。信号：AI 辅助攻击首次被大国政府公开点名用于打瘫关键公共服务，政企对 AI 安全防御、红队测试与应急响应的需求将加速释放。",
+   "links": [
+    "https://www.bbc.co.uk/news/articles/cm0evxd9x850o",
+    "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
+    "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+    "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+    "https://x.com/i/status/2127411584062337372"
+   ],
+   "topic": "uk-dwp-cyberattack-ai-enabled",
+   "firstSeen": "2026-12-01T10:28:39+08:00"
   }
  ],
- "lastChecked": "2026-12-01T10:06:31+08:00"
+ "lastChecked": "2026-12-01T10:28:39+08:00"
 }
