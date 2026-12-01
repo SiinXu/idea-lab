@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T03:57:02+08:00",
+ "lastUpdated": "2026-12-02T04:14:45+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60115,7 +60115,18 @@
    ],
    "topic": "mirai-labs-on-device-mac-assistant",
    "firstSeen": "2026-12-02T03:57:02+08:00"
+  },
+  {
+   "id": "f97d638ce5",
+   "title": "AWS 部署 Trainium3SR 推理芯片组合：Trainium3 搭配专攻解码阶段的新芯片，号称 token 速度最高快 5 倍，直指 Cerebras",
+   "summary": "据 X 新闻汇总，AWS 正在部署 Trainium3SR：把 Trainium3 与一款专为 AI 推理「解码」阶段优化的新芯片配对，宣称 token 生成速度最高提升 5 倍，目标是与 Cerebras 等高速推理厂商竞争。这也是同日发布的开源模型 Ergo「涡轮模式」每秒 2000+ token 的硬件基础。信号：推理速度成为云厂商主战场，「超高速推理」将催生实时语音、实时编码智能体等对延迟敏感的新应用。",
+   "links": [
+    "https://x.com/i/status/2127844899479306417",
+    "https://x.com/i/status/2127821481493352865"
+   ],
+   "topic": "aws-trainium3sr-decode-inference-chip",
+   "firstSeen": "2026-12-02T04:14:45+08:00"
   }
  ],
- "lastChecked": "2026-12-02T03:57:02+08:00"
+ "lastChecked": "2026-12-02T04:14:45+08:00"
 }
