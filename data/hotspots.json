@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T08:39:05+08:00",
+ "lastUpdated": "2026-12-01T08:56:30+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59310,7 +59310,30 @@
    ],
    "topic": "nvidia-board-overhaul-semafor-house-interview",
    "firstSeen": "2026-12-01T08:39:05+08:00"
+  },
+  {
+   "id": "c2340c832b",
+   "title": "The Information：OpenAI 首席研究官 Mark Chen 叫停用自家模型攻克密码学难题，警告突破可能「让互联网熔化」",
+   "summary": "据 The Information 报道（多条转述帖合计约 14 万曝光）：OpenAI 首席研究官 Mark Chen 近期要求员工不要用 OpenAI 的模型去解决与密码学相关的数学或算法问题，称必须「谨慎行事」，相关突破可能比此前的 PHP 漏洞事件更严重地「让互联网熔化」。此前 Anthropic 刚公布 Claude 辅助发现针对模格的量子算法进展。信号：前沿实验室开始对「AI 做数学→威胁加密基础设施」主动设限，后量子迁移、加密资产盘点与合规审计工具的关注度上升。",
+   "links": [
+    "https://x.com/i/status/2127539440759210149",
+    "https://x.com/i/status/2127541309842063676",
+    "https://x.com/i/status/2127547698689478946"
+   ],
+   "topic": "openai-mark-chen-halts-crypto-research",
+   "firstSeen": "2026-12-01T08:56:30+08:00"
+  },
+  {
+   "id": "71c944bfd3",
+   "title": "「史上最大后训练竞赛」White Circle Halo 12 月 1 日开赛：Meta、Modal 等约 15 家 AI 公司加入，提供 150 万美元算力/API 额度与 20 万美元奖金",
+   "summary": "White Circle 宣布（官宣帖约 4 万曝光）：其开源后训练框架 Halo 的全球线上竞赛 12 月 1–10 日举行，可单人或最多四人组队；Meta 加入并开放自家开放权重模型 Muse Spark 与 Muse Glimmer 供参赛者微调，Modal 提供 serverless GPU 和 RL rollout 用沙箱，合计约 15 家 AI 公司提供 150 万美元算力与 API 额度，现金奖金 20 万美元。信号：开源权重模型的后训练/RL 正成为开发者新战场，零成本拿算力练手、做垂直微调的窗口期。",
+   "links": [
+    "https://x.com/i/status/2127501913835126791",
+    "https://x.com/i/status/2127448545490075808"
+   ],
+   "topic": "white-circle-halo-post-training-competition-meta",
+   "firstSeen": "2026-12-01T08:56:30+08:00"
   }
  ],
- "lastChecked": "2026-12-01T08:39:05+08:00"
+ "lastChecked": "2026-12-01T08:56:30+08:00"
 }
