@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T13:30:31+08:00",
+ "lastUpdated": "2026-12-01T13:41:40+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59430,7 +59430,18 @@
    ],
    "topic": "google-authenticator-ios27-crash",
    "firstSeen": "2026-12-01T13:30:31+08:00"
+  },
+  {
+   "id": "9402d0a43c",
+   "title": "WhatsApp 紧急提醒 iPhone 用户升级 iOS：旧版系统漏洞可让恶意软件仅凭访问一个网页就入侵手机、控制 WhatsApp 等应用",
+   "summary": "WhatsApp 方面发布安全警报（主帖约 31 万曝光）：旧版 iOS 中存在漏洞，用户只要访问恶意网站，恶意软件就能攻陷 iPhone，危及包括 WhatsApp 在内的所有应用；呼吁所有人立即更新 iOS，帮父母朋友一起更新，并请科技行业共同扩散。信号：「零点击/一点击」网页攻击链再度出现，叠加近期 AI 驱动攻击潮，面向家庭和中小企业的设备更新提醒、移动端安全体检工具有需求。",
+   "links": [
+    "https://x.com/i/status/2127439432605163968",
+    "https://x.com/i/status/2127583548102046204"
+   ],
+   "topic": "whatsapp-ios-malware-website-alert",
+   "firstSeen": "2026-12-01T13:41:40+08:00"
   }
  ],
- "lastChecked": "2026-12-01T13:31:09+08:00"
+ "lastChecked": "2026-12-01T13:41:40+08:00"
 }
