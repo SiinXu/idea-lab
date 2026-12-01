@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T02:55:59+08:00",
+ "lastUpdated": "2026-12-02T03:11:12+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60082,7 +60082,18 @@
    ],
    "topic": "vercel-ai-gateway-gemini-4-share-gains",
    "firstSeen": "2026-12-02T02:55:59+08:00"
+  },
+  {
+   "id": "c78a840bdb",
+   "title": "Pragmatic Engineer 作者 Gergely Orosz：AI 开发工具公司的动态几乎只发在 X，Bluesky 和 Mastodon 社区越来越反 AI",
+   "summary": "据 X 新闻汇总，《Pragmatic Engineer》作者 Gergely Orosz 指出，AI 开发者工具公司主要在 X 上发布更新，而 Bluesky 和 Mastodon 的氛围日益反 AI，导致 AI 相关讨论在这两个平台上逐渐冷清。信号：AI 产品的冷启动与开发者营销渠道进一步集中到 X，做 AI 工具出海时 X 内容运营优先级最高；同时「反 AI」社区也形成了可单独服务的人群。",
+   "links": [
+    "https://x.com/i/status/2127779320160501792",
+    "https://x.com/i/status/2127788322575798359"
+   ],
+   "topic": "orosz-ai-devtools-x-vs-bluesky-mastodon",
+   "firstSeen": "2026-12-02T03:11:12+08:00"
   }
  ],
- "lastChecked": "2026-12-02T02:55:59+08:00"
+ "lastChecked": "2026-12-02T03:11:12+08:00"
 }
