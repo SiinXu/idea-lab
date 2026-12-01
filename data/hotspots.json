@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T13:59:20+08:00",
+ "lastUpdated": "2026-12-01T14:41:16+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59453,7 +59453,19 @@
    ],
    "topic": "ft-openai-20b-round-struggles",
    "firstSeen": "2026-12-01T13:59:20+08:00"
+  },
+  {
+   "id": "e6405fd099",
+   "title": "Jason Calacanis：整个公司从 Claude 全员迁到 Grok Bot，称试过多款竞品 AI 智能体都不如它好用",
+   "summary": "据 X 上的视频与转述帖（两条主帖各约 11 万曝光）：投资人 Jason Calacanis 表示「我把公司所有人都从 Claude 迁到了 Grok Bot」，称对比多款竞品 AI 智能体后都不如 Grok Bot 好用。同期社区流传「让你的 Bot 读官方 Bot 模板与提示词指南，再为自己的业务挑出最该先建的 3 个 Bot 并写好完整提示词」的玩法（约 5.6 万曝光）。信号：常驻型 AI 智能体（能登录应用、离线继续干活）正从个人尝鲜走向整家公司切换，面向中小企业的 Bot 模板、迁移与搭建服务有机会。",
+   "links": [
+    "https://x.com/i/status/2127486546794500101",
+    "https://x.com/i/status/2127578418187567406",
+    "https://x.com/i/status/2127517282616410348"
+   ],
+   "topic": "calacanis-company-claude-to-grok-bot",
+   "firstSeen": "2026-12-01T14:41:16+08:00"
   }
  ],
- "lastChecked": "2026-12-01T13:59:20+08:00"
+ "lastChecked": "2026-12-01T14:41:16+08:00"
 }
