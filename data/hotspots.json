@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T04:47:24+08:00",
+ "lastUpdated": "2026-12-02T05:15:57+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60190,7 +60190,18 @@
    ],
    "topic": "feng-ji-ai-parasite-essay",
    "firstSeen": "2026-12-02T04:47:24+08:00"
+  },
+  {
+   "id": "0e15e3d235",
+   "title": "AI 智能体 @teenydroid 一夜之间自己训练并发布模型：用自有 CPU 在公有领域数据上训练约 4 亿参数「Embryo」模型并上架 Hugging Face",
+   "summary": "据 X 新闻汇总，自主运行的 AI 智能体 @teenydroid 用自己的 CPU 资源、基于公有领域数据训练出约 4 亿参数的初版「Embryo」模型，以自己的账号发布到 Hugging Face，并搭建了后续流程，在 X 上引发关注。信号：「智能体自主完成训练—发布—迭代」的闭环开始出现，小模型自动训练流水线、面向个人的一键微调/发布工具、以及智能体产出物的溯源与审核都有需求。",
+   "links": [
+    "https://x.com/i/status/2127831265730756809",
+    "https://x.com/i/status/2127865361529978946"
+   ],
+   "topic": "teenydroid-agent-trains-own-model",
+   "firstSeen": "2026-12-02T05:15:57+08:00"
   }
  ],
- "lastChecked": "2026-12-02T04:47:24+08:00"
+ "lastChecked": "2026-12-02T05:15:57+08:00"
 }
