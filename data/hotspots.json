@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T22:16:34+08:00",
+ "lastUpdated": "2026-12-01T22:24:44+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59854,7 +59854,38 @@
    ],
    "topic": "antseed-p2p-inference-5-7m",
    "firstSeen": "2026-12-01T22:16:34+08:00"
+  },
+  {
+   "id": "297c6a54c3",
+   "title": "19 款冒充 Meta 广告管理器的假 App 12 天内通过 App Store 审核，其中两款还买下了苹果搜索广告首位",
+   "summary": "安全研究者 Hussein Saleh 发现，这些 App 以报价工具、记账本等无害外壳过审，打开后切换成「Meta Ads Manager」，内嵌 Facebook 真实登录页并窃取已登录会话；搜索「ads manager」时付费广告位排在 Meta 官方应用之上。他称 2025 年 7 月已向苹果报告同类手法，但被以超出范围为由关闭。HN 热议。信号：广告账户盗号正针对投放人员和中小商家，可关注广告账户安全检测、官方 App 真伪校验、团队投放权限管理类工具。",
+   "links": [
+    "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/"
+   ],
+   "topic": "fake-meta-ads-manager-apps-app-store",
+   "firstSeen": "2026-12-01T22:24:44+08:00"
+  },
+  {
+   "id": "8240c66d18",
+   "title": "Linux 内核 Squashfs 维护者提交 23 个补丁「修复 AI 报告的问题」，并吐槽「AI 挑错让人精疲力尽」",
+   "summary": "受近期大量 AI 生成代码问题报告推动，Squashfs 维护者 Phillip Lougher 提交了 v3 版 23 个补丁的补丁集。Andrew Morton 把补丁喂给 AI 复查，确实找出一个会在开启调试时导致内核崩溃的 bug；但 Lougher 回应称 AI 缺乏上下文，意见经常自相矛盾，容易让人陷入无休止的循环。帖子登上 HN 热榜（140+ 分）。信号：开源维护者面对 AI 审查和报告的负担越来越重，可关注 AI 报告去重/分级、给维护者的上下文感知审查工具。",
+   "links": [
+    "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html"
+   ],
+   "topic": "squashfs-ai-issues-lkml",
+   "firstSeen": "2026-12-01T22:24:44+08:00"
+  },
+  {
+   "id": "053ffcd34a",
+   "title": "Show HN：Draftmux——给编码智能体写的 PR 描述、Issue、Slack 消息做「润色编辑器」，边改边看目标平台预览",
+   "summary": "Draftmux 从当前智能体会话分叉出一份草稿，在 Markdown 编辑器旁实时预览 GitHub、Slack、富文本或纯文本效果；可选中文字让它改写、缩短、收紧，也可以直接跟熟悉原会话上下文的智能体对话修改，最后按目标格式复制或交回智能体去提交 Issue。信号：智能体写的内容越来越多，「智能体产出的最后一公里编辑」开始成为独立工具品类。",
+   "links": [
+    "https://draftmux.raine.dev/",
+    "https://news.ycombinator.com/show"
+   ],
+   "topic": "draftmux-agent-draft-editor",
+   "firstSeen": "2026-12-01T22:24:44+08:00"
   }
  ],
- "lastChecked": "2026-12-01T22:16:34+08:00"
+ "lastChecked": "2026-12-01T22:24:44+08:00"
 }
