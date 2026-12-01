@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T08:15:08+08:00",
+ "lastUpdated": "2026-12-01T08:26:41+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59266,7 +59266,18 @@
    ],
    "topic": "usb2shell-cve-2026-98232-linux-usb-root",
    "firstSeen": "2026-12-01T08:15:08+08:00"
+  },
+  {
+   "id": "d29ad7b141",
+   "title": "Bernstein 测算：1GW AI 数据中心用英伟达 Vera Rubin 总成本约 395 亿美元，与谷歌 TPU v7 的 390 亿美元几乎持平",
+   "summary": "据 Bernstein 对比分析（zerohedge 转述帖约 21 万曝光）：谷歌 TPU v7 单个 pod 估价约 270 万美元，英伟达 Vera Rubin 机架约 750 万美元，但折算到 1 吉瓦 AI 数据中心的全部成本，英伟达方案约 395 亿美元，谷歌 TPU v7 约 390 亿美元，几乎持平；评论引用黄仁勋「即使别家芯片免费，我们的还是更便宜」，认为转向光互连后差距还会拉大。信号：AI 基建的竞争焦点从芯片单价转向电力、网络与整体 TCO，算力采购与成本建模工具有需求。",
+   "links": [
+    "https://x.com/i/status/2127499102074110013",
+    "https://x.com/i/status/2127512606634377230"
+   ],
+   "topic": "bernstein-vera-rubin-vs-tpu-v7-1gw-cost",
+   "firstSeen": "2026-12-01T08:26:41+08:00"
   }
  ],
- "lastChecked": "2026-12-01T08:15:08+08:00"
+ "lastChecked": "2026-12-01T08:26:41+08:00"
 }
