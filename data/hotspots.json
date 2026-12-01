@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T01:59:33+08:00",
+ "lastUpdated": "2026-12-02T02:17:28+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60027,7 +60027,29 @@
    ],
    "topic": "huggingface-fall-2026-state-of-open-source",
    "firstSeen": "2026-12-02T01:59:33+08:00"
+  },
+  {
+   "id": "bb5e700275",
+   "title": "亚马逊发布首个自研开源权重模型 Ergo：1.1 万亿参数，主打长程智能体任务，Trainium3 上「涡轮模式」每秒 2200+ token",
+   "summary": "据 TechCrunch，亚马逊发布首个自研开源权重模型 Ergo，参数 1.1 万亿，专为长程任务和 AI 智能体设计，可下载后在企业自有基础设施上运行，或通过 SGLang、vLLM 部署，但针对亚马逊自研芯片做了优化。在 Bedrock + Trainium3 上输出速度超过 400 token/秒，「涡轮模式」可达约 2200 token/秒。AWS 称内部在看重单任务耗时和成本时用 Ergo，其他场景仍用 Claude。信号：云厂商用开源权重模型对冲闭源供应商依赖，面向企业的私有化微调、长程智能体评测和多模型成本路由需求上升。HN 热议。",
+   "links": [
+    "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "https://news.ycombinator.com/item?id=50718410"
+   ],
+   "topic": "amazon-ergo-open-weight-model",
+   "firstSeen": "2026-12-02T02:17:28+08:00"
+  },
+  {
+   "id": "d619d248cf",
+   "title": "用户发现 Backblaze 再次把 B2 云存储里的文件名发给广告追踪器：2021 年发给 Facebook，这次是 LinkedIn",
+   "summary": "Reddit r/backblaze 用户发帖称，Backblaze 修改隐私政策后，他检查官网发现 B2 云存储的文件名又被发送给了广告追踪器，这次是 LinkedIn；2021 年 Backblaze 曾承认误将用户文件名发给 Facebook。帖子登上 HN。信号：SaaS 后台页面嵌入营销追踪脚本导致数据泄露的问题反复出现，可做「已登录页面第三方脚本审计」、隐私合规扫描类工具。",
+   "links": [
+    "https://www.reddit.com/r/backblaze/comments/1ya3iol/backblaze_sending_the_names_of_files_on_b2_to_an/",
+    "https://news.ycombinator.com/item?id=50717723"
+   ],
+   "topic": "backblaze-b2-filenames-ad-tracker-linkedin",
+   "firstSeen": "2026-12-02T02:17:28+08:00"
   }
  ],
- "lastChecked": "2026-12-02T01:59:33+08:00"
+ "lastChecked": "2026-12-02T02:17:28+08:00"
 }
