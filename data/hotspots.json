@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T22:24:44+08:00",
+ "lastUpdated": "2026-12-01T22:44:01+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59885,7 +59885,19 @@
    ],
    "topic": "draftmux-agent-draft-editor",
    "firstSeen": "2026-12-01T22:24:44+08:00"
+  },
+  {
+   "id": "6a3af2d354",
+   "title": "ChatGPT 与 Codex 从 12 月 1 日起改用同一个用量池，OpenAI 将于 12 月 2 日对付费账户做一次全局额度重置",
+   "summary": "据 X 上多位用户和新闻聚合，从 12 月 1 日起，Plus、Pro 等付费账户的 ChatGPT 对话和 Codex 编码改为共用一个基于 token 的用量池，不再分开计算；OpenAI 称只有重度用户会更早碰到上限。同时，Plus、Pro、Business、Enterprise 账户将在 12 月 2 日约 16:00 PST 获得一次全局重置。此前 GPT-6.2 的计费问题让同样的工作多消耗约 40% 额度，月付 200 美元的用户也在抱怨额度焦虑。信号：订阅制 AI 的额度越来越不透明，可关注用量监控/预算提醒、跨模型路由省额度、按量付费替代方案类工具。",
+   "links": [
+    "https://x.com/CultFinance_/status/2127733448819536164",
+    "https://x.com/buildwithrajath/status/2127738008929726831",
+    "https://x.com/theaidesk_/status/2127690175962628166"
+   ],
+   "topic": "openai-chatgpt-codex-shared-usage-pool",
+   "firstSeen": "2026-12-01T22:44:01+08:00"
   }
  ],
- "lastChecked": "2026-12-01T22:25:32+08:00"
+ "lastChecked": "2026-12-01T22:44:01+08:00"
 }
