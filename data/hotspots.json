@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T11:45:24+08:00",
+ "lastUpdated": "2026-12-01T12:45:08+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59385,7 +59385,18 @@
    ],
    "topic": "apple-openai-trade-secrets-481",
    "firstSeen": "2026-12-01T11:45:24+08:00"
+  },
+  {
+   "id": "f71fb3ccf2",
+   "title": "Ethan Mollick 新文《组织的 AI 鸿沟》：AI 仍是「单人游戏」，2–3 人小团队效率涨 10–100 倍却引发组织内斗；提出四种「多人模式」框架",
+   "summary": "沃顿商学院教授 Ethan Mollick 11 月 30 日在 One Useful Thing 撰文：他在多家激进采用 AI 的公司里听到同一种情况——内部少数 2–3 人的小团队借助 AI 生产力提升了 10 到 100 倍，几周做完几十人数月的项目，却踩到法务、市场、工程、销售的地盘，引发严重的组织摩擦和政治内斗；而一家有 1 万名员工、人人有 AI 的公司，本质上只是 1 万个私人 AI 账号，没有组织层面的优势。他与 Lilach Mollick 提出一个 2x2 框架（AI 是「实体」还是「工具」、维持现有结构还是颠覆）：AI 队友（如把 Claude 拉进 Slack 的 Claude Tag）、共享技能、「黑灯/半黑灯工厂」、组织操作系统。X 原帖约 4.1 万曝光、670+ 收藏。信号：下一波企业 AI 的机会在「多人协作层」——团队共享上下文、角色分工、权限与协调工具，而不是再多一个个人助手。",
+   "links": [
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "https://x.com/emollick/status/2127528579454107995"
+   ],
+   "topic": "mollick-organizational-ai-gap-multiplayer",
+   "firstSeen": "2026-12-01T12:45:08+08:00"
   }
  ],
- "lastChecked": "2026-12-01T11:45:24+08:00"
+ "lastChecked": "2026-12-01T12:45:08+08:00"
 }
