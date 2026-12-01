@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T05:40:24+08:00",
+ "lastUpdated": "2026-12-02T06:02:17+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60212,7 +60212,18 @@
    ],
    "topic": "uk-aisi-gpt6-astra-zero-energy-cyber-range",
    "firstSeen": "2026-12-02T05:40:24+08:00"
+  },
+  {
+   "id": "e983277d2f",
+   "title": "「让 Gemini 4 Neon 根据聊天记录给我打分」刷屏：模型直言用户三分钟热度、追新症等习惯，网友晒「毒舌智力评级」",
+   "summary": "据 X 新闻汇总，用户纷纷让 Google 11 月 18 日发布的中端模型 Gemini 4 Neon 分析自己的聊天历史并给出智力与习惯评价，模型给出相当直白的反馈，例如频繁换项目、追逐新奇事物（shiny-object syndrome），截图在 X 上大量传播。信号：「AI 基于个人数据做直白自我诊断」是天然的病毒传播玩法，可做个人复盘/习惯诊断、写作与学习风格分析、团队协作画像等轻量产品，隐私与本地处理是卖点。",
+   "links": [
+    "https://x.com/i/status/2127746263752081758",
+    "https://x.com/i/status/2127769433779195978"
+   ],
+   "topic": "gemini-4-neon-chat-history-blunt-rating-trend",
+   "firstSeen": "2026-12-02T06:02:17+08:00"
   }
  ],
- "lastChecked": "2026-12-02T05:40:24+08:00"
+ "lastChecked": "2026-12-02T06:02:17+08:00"
 }
