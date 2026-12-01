@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T05:15:57+08:00",
+ "lastUpdated": "2026-12-02T05:40:24+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60201,7 +60201,18 @@
    ],
    "topic": "teenydroid-agent-trains-own-model",
    "firstSeen": "2026-12-02T05:15:57+08:00"
+  },
+  {
+   "id": "1a4e8c4bfb",
+   "title": "英国 AI 安全研究所：OpenAI GPT-6 Astra / GPT-6.2 Astra 完整攻破其最难网络靶场「Zero Energy」，GPT-5.6 Sol 全部失败",
+   "summary": "据 X 新闻汇总，英国 AI Security Institute 披露，OpenAI 的 GPT-6 Astra 与 GPT-6.2 Astra 在其难度最高的网络攻防靶场 Zero Energy 中，所有完成的测试轮次都成功完整解题，而上一代 GPT-5.6 Sol 全部失败。信号：前沿模型的自主网络攻击能力出现代际跃升，企业 AI 红队测试、自动化渗透测试与防御、模型安全评估服务需求将快速上升，中小企业的「AI 驱动安全体检」是可做方向。",
+   "links": [
+    "https://x.com/i/status/2127795033344819297",
+    "https://x.com/i/status/2127799618494992463"
+   ],
+   "topic": "uk-aisi-gpt6-astra-zero-energy-cyber-range",
+   "firstSeen": "2026-12-02T05:40:24+08:00"
   }
  ],
- "lastChecked": "2026-12-02T05:15:57+08:00"
+ "lastChecked": "2026-12-02T05:40:24+08:00"
 }
