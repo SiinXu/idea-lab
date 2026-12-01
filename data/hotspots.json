@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T04:14:45+08:00",
+ "lastUpdated": "2026-12-02T04:24:15+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60126,7 +60126,49 @@
    ],
    "topic": "aws-trainium3sr-decode-inference-chip",
    "firstSeen": "2026-12-02T04:14:45+08:00"
+  },
+  {
+   "id": "1498642603",
+   "title": "AI 辅助歌曲首次登顶韩国音乐节目 Inkigayo：Meomuru《The Adult I Dreamed Of》击败 ILLIT、TXT，引发 K-pop 粉丝争议",
+   "summary": "据 X 新闻汇总，Meomuru 的 AI 辅助歌曲《The Adult I Dreamed Of》以 4997 分（主要来自流媒体）拿下 SBS Inkigayo 一位，击败 ILLIT 和 TOMORROW X TOGETHER，是 AI 辅助歌曲首次在韩国主流音乐节目夺冠，粉丝指责双重标准。信号：AI 音乐已能在主流榜单拿到真实流量，AI 作曲/编曲工具、AI 歌曲版权标注与披露服务、面向独立音乐人的 AI 制作工作流有需求。",
+   "links": [
+    "https://x.com/i/status/2127829601888141773",
+    "https://x.com/i/status/2127824467552285080"
+   ],
+   "topic": "ai-song-wins-inkigayo-meomuru",
+   "firstSeen": "2026-12-02T04:24:15+08:00"
+  },
+  {
+   "id": "9d9ef94bfb",
+   "title": "Canto Reality 训练「懂玩家意图」的游戏陪玩 AI：会读潜台词、知道何时保持沉默",
+   "summary": "据 X 新闻汇总，2023 年由工程师 Shuby 与 Aryan Deshpande 创立的 Canto Reality 正在训练与人一起玩游戏的 AI，能捕捉玩家未说出口的意图，并知道什么时候不该打扰，而不是一味推动。信号：AI 陪玩/游戏伙伴从「全知助手」转向「懂分寸的队友」，游戏内 AI 伙伴、直播互动 AI、陪伴类游戏 NPC 是可做的方向。",
+   "links": [
+    "https://x.com/i/status/2127811557325447557",
+    "https://x.com/i/status/2127825899433189782"
+   ],
+   "topic": "canto-reality-game-companion-ai",
+   "firstSeen": "2026-12-02T04:24:15+08:00"
+  },
+  {
+   "id": "a7a222e0e7",
+   "title": "GitHub 热门：Inkworks 智能体技能，一键生成工程图纸风格的交互式 3D「原理图解」页面",
+   "summary": "GitHub 项目 Moh4696/inkworks-skill 约 740 星：一个供 AI 编程智能体使用的 skill，可生成像工程制图一样手绘风格、可交互的 3D how-it-works 讲解页面。信号：Agent Skill 生态正在从工具调用扩展到「可视化讲解内容生产」，产品说明页、教学图解、硬件原理演示可以用 skill 批量生成，适合做 skill 模板市场或教育内容工具。",
+   "links": [
+    "https://github.com/Moh4696/inkworks-skill"
+   ],
+   "topic": "inkworks-agent-skill-3d-explainer",
+   "firstSeen": "2026-12-02T04:24:15+08:00"
+  },
+  {
+   "id": "bd21054519",
+   "title": "GitHub 热门：glsl-studies 收录 454 个 WebGL2 程序化图形练习，从编织布料、动物毛发到冰川地形与大气光学",
+   "summary": "GitHub 项目 gokayfem/glsl-studies 约 1053 星：454 个基于 GLSL ES 3.00 / WebGL2 的程序化图形研究，覆盖织物、毛发、冰川地形、大气光学等效果。信号：高质量 shader 素材库是 AI 生成网页/游戏视觉的好「参考语料」，可做 shader 效果搜索站、网页背景特效生成器或给设计师的可视化 shader 预设库。",
+   "links": [
+    "https://github.com/gokayfem/glsl-studies"
+   ],
+   "topic": "glsl-studies-454-webgl2-procedural",
+   "firstSeen": "2026-12-02T04:24:15+08:00"
   }
  ],
- "lastChecked": "2026-12-02T04:14:45+08:00"
+ "lastChecked": "2026-12-02T04:25:58+08:00"
 }
