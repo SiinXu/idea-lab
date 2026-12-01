@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T00:13:14+08:00",
+ "lastUpdated": "2026-12-02T00:52:58+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59918,7 +59918,18 @@
    ],
    "topic": "stepfun-step-5-launch",
    "firstSeen": "2026-12-02T00:13:14+08:00"
+  },
+  {
+   "id": "c829b9d352",
+   "title": "云数据保护公司 Eon 融资 2.5 亿美元、估值 70 亿美元：一年内估值从 40 亿美元涨到 70 亿美元，主打帮企业从网络攻击、宕机和「失控 AI 智能体」造成的数据损失中恢复",
+   "summary": "据 Calcalist 和 Fortune 报道，由前 AWS 高管创办、成立不到三年的 Eon 完成 2.5 亿美元融资，估值 70 亿美元，由多伦多的 Georgian 领投，Sequoia、Lightspeed、Greenoaks 和 Elad Gil 跟投。一年前它刚以 40 亿美元估值融资 3 亿美元。Eon 为企业的云端数据做备份和恢复，并把应对 AI 智能体误删、误改数据当作新的卖点。信号：智能体能直接写生产数据之后，「智能体操作的回滚、快照与审计」正成为单独的需求，中小团队也需要轻量的数据备份和误操作恢复工具。",
+   "links": [
+    "https://www.calcalistech.com/ctechnews/article/rygrlr2jql",
+    "https://x.com/FortuneMagazine/status/2127789836937392374"
+   ],
+   "topic": "eon-250m-7b-data-protection",
+   "firstSeen": "2026-12-02T00:52:58+08:00"
   }
  ],
- "lastChecked": "2026-12-02T00:13:14+08:00"
+ "lastChecked": "2026-12-02T00:52:58+08:00"
 }
