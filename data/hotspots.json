@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T17:23:01+08:00",
+ "lastUpdated": "2026-12-01T17:45:42+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59646,7 +59646,28 @@
    ],
    "topic": "hetzner-inference-api-launch",
    "firstSeen": "2026-12-01T17:23:01+08:00"
+  },
+  {
+   "id": "0540a5a853",
+   "title": "CrowdGPT：用全球闲置游戏显卡众包训练一个「人人所有」的开源大模型，HN 450+ 分",
+   "summary": "CrowdGPT 自称社区驱动的 AI 实验室：不建数据中心、零成本，用户在 Windows/Linux/macOS 上运行客户端（支持 CUDA、ROCm、MPS、XPU 或 CPU，也有无界面版），闲置显卡就会从 HuggingFace 上的公开数据集流式拉取 10MB 数据块参与训练同一个共享模型，可随时停止；官网实时展示在线 GPU 数、已处理 token 和验证集 loss。该项目在 Hacker News 首页约 13 小时拿到 450+ 分。信号：去中心化训练从加密圈概念走向普通玩家可参与的产品形态；可延伸出算力贡献排行榜、贡献者激励/徽章、面向特定语种或垂类的众包训练等方向，但要关注训练效率与数据质量的质疑。",
+   "links": [
+    "https://crowdgpt.net",
+    "https://github.com/Vxtzq/CrowdGPT"
+   ],
+   "topic": "crowdgpt-crowdsourced-decentralized-training",
+   "firstSeen": "2026-12-01T17:45:42+08:00"
+  },
+  {
+   "id": "e3ce3b95e7",
+   "title": "George Hotz 新文《Get in losers, we're building AI》：主张取消 GPU 出口管制、强制披露训练细节，反对「监管俘获」",
+   "summary": "继前一篇《AI is Now Smarter than Me》引发大量讨论后，geohot 于 12 月 1 日发文澄清：他担心的不是 AI 失控，而是一群人用 AI 压迫另一群人，因此能力应尽量平均、广泛分布（「对付拿着 LLM 的坏人，靠的是拿着 LLM 的好人」）。他支持的监管：强制披露所有模型的训练数据、硬件、时长与大致技术（但反对强制开源权重）；取消一切 GPU 出口管制与销售限制。他还讽刺了「万字长文推动监管俘获」，与 Amodei、OpenAI 近日的安全倡议形成对照，刚上 HN。信号：「AI 加速 / 开放」与「放缓 / 监管」两派正面交锋，模型透明度披露、训练信息卡等合规工具可能出现需求。",
+   "links": [
+    "https://geohot.github.io/blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html"
+   ],
+   "topic": "geohot-get-in-losers-building-ai-regulation",
+   "firstSeen": "2026-12-01T17:45:42+08:00"
   }
  ],
- "lastChecked": "2026-12-01T17:23:01+08:00"
+ "lastChecked": "2026-12-01T17:45:42+08:00"
 }
