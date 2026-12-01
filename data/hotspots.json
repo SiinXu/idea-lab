@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T02:17:28+08:00",
+ "lastUpdated": "2026-12-02T02:22:52+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60049,7 +60049,29 @@
    ],
    "topic": "backblaze-b2-filenames-ad-tracker-linkedin",
    "firstSeen": "2026-12-02T02:17:28+08:00"
+  },
+  {
+   "id": "de223bd476",
+   "title": "AI 安全中心（CAIS）等提出「意识工程」SentEng：用自适应子空间锚定压低模型身上类似意识的特征",
+   "summary": "据 X 新闻汇总，Center for AI Safety 与合作者提出 Sentience Engineering（SentEng）方法，通过 Adaptive Subspace Anchoring（自适应子空间锚定）技术削弱大模型中类似意识的属性表现，引发关于 AI 意识、模型福利与安全边界的讨论。信号：「模型是否有意识」正从哲学话题变成可干预的工程问题，相关的可解释性工具、模型行为审计和科普内容会获得关注。",
+   "links": [
+    "https://x.com/i/status/2127774722209219026",
+    "https://x.com/i/status/2127799978139828399"
+   ],
+   "topic": "cais-sentience-engineering-senteng",
+   "firstSeen": "2026-12-02T02:22:52+08:00"
+  },
+  {
+   "id": "3795eb88d7",
+   "title": "AI 压缩法律工时，花旗、摩根士丹利等银行要求大律所降价或改为固定收费，按小时计费模式承压",
+   "summary": "据 X 新闻汇总，随着 AI 大幅缩短文书起草、尽调等任务耗时，花旗、摩根士丹利等银行客户向大型律所施压，要求降低费用或改用固定价格，传统按小时计费模式受到冲击。信号：专业服务业正从「卖时间」转向「卖结果」，面向律所和咨询公司的固定报价测算、AI 工时审计和结果计费工具有机会，同样逻辑可复制到会计、翻译等行业。",
+   "links": [
+    "https://x.com/i/status/2127783981693235287",
+    "https://x.com/i/status/2127790673650766136"
+   ],
+   "topic": "ai-legal-hourly-billing-pushback-banks",
+   "firstSeen": "2026-12-02T02:22:52+08:00"
   }
  ],
- "lastChecked": "2026-12-02T02:17:28+08:00"
+ "lastChecked": "2026-12-02T02:22:52+08:00"
 }
