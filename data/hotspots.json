@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T21:57:09+08:00",
+ "lastUpdated": "2026-12-01T22:16:34+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59824,7 +59824,37 @@
    ],
    "topic": "kernel-60m-series-b-agent-browsers",
    "firstSeen": "2026-12-01T21:57:09+08:00"
+  },
+  {
+   "id": "6c2a8d4aac",
+   "title": "Tacit 结束隐身、获 9350 万美元融资：首款「无声说话」耳机用低功率射频感知舌唇下颌动作，默念即可转成文字、语音或指令",
+   "summary": "旧金山公司 Tacit 12 月 1 日宣布结束隐身，融资 9350 万美元，投资方包括 Khosla、General Catalyst、Greylock，以及亚马逊 Alexa Fund、Arm、高通创投、三星 NEXT 等战略方。首款产品 Tacit Founder Edition 耳机内置传感器，用低功率无线电波测量人「对口型默念」时舌头、嘴唇和下颌的细微动作，由模型实时转成手机或电脑上的文字、合成语音或命令，旁人听不到任何声音；也面向因伤病无法打字或发声的人群。信号：「无声语音交互」可能成为继语音、键盘之后的 AI 输入方式，可关注公共场合私密语音输入、无障碍沟通、静默操控 AI 助手等应用场景。",
+   "links": [
+    "https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html"
+   ],
+   "topic": "tacit-silent-speech-headphones",
+   "firstSeen": "2026-12-01T22:16:34+08:00"
+  },
+  {
+   "id": "b374de6fe3",
+   "title": "AI 收购整合公司 Aries Global 获 General Catalyst 5 亿美元非稀释融资：买下老牌 B2B 软件公司用 AI 改造并永久持有，正洽购一家年经常性收入 2.5 亿美元的公司",
+   "summary": "据 TechCrunch，成立两年的英国公司 Aries Global 从 General Catalyst 旗下 Customer Value Fund 获得 5 亿美元非稀释增长融资。它收购服务公共部门、金融和医疗客户的成熟 B2B 软件公司，用 AI 提升产品和利润，与私募不同的是打算无限期持有；目前已收购 10 多家公司（如有 26 年历史的法国安全软件公司 IS Decisions），此前标的年经常性收入在 1500–2000 万美元，现正洽谈收购一家年经常性收入 2.5 亿美元的公司。信号：「AI rollup」（收购传统软件/服务公司再用 AI 降本）正获大额资本，可关注小型 SaaS 并购撮合、被收购软件的 AI 改造服务、传统企业 AI 提效咨询。",
+   "links": [
+    "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+   ],
+   "topic": "aries-global-500m-ai-rollup",
+   "firstSeen": "2026-12-01T22:16:34+08:00"
+  },
+  {
+   "id": "7b2e2c8b21",
+   "title": "「AI 界的 BitTorrent」Antseed 融资 570 万美元：点对点推理网络上线 7 个月处理超 1 万亿 token，约 3 万买家、300 家独立算力方",
+   "summary": "据 The Next Web，点对点 AI 推理市场 Antseed 累计融资 570 万美元（含 10 月 240 万美元代币轮），由 1confirmation 和 Spark Capital 领投。网络上的独立算力提供方自带模型和算力、自主定价并竞争每次请求，买家按模型、价格和隐私需求直连挑选、按量付费、无订阅；上线 7 个月处理超 1 万亿 token，约四分之三的付费 token 发生在 10 月 1 日之后，现有近 3 万买家和约 300 家提供方。信号：去中心化推理市场开始有真实用量，可关注闲置显卡变现、推理价格比价/路由工具、注重隐私的推理接入服务。",
+   "links": [
+    "https://thenextweb.com/news/antseed-5-7m-peer-to-peer-ai-inference-network"
+   ],
+   "topic": "antseed-p2p-inference-5-7m",
+   "firstSeen": "2026-12-01T22:16:34+08:00"
   }
  ],
- "lastChecked": "2026-12-01T21:57:09+08:00"
+ "lastChecked": "2026-12-01T22:16:34+08:00"
 }
