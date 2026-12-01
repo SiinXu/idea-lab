@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T01:39:09+08:00",
+ "lastUpdated": "2026-12-02T01:59:33+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59983,7 +59983,51 @@
    ],
    "topic": "requesty-claude-prompt-cache-ttl-cost",
    "firstSeen": "2026-12-02T01:39:09+08:00"
+  },
+  {
+   "id": "0a209611f4",
+   "title": "Google DeepMind 开源 CellGemma：预测人体细胞对药物的反应，已帮研究者找到让耐药肿瘤重新对 CAR-T 敏感的候选药",
+   "summary": "DeepMind 发布基于 Gemma 4 的开源基础模型 CellGemma，用于预测细胞对候选疗法的反应，让研究者先在电脑上虚拟筛选成千上万种药物和基因靶点，再挑最有希望的方案做实验。与学术伙伴合作的实验中，它找出了能让原本耐药的肿瘤细胞对 CAR-T 免疫疗法重新敏感的候选药物，并已在实验室验证。信号：开源生物基础模型正走向「虚拟实验先行」，面向小型实验室的模型托管、结果可视化和湿实验对接服务有机会。",
+   "links": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "https://news.ycombinator.com/item?id=50717614"
+   ],
+   "topic": "deepmind-cellgemma-open-cell-response-model",
+   "firstSeen": "2026-12-02T01:59:33+08:00"
+  },
+  {
+   "id": "a76ca7ca35",
+   "title": "AWS 与 Anthropic 宣布企业可在自家机房部署 Claude：通过 AWS AI Factories 和 Bedrock，由 AWS 负责安装运维",
+   "summary": "据 X 新闻汇总，AWS 与 Anthropic 宣布企业客户可以通过 AWS AI Factories 和 Bedrock 把 Claude 模型部署到自有设施内，由 AWS 负责安装等工作。信号：强监管行业（金融、政府、医疗）对前沿闭源模型的本地化需求开始被满足，本地部署的集成、合规审计、权限与数据治理服务会跟着起量。",
+   "links": [
+    "https://x.com/i/status/2127773256380039445",
+    "https://x.com/i/status/2127794864150434215"
+   ],
+   "topic": "aws-anthropic-claude-on-premises-ai-factories",
+   "firstSeen": "2026-12-02T01:59:33+08:00"
+  },
+  {
+   "id": "2959fa49f4",
+   "title": "艾伦人工智能研究所发布 DR Tulu 2：4B 参数全开源深度研究智能体，在 10 项任务上以 49.3 分领跑开源智能体",
+   "summary": "据 X 新闻汇总，Allen Institute（Ai2）发布全开源的 40 亿参数模型 DR Tulu 2，在涵盖网页浏览、科学文献检索等 10 项深度研究基准上平均 49.3 分，位居开源智能体首位。信号：小参数开源「深度研究」智能体可在本地或低成本运行，适合做垂直领域（法律、医药、投研）的私有化研究助手。",
+   "links": [
+    "https://x.com/i/status/2127798089943556132",
+    "https://x.com/i/status/2127803294902845938"
+   ],
+   "topic": "ai2-dr-tulu-2-open-deep-research-agent",
+   "firstSeen": "2026-12-02T01:59:33+08:00"
+  },
+  {
+   "id": "6f8f9b49c3",
+   "title": "Hugging Face 发布 2026 秋季开源现状报告：平台公开模型超 300 万、数据集 100 万、Spaces 150 万",
+   "summary": "据 X 新闻汇总，Hugging Face 的《Fall 2026 State of Open Source》报告显示，平台已有超过 300 万个公开模型、100 万个数据集和 150 万个 Spaces，新建仓库数量仍在高速增长（接近 200 万）。信号：开源模型数量爆炸带来「选型难」，模型检索、评测对比、许可证合规和一键部署类工具需求持续存在。",
+   "links": [
+    "https://x.com/i/status/2127775213890744673",
+    "https://x.com/i/status/2127795835341840412"
+   ],
+   "topic": "huggingface-fall-2026-state-of-open-source",
+   "firstSeen": "2026-12-02T01:59:33+08:00"
   }
  ],
- "lastChecked": "2026-12-02T01:39:09+08:00"
+ "lastChecked": "2026-12-02T01:59:33+08:00"
 }
