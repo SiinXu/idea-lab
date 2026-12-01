@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T06:41:02+08:00",
+ "lastUpdated": "2026-12-02T07:24:09+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60234,7 +60234,60 @@
    ],
    "topic": "cleo-robot-dev-agent-sim-from-observation",
    "firstSeen": "2026-12-02T06:41:02+08:00"
+  },
+  {
+   "id": "22eb19d441",
+   "title": "Laravel 官方发布 Laravel Rust：路由、模型、队列、鉴权全套搬到 Rust，编译成单个二进制，吞吐号称是 PHP 版 18 倍",
+   "summary": "Laravel 官方账号与创始人 Taylor Otwell 于 12 月 1 日宣布 Laravel Rust，保留 Laravel 的开发体验，底层基于 Axum/Tokio 异步运行，单二进制部署，官方称吞吐为 Laravel PHP 的 18 倍。信号：主流 Web 框架「换语言保体验」，PHP→Rust 迁移工具、性能对比基准、迁移咨询与教程有机会。",
+   "links": [
+    "https://x.com/laravel/status/2127832722509107467",
+    "https://x.com/taylorotwell/status/2127833915755000011"
+   ],
+   "topic": "laravel-rust-launch",
+   "firstSeen": "2026-12-02T07:24:09+08:00"
+  },
+  {
+   "id": "224096a5af",
+   "title": "Astral 发布 ty 1.0：Rust 写的高速 Python 类型检查器与语言服务器正式版，HN 360+ 分",
+   "summary": "做 uv、Ruff 的 Astral 宣布 ty 1.0 正式版，定位为快速的 Python 类型检查器和 LSP，冲上 Hacker News 首页 360+ 分。信号：Python 工具链继续被 Astral 一体化，mypy/pyright 迁移指南、CI 集成模板、编辑器插件与 AI 编程智能体的类型检查环节值得跟进。",
+   "links": [
+    "https://astral.sh/blog/ty-1.0",
+    "https://news.ycombinator.com/item?id=50717444"
+   ],
+   "topic": "astral-ty-1-0",
+   "firstSeen": "2026-12-02T07:24:09+08:00"
+  },
+  {
+   "id": "344d298129",
+   "title": "AWS 与 Anthropic：企业首次可在自家数据中心运行 Claude，AWS 上门安装运维 Trainium/英伟达算力",
+   "summary": "AWS 在 re:Invent 2026 宣布，企业可把 Claude 模型部署在自己的数据中心，由 AWS 负责安装、运营与维护基础设施（Trainium 芯片或英伟达 GPU），据报道新的 Nitro 隔离层确保亚马逊和 Anthropic 都无法访问提示数据。信号：金融、医疗、政企等「数据不出门」场景的私有化大模型需求被正式点燃，本地部署合规咨询与集成服务受益。",
+   "links": [
+    "https://x.com/wallstengine/status/2127773256380039445",
+    "https://x.com/Kalshi/status/2127794864150434215"
+   ],
+   "topic": "aws-claude-on-prem",
+   "firstSeen": "2026-12-02T07:24:09+08:00"
+  },
+  {
+   "id": "206cc68803",
+   "title": "Kylon 开源「自动驾驶 CRM」：智能体接管邮件、日历和 HubSpot 更新，四周内人工干预率从 69% 降到 13%",
+   "summary": "Kylon 团队的开源自驱 CRM 让智能体自动更新管道、起草跟进，发送前仍需人工批准；系统会把纠正写成规则持续学习，团队称人工干预从 69% 降到约 13%（305 项中 40 项），可由 Claude Code 驱动。信号：「CRM 自己更新自己」适合小团队销售，垂直行业 CRM 智能体模板与上手服务有机会。",
+   "links": [
+    "https://x.com/0xwhrrari/status/2127817582207979814"
+   ],
+   "topic": "kylon-self-driving-crm",
+   "firstSeen": "2026-12-02T07:24:09+08:00"
+  },
+  {
+   "id": "a75e2d1b17",
+   "title": "ScaleDown 获 Menlo Ventures 领投 500 万美元种子前融资，12 月全月免费开放约束解码模型 CDM",
+   "summary": "创始人 Neal Patel 宣布完成 500 万美元 pre-seed 融资，并在 12 月免费提供所有约束解码模型（CDM）：每个模型专做一类任务（分类、抽取、摘要等），输出限定在输入上下文内，官方称成本最多降 467 倍、智能体提速最多 200 倍。信号：「专用小模型替代通用大模型」在降本场景加速，12 月可免费试用做原型。",
+   "links": [
+    "https://x.com/neal_k_patel/status/2127764874721706490"
+   ],
+   "topic": "scaledown-5m-free-december",
+   "firstSeen": "2026-12-02T07:24:09+08:00"
   }
  ],
- "lastChecked": "2026-12-02T06:41:02+08:00"
+ "lastChecked": "2026-12-02T07:24:09+08:00"
 }
