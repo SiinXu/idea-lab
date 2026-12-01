@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T18:29:45+08:00",
+ "lastUpdated": "2026-12-01T19:31:37+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59679,7 +59679,29 @@
    ],
    "topic": "advent-of-code-2026-kickoff",
    "firstSeen": "2026-12-01T18:29:45+08:00"
+  },
+  {
+   "id": "13dfd5528e",
+   "title": "Nuance Labs 的 AI 视频人「Emma」被要求连说 100 遍字母「A」后彻底崩坏：语音碎裂、笑容僵住，80 秒视频被疯传",
+   "summary": "继拒说「Jesus」风波后，Nuance Labs 于 11 月发布的实时 AI 视频人 Emma 又因一段 80 秒视频出圈：用户借用 Reddit 上「让对方连说 100 遍 A 来识别机器人」的技巧测试，Emma 先质疑任务，随后语音断裂成怪声、表情扭曲，RT 等账号转发后单条曝光超 5 万。信号：「识别 AI 视频人/语音机器人」的简单测试法正在大众化，可做 AI 通话真人验证小工具、深度伪造识别科普、数字人压力测试评测等内容或产品。",
+   "links": [
+    "https://x.com/RT_Visual_on_X/status/2127445414597001552",
+    "https://x.com/RT_com/status/2127700354426884297"
+   ],
+   "topic": "nuance-emma-repeat-a-glitch",
+   "firstSeen": "2026-12-01T19:31:37+08:00"
+  },
+  {
+   "id": "9d0da22092",
+   "title": "DHH 再批 Claude「拒绝干活」：翻译一篇含「gypsy」一词的文章被拒，争论四轮才同意，称这是 Claude 的「错位对齐」",
+   "summary": "Ruby on Rails 作者 DHH 在 X 上称，他让 Anthropic 的 Claude 翻译一篇关于狼与吉普赛人的文章，Claude 以价值观为由拒绝，来回争论四轮才接受；他还批评 Claude 会拒绝在摄像头软件中识别嫌疑人等「平常任务」，称「AI 安全派的政治立场比 AI 本身更值得担心」，主帖约 9 万曝光、2000+ 赞。信号：模型「过度拒答」持续成为开发者选型痛点，可做各家模型拒答率对比评测、拒答规避提示词模板、面向翻译/客服场景的低拒答模型路由工具。",
+   "links": [
+    "https://x.com/dhh/status/2127644045761454476",
+    "https://x.com/dhh/status/2127645055292727492"
+   ],
+   "topic": "dhh-claude-refuses-translation",
+   "firstSeen": "2026-12-01T19:31:37+08:00"
   }
  ],
- "lastChecked": "2026-12-01T18:29:45+08:00"
+ "lastChecked": "2026-12-01T19:31:37+08:00"
 }
