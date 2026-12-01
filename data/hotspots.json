@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T17:45:42+08:00",
+ "lastUpdated": "2026-12-01T18:29:45+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59667,7 +59667,19 @@
    ],
    "topic": "geohot-get-in-losers-building-ai-regulation",
    "firstSeen": "2026-12-01T17:45:42+08:00"
+  },
+  {
+   "id": "a7ab6f5a3a",
+   "title": "Advent of Code 2026 开赛：第 1 天谜题「Dusty Shed」上线，开发者晒出 Scratch、Clojure 等各种解法",
+   "summary": "一年一度的程序员圣诞倒计时编程挑战 Advent of Code 2026 于 12 月 1 日开放第 1 天谜题「Dusty Shed」（官网已上线 2026 年日历），X 上开发者陆续晒出用 Scratch、Clojure/Babashka 等语言完成的解法，并认为首日是热身题、难度不高；HN 新帖区也在讨论开赛。信号：12 月是开发者社区活跃度高峰，可围绕「AI 辅助 vs 纯手写」解题对比、多语言解法合集、团队私人排行榜工具、每日题解短视频等做轻量内容或工具。",
+   "links": [
+    "https://adventofcode.com/2026",
+    "https://x.com/i/status/2127658861033095550",
+    "https://x.com/i/status/2127650156413858083"
+   ],
+   "topic": "advent-of-code-2026-kickoff",
+   "firstSeen": "2026-12-01T18:29:45+08:00"
   }
  ],
- "lastChecked": "2026-12-01T17:45:42+08:00"
+ "lastChecked": "2026-12-01T18:29:45+08:00"
 }
