@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T03:11:12+08:00",
+ "lastUpdated": "2026-12-02T03:43:53+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60093,7 +60093,18 @@
    ],
    "topic": "orosz-ai-devtools-x-vs-bluesky-mastodon",
    "firstSeen": "2026-12-02T03:11:12+08:00"
+  },
+  {
+   "id": "f0d8b04b84",
+   "title": "AT Protocol（Bluesky 底层协议）推出 Spaces 公测：首次支持私密/群组数据共享，称是协议诞生以来最大扩展",
+   "summary": "AT Protocol 官方博客宣布 atproto spaces 公测上线：开发者可以构建只把数据分享给特定人群的应用，而不是整个公开互联网，一个 space 小到个人日记、大到数百万人的社区都可以。此前 atproto 只适合公开社交网络。HN 讨论中。信号：去中心化社交从「公开广场」扩展到私密群组、家庭相册、社区协作，基于 atproto 做私域社群、小圈子工具和数据可携的垂直应用出现窗口期。",
+   "links": [
+    "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+    "https://news.ycombinator.com/item?id=50719485"
+   ],
+   "topic": "atproto-spaces-public-beta",
+   "firstSeen": "2026-12-02T03:43:53+08:00"
   }
  ],
- "lastChecked": "2026-12-02T03:11:12+08:00"
+ "lastChecked": "2026-12-02T03:43:53+08:00"
 }
