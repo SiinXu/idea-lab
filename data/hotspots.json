@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T03:43:53+08:00",
+ "lastUpdated": "2026-12-02T03:57:02+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60104,7 +60104,18 @@
    ],
    "topic": "atproto-spaces-public-beta",
    "firstSeen": "2026-12-02T03:43:53+08:00"
+  },
+  {
+   "id": "443102c087",
+   "title": "Mirai Labs 发布 Mac 端侧 AI 助手 Mirai：完全在 Apple Silicon 本地离线运行，用自然语言处理日常任务",
+   "summary": "据 X 新闻汇总，Mirai Labs 推出 AI 助手 Mirai，完全运行在 Apple Silicon Mac（需 macOS 27.0 或更高版本）上，可离线理解自然语言请求并处理日常任务，数据不出本机。信号：端侧模型能力足以承担日常助理工作，「隐私优先 + 离线可用」的本地 AI 应用（文件整理、邮件草稿、会议记录）在 Mac 生态有明确付费人群。",
+   "links": [
+    "https://x.com/i/status/2127795017045479852",
+    "https://x.com/i/status/2127799922330063240"
+   ],
+   "topic": "mirai-labs-on-device-mac-assistant",
+   "firstSeen": "2026-12-02T03:57:02+08:00"
   }
  ],
- "lastChecked": "2026-12-02T03:43:53+08:00"
+ "lastChecked": "2026-12-02T03:57:02+08:00"
 }
