@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T10:28:39+08:00",
+ "lastUpdated": "2026-12-01T11:45:24+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59372,7 +59372,20 @@
    ],
    "topic": "uk-dwp-cyberattack-ai-enabled",
    "firstSeen": "2026-12-01T10:28:39+08:00"
+  },
+  {
+   "id": "822307d72c",
+   "title": "苹果扩大对 OpenAI 的商业秘密诉讼：指控涉案机密从 104 项增至至少 481 项，称 OpenAI 硬件负责人 Tang Tan 离职前克隆了工作电脑",
+   "summary": "据 9to5Mac、AI Weekly 与联合早报（11 月 30 日）：苹果提交拟议的第一次修正起诉书，把指控 OpenAI 窃取的商业秘密从 104 项扩大到至少 481 项，并称这只是「冰山一角」；起诉书指控现任 OpenAI 硬件负责人 Tang Tan 离开苹果前克隆了数万份机密文件和工作邮箱，随后用于 io 与 OpenAI，工程师 Chang Liu 被指下载了 37 份机密技术文件，内容涉及产品设计、制造与供应链。据 X 上报道，OpenAI 已提出反诉。信号：AI 硬件之争已从挖人升级为法庭上的供应链与设计机密战，OpenAI 设备的上市节奏和人才流动都可能受到牵制。",
+   "links": [
+    "https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/",
+    "https://aiweekly.co/alerts/apple-amends-openai-lawsuit-to-481-trade-secrets-says-chief-hardware-officer",
+    "https://www.zaobao.com.sg/en/news/world/apple-accuses-openai-stealing-least-481-trade-secrets-poaching-staff",
+    "https://x.com/i/status/2127556554769457268"
+   ],
+   "topic": "apple-openai-trade-secrets-481",
+   "firstSeen": "2026-12-01T11:45:24+08:00"
   }
  ],
- "lastChecked": "2026-12-01T10:28:39+08:00"
+ "lastChecked": "2026-12-01T11:45:24+08:00"
 }
