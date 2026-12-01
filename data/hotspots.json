@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T08:56:30+08:00",
+ "lastUpdated": "2026-12-01T09:31:59+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59333,7 +59333,19 @@
    ],
    "topic": "white-circle-halo-post-training-competition-meta",
    "firstSeen": "2026-12-01T08:56:30+08:00"
+  },
+  {
+   "id": "a83ce9a361",
+   "title": "OpenAI Codex Cloud 给智能体配上虚拟桌面和浏览器：能自己点开应用、打开网页测试刚写的功能、复现 bug，还支持 SSH 进虚拟机",
+   "summary": "OpenAI 官方发布（主帖约 10 万曝光）：Codex Cloud 里的 Codex 现在可以使用浏览器和桌面来构建、测试功能或复现 bug，用户可通过私有预览链接亲自试用应用，或 SSH 连入虚拟机；新增无需仓库即可开始的 Default 环境，也可连接 GitHub / GitLab 仓库。团队同时汇总 DevDay 以来的更新：OIDC 短期凭据、经 Tailscale 的 TCP（连数据库和出站 SSH）、支持 GitHub Enterprise Cloud、iOS 上创建编辑环境、可签 BAA 满足 HIPAA；云端与本地每线程 token 中位数之比从发布周的 0.8 倍升至 3.7 倍，初始连接时间中位数缩短 40%。信号：编程智能体从「写代码」走向「自己开电脑验收」，云端开发环境、端到端测试与预览环境工具迎来新需求。",
+   "links": [
+    "https://x.com/i/status/2127535412822659537",
+    "https://x.com/i/status/2127535424994415031",
+    "https://x.com/i/status/2127537191958258135"
+   ],
+   "topic": "openai-codex-cloud-desktop-browser",
+   "firstSeen": "2026-12-01T09:31:59+08:00"
   }
  ],
- "lastChecked": "2026-12-01T08:56:30+08:00"
+ "lastChecked": "2026-12-01T09:31:59+08:00"
 }
