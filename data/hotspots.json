@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T20:43:27+08:00",
+ "lastUpdated": "2026-12-01T21:17:16+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59767,7 +59767,41 @@
    ],
    "topic": "nvidia-nemotron-4-gtc-dc",
    "firstSeen": "2026-12-01T20:43:27+08:00"
+  },
+  {
+   "id": "edc6d3799d",
+   "title": "谷歌在争议后让步：新增单独开关，用户可保留搜索服务历史、同时拒绝其被用于训练生成式 AI",
+   "summary": "谷歌 11 月 30 日宣布为「搜索服务历史」新增模型训练控制项：用户可以继续保留搜索记录，同时阻止未来的搜索、地图和购物活动被用于训练生成式 AI 模型，该设置将在未来几个月内全球推出。TechCrunch 称这是谷歌在消费者权益组织批评和律所调查其数据做法后的「回撤」。信号：「数据不进训练」正成为大众关心的隐私诉求，可做各平台 AI 训练退出设置一站式指南/检查工具、面向企业的数据训练合规说明模板。",
+   "links": [
+    "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+   ],
+   "topic": "google-search-history-ai-training-optout",
+   "firstSeen": "2026-12-01T21:17:16+08:00"
+  },
+  {
+   "id": "8941004bf3",
+   "title": "AI 生成游戏泛滥，Atari Homebrew Awards 2026 年停办：有人一周能交好几款，评审无法区分人写还是 AI 写",
+   "summary": "第九届 Atari Homebrew Awards（雅达利复古自制游戏奖）宣布 2026 年暂停：AI 辅助乃至完全由 AI 生成的投稿激增，有开发者每周能做出多款游戏，组织者表示无法可靠区分人类作品和 AI 产出，「看不到继续下去的路」，也不愿给大模型产出颁奖。Tom's Hardware、PC Gamer、Time Extension 等相继报道，PC Gamer 称这是「又一个被 AI 搞垮的编程比赛」。信号：创作类比赛和社区普遍面临 AI 投稿识别难题，可做比赛的 AI 使用声明与过程记录（录屏/提交历史）工具、「人类创作」认证机制。",
+   "links": [
+    "https://www.tomshardware.com/video-games/retro-gaming/flood-of-ai-coded-games-cancels-this-years-atari-homebrew-awards-some-developers-were-pumping-out-multiple-games-a-week-and-theres-no-reliable-way-to-separate-human-from-ai",
+    "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+    "https://www.pcgamer.com/software/ai/ai-kills-another-coding-competition-i-was-not-at-all-interested-in-giving-awards-to-the-output-of-large-language-models/"
+   ],
+   "topic": "atari-homebrew-awards-cancelled-ai",
+   "firstSeen": "2026-12-01T21:17:16+08:00"
+  },
+  {
+   "id": "7d9b2122ca",
+   "title": "IBM 开源 Granite Docling V2（500M / 2B）：一次推理把整页文档转成结构化格式，保留表格、公式、代码和阅读顺序，500M 版 H100 上每秒约 18.5 页",
+   "summary": "IBM 于 11 月 30 日发布 Apache-2.0 许可的 Granite Docling V2 视觉语言模型，有 500M 和 2B 两个尺寸：输入页面图像，一次推理直接输出结构化的 DocLang，保留元素类型、位置、阅读顺序以及表格、公式、代码和图片；2B 偏准确，500M 偏速度，在 H100 上约每秒 18.5 页，可用 Transformers、vLLM、MLX-VLM 和 Docling 运行。信号：小参数文档解析模型让「PDF → 智能体可读数据」的成本大降，可做本地私有化文档解析服务、面向财务/法务的批量文档结构化工具、RAG 预处理管线。",
+   "links": [
+    "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work"
+   ],
+   "topic": "ibm-granite-docling-v2",
+   "firstSeen": "2026-12-01T21:17:16+08:00"
   }
  ],
- "lastChecked": "2026-12-01T20:43:27+08:00"
+ "lastChecked": "2026-12-01T21:17:16+08:00"
 }
