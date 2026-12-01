@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T12:45:08+08:00",
+ "lastUpdated": "2026-12-01T13:30:31+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59396,7 +59396,41 @@
    ],
    "topic": "mollick-organizational-ai-gap-multiplayer",
    "firstSeen": "2026-12-01T12:45:08+08:00"
+  },
+  {
+   "id": "2056fd302a",
+   "title": "加拿大政府网络遭疑似 AI 辅助的网络攻击：Global Affairs Canada 将出口管制在线系统下线，官方警告部分线上服务可能暂停",
+   "summary": "据 X 新闻汇总与转述帖（约 18 万曝光）：加拿大官员近几周发现利用 AI 自动化、加速漏洞利用的恶意网络入侵，Global Affairs Canada 已将新的出口管制在线系统（NEXCO）下线，并警告部分在线服务可能暂时不可用；相关部长也发布了网络安全事件声明。继英国 DWP 被确认遭「AI 驱动」攻击后，又一国政府系统中招。信号：AI 驱动攻击正从个案变成各国政府的系统性风险，政务系统加固、攻击面管理和应急响应服务需求上升。",
+   "links": [
+    "https://x.com/i/status/2127590324671308101",
+    "https://x.com/i/status/2127593927578714204"
+   ],
+   "topic": "canada-ai-assisted-cyberattack-gac",
+   "firstSeen": "2026-12-01T13:30:31+08:00"
+  },
+  {
+   "id": "f1259846af",
+   "title": "FBI 启动为期 90 天的全国网络防御行动 Countershift；路透调查：事件响应公司被 AI 攻击潮压垮、开始拒接受害者，CrowdStrike CEO 称行业产能「已满载」",
+   "summary": "FBI 官方宣布（主帖约 12 万曝光）Countershift：由 FBI 牵头、联合 CISA 与 NSA，全部 55 个外勤办公室参与，持续至 3 月 1 日，逐一讲解重塑网络威胁环境的六大转变并给出对应的防御动作。同期路透独家（约 34 万曝光）调查 16 家事件响应公司：上月攻击量较此前增长 30%–100%，部分公司已无力接单；CrowdStrike CEO 警告整个安全行业产能「已满载」（转述帖约 33 万曝光）。信号：AI 攻击潮使安全服务供不应求，自动化应急响应、面向中小企业的托管安全与 AI 安全运营工具迎来窗口期。",
+   "links": [
+    "https://x.com/i/status/2127549732444594675",
+    "https://x.com/i/status/2127427512489640194",
+    "https://x.com/i/status/2127527972772937806"
+   ],
+   "topic": "fbi-countershift-ir-firms-overwhelmed",
+   "firstSeen": "2026-12-01T13:30:31+08:00"
+  },
+  {
+   "id": "ac06159206",
+   "title": "谷歌 Authenticator 5.2.2 更新在 iOS 27 上启动即崩溃，大量用户拿不到两步验证码；谷歌已暂停推送并修复",
+   "summary": "据科技媒体与转述帖（PSA 帖约 13 万曝光）：Google Authenticator 5.2.2 版本在许多 iOS 27 设备上一打开就闪退，导致用户无法获取 2FA 验证码、被锁在账号外；谷歌已叫停推送并修复问题，媒体建议暂缓更新。信号：单一验证器 App 成为账号安全的单点故障，验证码备份/迁移、通行密钥（passkey）与多因素冗余方案值得关注。",
+   "links": [
+    "https://x.com/i/status/2127585185378304411",
+    "https://x.com/i/status/2127542373517316221"
+   ],
+   "topic": "google-authenticator-ios27-crash",
+   "firstSeen": "2026-12-01T13:30:31+08:00"
   }
  ],
- "lastChecked": "2026-12-01T12:45:08+08:00"
+ "lastChecked": "2026-12-01T13:31:09+08:00"
 }
