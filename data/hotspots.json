@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T01:17:15+08:00",
+ "lastUpdated": "2026-12-02T01:28:23+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59939,7 +59939,40 @@
    ],
    "topic": "terrafirma-290m-robotic-construction",
    "firstSeen": "2026-12-02T01:17:15+08:00"
+  },
+  {
+   "id": "d8c1c57edd",
+   "title": "AI 客服创业公司在黑五后最忙一周被 Anthropic 停用 Claude：自动化回归测试被误判为「蒸馏」，HN 热议",
+   "summary": "为电商做 AI 客服智能体的团队 Weli 发文称，其主力模型请求突然统一返回「model is suspended for this organization」，事前事后均无解释。起因是一周前推理服务商的信任与安全团队认为其流量疑似蒸馏，而实际是上线前反复跑固定脚本对话、再由模型打分的回归测试。团队当天回复并提出可用专用 key 白名单，仍被停用。HN 讨论热烈。信号：单一模型供应商依赖是 AI 应用的系统性风险，多模型路由/自动故障切换、评测流量标注与合规申诉、供应商风险监控类工具有需求。",
+   "links": [
+    "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+    "https://news.ycombinator.com/item?id=50716345"
+   ],
+   "topic": "anthropic-suspension-eval-traffic-distillation-flag",
+   "firstSeen": "2026-12-02T01:28:23+08:00"
+  },
+  {
+   "id": "d4367fbb36",
+   "title": "Ben Recht 发文《Cryptopocalypse》：驳斥「AI 公司要破解加密」的传言，称量子计算机至今没分解过大于 15 的数",
+   "summary": "UC Berkeley 教授 Ben Recht 在 arg min 博客撰文，批评近期关于 AI 公司或量子计算即将破解 RSA 等加密的炒作是不负责任的谣言：Shor 算法提出 32 年后 RSA 仍在使用，量子计算机工程上从未分解过大于 15 的整数。文章登上 HN 热榜（140+ 分）。信号：AI 与安全交叉的恐慌叙事在升温，后量子密码迁移评估、面向企业的「AI 安全谣言粉碎」科普和合规咨询内容有流量。",
+   "links": [
+    "https://www.argmin.net/p/cryptopocalypse",
+    "https://news.ycombinator.com/item?id=50716305"
+   ],
+   "topic": "argmin-cryptopocalypse-ai-encryption-rumors",
+   "firstSeen": "2026-12-02T01:28:23+08:00"
+  },
+  {
+   "id": "d8799d9557",
+   "title": "ZoomInfo 发布 GTM One AI 平台：把 1 亿家公司、5 亿联系人数据与 CRM、通话、邮件合成「自愈式上下文图谱」给销售用",
+   "summary": "据 X 新闻汇总，ZoomInfo 推出面向销售团队的 GTM One，将自有 B2B 数据与用户 CRM 记录、通话、邮件和笔记整合进一个可自我修复的上下文图谱，让销售和 AI 智能体在统一上下文上工作。信号：销售 AI 的竞争从「写邮件」转向「谁掌握最全的客户上下文」，中小团队可做轻量 CRM 上下文整合、通话纪要自动入库等垂直工具。",
+   "links": [
+    "https://x.com/i/status/2127772205589155980",
+    "https://x.com/i/status/2127776515018445280"
+   ],
+   "topic": "zoominfo-gtm-one-context-graph",
+   "firstSeen": "2026-12-02T01:28:23+08:00"
   }
  ],
- "lastChecked": "2026-12-02T01:17:15+08:00"
+ "lastChecked": "2026-12-02T01:28:23+08:00"
 }
