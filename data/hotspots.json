@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T01:28:23+08:00",
+ "lastUpdated": "2026-12-02T01:39:09+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59972,7 +59972,18 @@
    ],
    "topic": "zoominfo-gtm-one-context-graph",
    "firstSeen": "2026-12-02T01:28:23+08:00"
+  },
+  {
+   "id": "61444d911f",
+   "title": "Requesty 数据：Claude 的 5 分钟提示缓存过期占编码智能体账单 23%，GPT 30 分钟缓存仅 9%",
+   "summary": "AI 网关 Requesty 分析 2026-10-24 至 11-22 共 30 天的编码智能体流量（Claude Code、OpenCode、Codex、Pi、Kilo）发现：Claude 账单的 23.1% 花在重建已过期的提示缓存上，GPT 为 9.3%。差异主要来自 5–30 分钟的短暂离开：Claude 因默认缓存 TTL 仅 5 分钟损失 15.2%，GPT 默认 30 分钟仅损失 0.8%。例如一次 8 分钟休息会让 21 万 token 的 Opus 5.5 会话从 0.04 美元缓存读取变成 1.05 美元缓存写入。信号：智能体成本优化（缓存保活、TTL 选择、跨模型路由、账单分析）是开发者愿意付费的刚需，可做缓存命中监控与自动保活小工具。",
+   "links": [
+    "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "https://news.ycombinator.com/item?id=50717029"
+   ],
+   "topic": "requesty-claude-prompt-cache-ttl-cost",
+   "firstSeen": "2026-12-02T01:39:09+08:00"
   }
  ],
- "lastChecked": "2026-12-02T01:28:23+08:00"
+ "lastChecked": "2026-12-02T01:39:09+08:00"
 }
