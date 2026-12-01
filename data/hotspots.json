@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T09:31:59+08:00",
+ "lastUpdated": "2026-12-01T10:06:31+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -59345,7 +59345,20 @@
    ],
    "topic": "openai-codex-cloud-desktop-browser",
    "firstSeen": "2026-12-01T09:31:59+08:00"
+  },
+  {
+   "id": "d5eb773b4f",
+   "title": "Truffle¹ 个人 AI 电脑发布：1999 美元、128GB 内存本地跑最高 180B 模型，白天连你的应用、夜里「做梦」用当天数据训练 LoRA；铺天盖地的付费推广帖同时引发反感",
+   "summary": "据官网 truffle.net：Truffle¹ 是一台 24 小时在线的无屏个人 AI 电脑，售价 1999 美元（或 12 期每月 180.43 美元），双 T1 加速器提供 320 INT8 TOPS，128GB 内存（96GB 专供加速器）、512GB SSD，平均功耗 60W，可在本地运行最高 1800 亿参数模型，通过桌面和 iOS 应用连接；它会主动推送与你优先事项相关的提醒，并在夜间「做梦」，用当天活动训练 LoRA 适配器实现个性化（据 runtimewire 等报道首批计划 2027 年 1 月 31 日发货）。发布当天 X 上被大量「付费合作」帖刷屏（吐槽帖约 5.6 万曝光），不少开发者称付费造势反而让产品显得不可信。信号：「本地私有 + 持续个性化」的个人 AI 硬件成新品类，同时 KOL 买量式发布正在遭遇反噬，真实评测与口碑类内容更有价值。",
+   "links": [
+    "https://truffle.net/",
+    "https://runtimewire.com/article/truffle-1-personal-computer-nightly-lora-training-orders",
+    "https://x.com/i/status/2127495127744577962",
+    "https://x.com/i/status/2127522091989872751"
+   ],
+   "topic": "truffle-personal-ai-computer-nightly-lora",
+   "firstSeen": "2026-12-01T10:06:31+08:00"
   }
  ],
- "lastChecked": "2026-12-01T09:31:59+08:00"
+ "lastChecked": "2026-12-01T10:06:31+08:00"
 }
