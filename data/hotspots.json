@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T02:15:58+08:00",
+ "lastUpdated": "2026-12-03T02:42:48+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61235,7 +61235,19 @@
    ],
    "topic": "ai2-molmoweb-2-open-web-agents",
    "firstSeen": "2026-12-03T02:15:58+08:00"
+  },
+  {
+   "id": "cb56866a82",
+   "title": "Laravel 隔天再发 Laravel Go 测试版：继 Rust 版之后，把路由、校验、模型、队列、工作流、邮件和 Inertia 搬到 Go，新项目自带编程智能体技能",
+   "summary": "Laravel 作者 Taylor Otwell 发布 Laravel Go 首个 beta：基于 Go 的 net/http 和 goroutine，内置路由、中间件、会话、鉴权、数据库模型、队列、邮件、工作流和测试工具，强调写「地道的 Go」而不照搬 PHP/Rust 语法。每个新应用都自带 agent skills，指导编程智能体写和测试代码。他的理由是：未来人类越来越少亲手写、读应用代码，强约束、清晰结构和开箱即用的约定更重要，「AI 时代为什么不用又快又类型安全的编译型语言」。HN 很快冲到四十多分，Laravel 社区也有人批评「上了 AI 垃圾代码的车」。信号：框架开始以「给智能体写代码」为设计目标，多语言版本 + 内置 skills 可能成为新范式；面向 Go / Rust 版 Laravel 的迁移教程、模板和 skills 包有早期流量。",
+   "links": [
+    "https://laravel.com/blog/introducing-laravel-for-go",
+    "https://github.com/laravel/go",
+    "https://news.ycombinator.com/item?id=50733083"
+   ],
+   "topic": "laravel-go-beta",
+   "firstSeen": "2026-12-03T02:42:48+08:00"
   }
  ],
- "lastChecked": "2026-12-03T02:15:58+08:00"
+ "lastChecked": "2026-12-03T02:42:48+08:00"
 }
