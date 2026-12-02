@@ -148,7 +148,66 @@
 "https://github.com/elkar84/openxcom-windows-strategy-game": "h96e37f651",
 "https://github.com/willow-01409/windows-handheld-gaming-companion": "h88d3a6524",
 "https://github.com/ghost075364/luau-windows-runtime": "hb88d22d64",
-"https://github.com/forge2104/subnautica-multiplayer-mod": "h4851a2f47"
+"https://github.com/forge2104/subnautica-multiplayer-mod": "h4851a2f47",
+"https://aboutamazon.com/amazon-ergo": "h2fab1b5d1",
+"https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please": "h695d81b8a",
+"https://github.com/vinay-umrethe/heretic": "heretic-community-fork-revival",
+"https://openmono.com": "openmono-opencode-font",
+"https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0": "h5a7479526",
+"https://adventofcode.com": "h4021af636",
+"https://addyosmani.com/blog/cognitive-surrender": "addy-osmani-cognitive-surrender-2026-11-05",
+"https://quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130": "h51db6e134",
+"https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers": "h39ebd9d48",
+"https://astral.sh/blog/ty-1.0": "astral-ty-1-0",
+"https://simonwillison.net/2026/nov/28/code-driven-ai-illustrations": "ha841d25e3",
+"https://atproto.com/blog/the-spaces-public-beta-is-now-live": "atproto-spaces-public-beta",
+"https://varun.ca/gully-cricket": "hbdfcc00ae",
+"https://microcontroland.org/en/projet.html": "ha0f49ede7",
+"https://caveman.so/news/introducing-caveling-2-mini": "caveling-2-mini-less-overthinking",
+"https://argmin.net/p/cryptopocalypse": "argmin-cryptopocalypse-ai-encryption-rumors",
+"https://cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html": "he6a98f853",
+"https://xetera.dev/article/finding-your-isp-routers-credentials": "h07594dcff",
+"https://sltrib.com/annual-report-2026": "he67417bc2",
+"https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma": "deepmind-cellgemma-open-cell-response-model",
+"https://ambrook.com/offrange/crops/cyclospora-forever": "hde559f2c8",
+"https://hugo0.com/micromorts": "h0b64819e4",
+"https://requesty.ai/blog/claude-5-minute-prompt-cache": "requesty-claude-prompt-cache-ttl-cost",
+"https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268": "h6fd52a9da",
+"https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads": "h673392286",
+"https://p.migdal.pl/kanly": "h8bfd4c510",
+"https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht": "hddc01dc18",
+"https://spectrum.ieee.org/sram-memory-z2ram": "hf3ac35280",
+"https://lrb.co.uk/blog/2026/december/unnatural-maths": "hf68baf330",
+"https://adam.ci/train/goals-do-not-work": "h7a1218d41",
+"https://v2ex.com/t/1261381": "179a7896f1",
+"https://v2ex.com/t/1261432": "499d83cf9d",
+"https://v2ex.com/t/1261254": "8efc2e4430",
+"https://v2ex.com/t/1261435": "63a2379d25",
+"https://v2ex.com/t/1261398": "3340612e81",
+"https://v2ex.com/t/1261442": "b928d10b4c",
+"https://v2ex.com/t/1261433": "63d4903dbe",
+"https://v2ex.com/t/1261394": "f8ce20cf71",
+"https://v2ex.com/t/1261465": "f8085ac804",
+"https://washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us": "hf4494bf6e",
+"https://github.com/wangdev0/ebti": "5fe8da3985",
+"https://github.com/lobomfz/victory-xmem": "858b024481",
+"https://github.com/eikkapine/jaxe": "a833d0b94b",
+"https://github.com/echostretch/kstuff-ng": "564627ece5",
+"https://github.com/stonemillkeystone33/nsp-box-emulator-x64": "fefc889c0b",
+"https://github.com/hsgod/ps5-fpsunlocker-gta6": "8b0c6e0190",
+"https://github.com/wespreadjam/openaeo": "95504f62f1",
+"https://github.com/antfu/img-auto-parallax": "antfu-img-auto-parallax",
+"https://github.com/attilahuff/roblox-executor-x64": "fc423f0075",
+"https://github.com/robbyant/lingbot-map-v2": "hda6f2db86",
+"https://github.com/sherwinvishesh/clara": "h799ef6f30",
+"https://github.com/root0ne/gguf-radar": "h17db52fb2",
+"https://github.com/egretprairie62787/solana-bot-cli": "h853014475",
+"https://github.com/douglas3554/uniswap-v4-mev-bot": "h9560c77a2",
+"https://github.com/tantivyassembly/american-truck-simulator-companion-x64": "hf73f7eb99",
+"https://github.com/fanch-hui/agy-lab": "hbcd54dd0e",
+"https://github.com/0x1a6c1a9y/focus-clock": "h8595ef965",
+"https://github.com/dimitrifourny/fast-decomp": "h9f3da774a",
+"https://github.com/statorwander4815/reaper-daw": "h9814ec4f5"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -885,6 +944,301 @@
 "title": "Forge2104/subnautica-multiplayer-mod — Free open-source Subnautica multiplayer mod for cooperative underwater exploration, shared bases, vehicles and survival ",
 "link": "https://github.com/Forge2104/subnautica-multiplayer-mod",
 "first": "2026-12-01T07:00:00Z"
+},
+"h2fab1b5d1": {
+"title": "Amazon Ergo: A fast, cost-effective open-weights model",
+"link": "https://www.aboutamazon.com/amazon-ergo",
+"first": "2026-12-02T05:00:00Z"
+},
+"h695d81b8a": {
+"title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+"link": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+"first": "2026-12-02T05:00:00Z"
+},
+"heretic-community-fork-revival": {
+"title": "Repository Is Maintained by the New Official Heretic Community",
+"link": "https://github.com/Vinay-Umrethe/heretic",
+"first": "2026-12-02T05:00:00Z"
+},
+"openmono-opencode-font": {
+"title": "OpenMono: The open-source mono font",
+"link": "https://openmono.com/",
+"first": "2026-12-02T05:00:00Z"
+},
+"h5a7479526": {
+"title": "TinyGo 0.45.0 Released",
+"link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+"first": "2026-12-02T05:00:00Z"
+},
+"h4021af636": {
+"title": "Advent of Code 2026",
+"link": "https://adventofcode.com/",
+"first": "2026-12-02T05:00:00Z"
+},
+"addy-osmani-cognitive-surrender-2026-11-05": {
+"title": "Cognitive Surrender – Addyosmani.com",
+"link": "https://addyosmani.com/blog/cognitive-surrender/",
+"first": "2026-12-02T05:00:00Z"
+},
+"h51db6e134": {
+"title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+"link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+"first": "2026-12-02T05:00:00Z"
+},
+"h39ebd9d48": {
+"title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+"link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+"first": "2026-12-02T05:00:00Z"
+},
+"astral-ty-1-0": {
+"title": "Ty 1.0: Fast Python type checker and language server",
+"link": "https://astral.sh/blog/ty-1.0",
+"first": "2026-12-02T05:00:00Z"
+},
+"ha841d25e3": {
+"title": "Code-driven AI illustrations are more useful than images from image models",
+"link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+"first": "2026-12-02T05:00:00Z"
+},
+"atproto-spaces-public-beta": {
+"title": "ATProto's private data protocol is now in beta",
+"link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+"first": "2026-12-02T05:00:00Z"
+},
+"hbdfcc00ae": {
+"title": "Show HN: Gully Cricket",
+"link": "https://varun.ca/gully-cricket/",
+"first": "2026-12-02T05:00:00Z"
+},
+"ha0f49ede7": {
+"title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+"link": "https://www.microcontroland.org/en/projet.html",
+"first": "2026-12-02T05:00:00Z"
+},
+"caveling-2-mini-less-overthinking": {
+"title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+"link": "https://caveman.so/news/introducing-caveling-2-mini",
+"first": "2026-12-02T05:00:00Z"
+},
+"argmin-cryptopocalypse-ai-encryption-rumors": {
+"title": "Cryptopocalypse",
+"link": "https://www.argmin.net/p/cryptopocalypse",
+"first": "2026-12-02T05:00:00Z"
+},
+"he6a98f853": {
+"title": "Warren Buffett has died",
+"link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+"first": "2026-12-02T05:00:00Z"
+},
+"h07594dcff": {
+"title": "Finding your ISP router's credentials",
+"link": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+"first": "2026-12-02T05:00:00Z"
+},
+"he67417bc2": {
+"title": "The cost of a story, and how it’s gone since we removed the paywall",
+"link": "https://www.sltrib.com/annual-report-2026/",
+"first": "2026-12-02T05:00:00Z"
+},
+"deepmind-cellgemma-open-cell-response-model": {
+"title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+"link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+"first": "2026-12-02T05:00:00Z"
+},
+"hde559f2c8": {
+"title": "Cyclospora Forever?",
+"link": "https://ambrook.com/offrange/crops/cyclospora-forever",
+"first": "2026-12-02T05:00:00Z"
+},
+"h0b64819e4": {
+"title": "Micromorts – visualizing your chances of dying doing everyday activities",
+"link": "https://hugo0.com/micromorts",
+"first": "2026-12-02T05:00:00Z"
+},
+"requesty-claude-prompt-cache-ttl-cost": {
+"title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+"link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+"first": "2026-12-02T05:00:00Z"
+},
+"h6fd52a9da": {
+"title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+"link": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
+"first": "2026-12-02T05:00:00Z"
+},
+"h673392286": {
+"title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+"link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+"first": "2026-12-02T05:00:00Z"
+},
+"h8bfd4c510": {
+"title": "Show HN: Learn Japanese kanji by understanding their parts",
+"link": "https://p.migdal.pl/kanly/",
+"first": "2026-12-02T05:00:00Z"
+},
+"hddc01dc18": {
+"title": "TCP/IP over the air with LinHT",
+"link": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+"first": "2026-12-02T05:00:00Z"
+},
+"hf3ac35280": {
+"title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+"link": "https://spectrum.ieee.org/sram-memory-z2ram",
+"first": "2026-12-02T05:00:00Z"
+},
+"hf68baf330": {
+"title": "Unnatural Maths",
+"link": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+"first": "2026-12-02T05:00:00Z"
+},
+"h7a1218d41": {
+"title": "Goals don't work. Rely on your values",
+"link": "https://adam.ci/train/goals-do-not-work/",
+"first": "2026-12-02T05:00:00Z"
+},
+"179a7896f1": {
+"title": "独立开发做了个 NAS 播放器 AuraPlayer，已正式上架，送 20 个终身码",
+"link": "https://www.v2ex.com/t/1261381",
+"first": "2026-12-02T05:00:00Z"
+},
+"499d83cf9d": {
+"title": "全开源的纯 Go 渲染的轻量不弱的代码编辑器 - Huncrow，支持三端，毫秒级启动、低内存，LSP、Git 等均支持（评论回复随机抽 50 名回复用户送 50$V2EX）",
+"link": "https://www.v2ex.com/t/1261432",
+"first": "2026-12-02T05:00:00Z"
+},
+"8efc2e4430": {
+"title": "Codex 明天上午 8 点重置",
+"link": "https://www.v2ex.com/t/1261254",
+"first": "2026-12-02T05:00:00Z"
+},
+"63a2379d25": {
+"title": "资产太分散每次都要翻好几个 App，自己写了个本地资产管理工具，想请教下大家做这个有意义吗？",
+"link": "https://www.v2ex.com/t/1261435",
+"first": "2026-12-02T05:00:00Z"
+},
+"3340612e81": {
+"title": "想搞个机器部署本地大模型供全家流畅使用，用什么方案比较好？",
+"link": "https://www.v2ex.com/t/1261398",
+"first": "2026-12-02T05:00:00Z"
+},
+"b928d10b4c": {
+"title": "假如现在我刚毕业的那一年，我会持续这些什么事情让我过得好一点",
+"link": "https://www.v2ex.com/t/1261442",
+"first": "2026-12-02T05:00:00Z"
+},
+"63d4903dbe": {
+"title": "codex 额度要重置了",
+"link": "https://www.v2ex.com/t/1261433",
+"first": "2026-12-02T05:00:00Z"
+},
+"f8ce20cf71": {
+"title": "不引战，纯询问各家 AI 效果",
+"link": "https://www.v2ex.com/t/1261394",
+"first": "2026-12-02T05:00:00Z"
+},
+"f8085ac804": {
+"title": "AI 带来平权还是极权？",
+"link": "https://www.v2ex.com/t/1261465",
+"first": "2026-12-02T05:00:00Z"
+},
+"hf4494bf6e": {
+"title": "starlink",
+"link": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
+"first": "2026-12-02T05:00:00Z"
+},
+"5fe8da3985": {
+"title": "Wangdev0/ebti — Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, ",
+"link": "https://github.com/Wangdev0/ebti",
+"first": "2026-12-02T05:00:00Z"
+},
+"858b024481": {
+"title": "lobomfz/VIctory-xmem",
+"link": "https://github.com/lobomfz/VIctory-xmem",
+"first": "2026-12-02T05:00:00Z"
+},
+"a833d0b94b": {
+"title": "eikkapine/jaxe — jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+"link": "https://github.com/eikkapine/jaxe",
+"first": "2026-12-02T05:00:00Z"
+},
+"564627ece5": {
+"title": "EchoStretch/kstuff-ng",
+"link": "https://github.com/EchoStretch/kstuff-ng",
+"first": "2026-12-02T05:00:00Z"
+},
+"fefc889c0b": {
+"title": "stonemillkeystone33/nsp-box-emulator-x64 — NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator",
+"link": "https://github.com/stonemillkeystone33/nsp-box-emulator-x64",
+"first": "2026-12-02T05:00:00Z"
+},
+"8b0c6e0190": {
+"title": "HSgod/ps5-fpsunlocker-gta6 — Unlock FPS and enable FrameGen on Vice City for jailbroken PS5, better than ever before [.elf]",
+"link": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+"first": "2026-12-02T05:00:00Z"
+},
+"95504f62f1": {
+"title": "wespreadjam/openaeo",
+"link": "https://github.com/wespreadjam/openaeo",
+"first": "2026-12-02T05:00:00Z"
+},
+"antfu-img-auto-parallax": {
+"title": "antfu/img-auto-parallax — An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+"link": "https://github.com/antfu/img-auto-parallax",
+"first": "2026-12-02T05:00:00Z"
+},
+"fc423f0075": {
+"title": "AttilaHuff/roblox-executor-x64 — Roblox Executor, Roblox Roblox Executor PC, Roblox Keyless Luau Executor Cheat Hack, Roblox Executor Download",
+"link": "https://github.com/AttilaHuff/roblox-executor-x64",
+"first": "2026-12-02T05:00:00Z"
+},
+"hda6f2db86": {
+"title": "Robbyant/lingbot-map-v2 — LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction",
+"link": "https://github.com/Robbyant/lingbot-map-v2",
+"first": "2026-12-02T05:00:00Z"
+},
+"h799ef6f30": {
+"title": "sherwinvishesh/clara — Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI",
+"link": "https://github.com/sherwinvishesh/clara",
+"first": "2026-12-02T05:00:00Z"
+},
+"h17db52fb2": {
+"title": "Root0ne/gguf-radar — Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of G",
+"link": "https://github.com/Root0ne/gguf-radar",
+"first": "2026-12-02T05:00:00Z"
+},
+"h853014475": {
+"title": "egretprairie62787/solana-bot-cli — Solana Bot Cli, Solana Bot Cli Windows, Solana Bot Cli, Solana",
+"link": "https://github.com/egretprairie62787/solana-bot-cli",
+"first": "2026-12-02T05:00:00Z"
+},
+"h9560c77a2": {
+"title": "douglas3554/uniswap-v4-mev-bot — Uniswap V4 Mev Bot, Uniswap V4 Mev Bot Windows, Uniswap V4 Mev Bot, Uniswap V4 MEV Bot",
+"link": "https://github.com/douglas3554/uniswap-v4-mev-bot",
+"first": "2026-12-02T05:00:00Z"
+},
+"hf73f7eb99": {
+"title": "tantivyassembly/american-truck-simulator-companion-x64 — American Truck Simulator Companion, American Truck Simulator Companion Windows, American Truck Simulator Companion, Amer",
+"link": "https://github.com/tantivyassembly/american-truck-simulator-companion-x64",
+"first": "2026-12-02T05:00:00Z"
+},
+"hbcd54dd0e": {
+"title": "Fanch-hui/agy-lab — 将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64",
+"link": "https://github.com/Fanch-hui/agy-lab",
+"first": "2026-12-02T05:00:00Z"
+},
+"h8595ef965": {
+"title": "0x1A6C1A9Y/focus-clock — Un minuteur web minimal pour se concentrer, faire une pause et avancer une chose à la fois.",
+"link": "https://github.com/0x1A6C1A9Y/focus-clock",
+"first": "2026-12-02T05:00:00Z"
+},
+"h9f3da774a": {
+"title": "DimitriFourny/fast-decomp — Ultrafast x86-64 decompiler",
+"link": "https://github.com/DimitriFourny/fast-decomp",
+"first": "2026-12-02T05:00:00Z"
+},
+"h9814ec4f5": {
+"title": "statorwander4815/reaper-daw — Reaper Daw, Reaper Daw Windows, Reaper Daw, Reaper",
+"link": "https://github.com/statorwander4815/reaper-daw",
+"first": "2026-12-02T05:00:00Z"
 }
 }
 }

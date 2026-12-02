@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T13:39:46+08:00",
+ "lastUpdated": "2026-12-02T13:45:57+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60540,7 +60540,259 @@
    ],
    "topic": "openai-gpt-6-2-cyber-aws",
    "firstSeen": "2026-12-02T13:39:46+08:00"
+  },
+  {
+   "id": "ed001661f1",
+   "title": "Show HN: Dial AI Coding Agent",
+   "summary": "Hacker News · 3 points · Show HN: Dial AI Coding Agent",
+   "links": [
+    "https://dial.rootatlas.dev/",
+    "https://news.ycombinator.com/item?id=50722072"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "713435c80e",
+   "title": "Show HN: LLM-security-pipeline – Async, Redis-backed LLM guards for multi-pod",
+   "summary": "Hacker News · 1 points · Show HN: LLM-security-pipeline – Async, Redis-backed LLM guards for multi-pod",
+   "links": [
+    "https://pypi.org/project/llm-security-pipeline/",
+    "https://news.ycombinator.com/item?id=50720964"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "0e825fe793",
+   "title": "Nwflower/Reims-Go — Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的",
+   "summary": "GitHub · 1571 stars · Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+   "links": [
+    "https://github.com/Nwflower/Reims-Go"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "d91ba0d876",
+   "title": "beautifulrem/tdl-next — A fast, resumable Telegram downloader, uploader and exporter, written in Rust. C",
+   "summary": "GitHub · 1558 stars · A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+   "links": [
+    "https://github.com/beautifulrem/tdl-next"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "d0312d4a88",
+   "title": "DoubleGhosty/cool_fox — cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wi",
+   "summary": "GitHub · 1244 stars · cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+   "links": [
+    "https://github.com/DoubleGhosty/cool_fox"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "5fe8da3985",
+   "title": "Wangdev0/ebti — Open-source market event engine. Solana, Robinhood Chain, and file imports becom",
+   "summary": "GitHub · 1160 stars · Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+   "links": [
+    "https://github.com/Wangdev0/ebti"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "eb73a5827f",
+   "title": "ZiZc3/VI-Patch — VI patches for PS5",
+   "summary": "GitHub · 1052 stars · VI patches for PS5",
+   "links": [
+    "https://github.com/ZiZc3/VI-Patch"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "858b024481",
+   "title": "lobomfz/VIctory-xmem",
+   "summary": "GitHub · 1048 stars",
+   "links": [
+    "https://github.com/lobomfz/VIctory-xmem"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "a833d0b94b",
+   "title": "eikkapine/jaxe — jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+   "summary": "GitHub · 919 stars · jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+   "links": [
+    "https://github.com/eikkapine/jaxe"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "d79a443d18",
+   "title": "dazacode/vilauncher — VILauncher: install, update and play community game projects. You bring your own",
+   "summary": "GitHub · 916 stars · VILauncher: install, update and play community game projects. You bring your own game build.",
+   "links": [
+    "https://github.com/dazacode/vilauncher"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "564627ece5",
+   "title": "EchoStretch/kstuff-ng",
+   "summary": "GitHub · 885 stars",
+   "links": [
+    "https://github.com/EchoStretch/kstuff-ng"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "fefc889c0b",
+   "title": "stonemillkeystone33/nsp-box-emulator-x64 — NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, N",
+   "summary": "GitHub · 671 stars · NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator",
+   "links": [
+    "https://github.com/stonemillkeystone33/nsp-box-emulator-x64"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "1f5fa96e83",
+   "title": "oatraven/pro-tools-audio-x64 — Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
+   "summary": "GitHub · 663 stars · Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
+   "links": [
+    "https://github.com/oatraven/pro-tools-audio-x64"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "8b0c6e0190",
+   "title": "HSgod/ps5-fpsunlocker-gta6 — Unlock FPS and enable FrameGen on Vice City for jailbroken PS5, better than ever",
+   "summary": "GitHub · 662 stars · Unlock FPS and enable FrameGen on Vice City for jailbroken PS5, better than ever before [.elf]",
+   "links": [
+    "https://github.com/HSgod/ps5-fpsunlocker-gta6"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "95504f62f1",
+   "title": "wespreadjam/openaeo",
+   "summary": "GitHub · 661 stars",
+   "links": [
+    "https://github.com/wespreadjam/openaeo"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "fc423f0075",
+   "title": "AttilaHuff/roblox-executor-x64 — Roblox Executor, Roblox Roblox Executor PC, Roblox Keyless Luau Executor Cheat H",
+   "summary": "GitHub · 628 stars · Roblox Executor, Roblox Roblox Executor PC, Roblox Keyless Luau Executor Cheat Hack, Roblox Executor Download",
+   "links": [
+    "https://github.com/AttilaHuff/roblox-executor-x64"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "179a7896f1",
+   "title": "独立开发做了个 NAS 播放器 AuraPlayer，已正式上架，送 20 个终身码",
+   "summary": "V2EX · 121 replies · 独立开发做了个 NAS 播放器 AuraPlayer，已正式上架，送 20 个终身码",
+   "links": [
+    "https://www.v2ex.com/t/1261381"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "499d83cf9d",
+   "title": "全开源的纯 Go 渲染的轻量不弱的代码编辑器 - Huncrow，支持三端，毫秒级启动、低内存，LSP、Git 等均支持（评论回复随机抽 50 名回复用户送 50$V2EX）",
+   "summary": "V2EX · 99 replies · 全开源的纯 Go 渲染的轻量不弱的代码编辑器 - Huncrow，支持三端，毫秒级启动、低内存，LSP、Git 等均支持（评论回复随机抽 50 名回复用户送 50$V2EX）",
+   "links": [
+    "https://www.v2ex.com/t/1261432"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "8efc2e4430",
+   "title": "Codex 明天上午 8 点重置",
+   "summary": "V2EX · 71 replies · Codex 明天上午 8 点重置",
+   "links": [
+    "https://www.v2ex.com/t/1261254"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "63a2379d25",
+   "title": "资产太分散每次都要翻好几个 App，自己写了个本地资产管理工具，想请教下大家做这个有意义吗？",
+   "summary": "V2EX · 67 replies · 资产太分散每次都要翻好几个 App，自己写了个本地资产管理工具，想请教下大家做这个有意义吗？",
+   "links": [
+    "https://www.v2ex.com/t/1261435"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "3340612e81",
+   "title": "想搞个机器部署本地大模型供全家流畅使用，用什么方案比较好？",
+   "summary": "V2EX · 48 replies · 想搞个机器部署本地大模型供全家流畅使用，用什么方案比较好？",
+   "links": [
+    "https://www.v2ex.com/t/1261398"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "b928d10b4c",
+   "title": "假如现在我刚毕业的那一年，我会持续这些什么事情让我过得好一点",
+   "summary": "V2EX · 48 replies · 假如现在我刚毕业的那一年，我会持续这些什么事情让我过得好一点",
+   "links": [
+    "https://www.v2ex.com/t/1261442"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "63d4903dbe",
+   "title": "codex 额度要重置了",
+   "summary": "V2EX · 41 replies · codex 额度要重置了",
+   "links": [
+    "https://www.v2ex.com/t/1261433"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "f8ce20cf71",
+   "title": "不引战，纯询问各家 AI 效果",
+   "summary": "V2EX · 38 replies · 不引战，纯询问各家 AI 效果",
+   "links": [
+    "https://www.v2ex.com/t/1261394"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "f8085ac804",
+   "title": "AI 带来平权还是极权？",
+   "summary": "V2EX · 38 replies · AI 带来平权还是极权？",
+   "links": [
+    "https://www.v2ex.com/t/1261465"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-02T13:45:57+08:00"
   }
  ],
- "lastChecked": "2026-12-02T13:39:46+08:00"
+ "lastChecked": "2026-12-02T13:45:57+08:00"
 }
