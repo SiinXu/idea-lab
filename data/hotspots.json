@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T13:45:57+08:00",
+ "lastUpdated": "2026-12-02T14:00:33+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60792,7 +60792,17 @@
    ],
    "topic": "",
    "firstSeen": "2026-12-02T13:45:57+08:00"
+  },
+  {
+   "id": "ea6921719c",
+   "title": "AI 人脉「超级连接器」Boardy 登上 HF0 Demo Day：通过电话或消息了解需求，再做双方同意的引荐",
+   "summary": "Robert Scoble 发帖称 Boardy 创始人 Andrew D'Souza 在 HF0 Demo Day 上向数百名投资人路演，且多数人路演前就已听说 Boardy；他一年前称其为「多年来见过最具颠覆性的东西」（约 3.6 万浏览、440 多赞）。据 X 新闻汇总，Boardy 通过语音或消息聊天了解用户需求，在其网络中撮合双方同意（double opt-in）的引荐。信号：AI 代理式「人脉撮合」开始受投资圈关注，垂直行业的 AI 牵线（招聘、BD、找联创）有机会。",
+   "links": [
+    "https://x.com/i/status/2127933224349564940"
+   ],
+   "topic": "boardy-hf0-demo-day-ai-superconnector",
+   "firstSeen": "2026-12-02T14:00:33+08:00"
   }
  ],
- "lastChecked": "2026-12-02T13:45:57+08:00"
+ "lastChecked": "2026-12-02T14:00:33+08:00"
 }
