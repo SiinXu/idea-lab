@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T22:15:57+08:00",
+ "lastUpdated": "2026-12-02T22:26:52+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61030,7 +61030,18 @@
    ],
    "topic": "uk-sovereign-ai-his-majestys-token-service-doubleword",
    "firstSeen": "2026-12-02T22:15:57+08:00"
+  },
+  {
+   "id": "b7971692ee",
+   "title": "Axios 独家：伯尼·桑德斯将于周三在参议院发言，宣布 AI 构成「国家紧急状态」",
+   "summary": "Axios 联合创始人 Jim VandeHei 发帖爆料（约 2 万浏览）：美国参议员伯尼·桑德斯将在 12 月 2 日（周三）参议院全体会议上宣布 AI 为「国家紧急状态」；预测市场 Kalshi 随即跟进播报。X 新闻摘要称，他将援引 Geoffrey Hinton、Yoshua Bengio 以及来自 Anthropic、Meta 等公司的 1000 多名科学家和高管的警告，并计划重新提出相关立法。此前他已引美联储报告称 AI 是「美国金融体系最大威胁」。信号：美国 AI 监管叙事从「安全/就业」升级到「紧急状态」级别，AI 政策追踪、合规解读、面向企业的「监管风险雷达」类内容与工具会有持续需求。",
+   "links": [
+    "https://x.com/JimVandeHei/status/2128104723261858047",
+    "https://x.com/Kalshi/status/2128124656251203866"
+   ],
+   "topic": "bernie-sanders-ai-national-emergency-senate-floor",
+   "firstSeen": "2026-12-02T22:26:52+08:00"
   }
  ],
- "lastChecked": "2026-12-02T22:15:57+08:00"
+ "lastChecked": "2026-12-02T22:26:52+08:00"
 }
