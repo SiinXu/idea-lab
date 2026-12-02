@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T11:10:18+08:00",
+ "lastUpdated": "2026-12-02T11:23:05+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60399,7 +60399,28 @@
    ],
    "topic": "nvidia-spacex-kyber-galaxy-space-computing",
    "firstSeen": "2026-12-02T11:10:18+08:00"
+  },
+  {
+   "id": "a7d9605b98",
+   "title": "AWS re:Invent 发布 Amazon Discovery Labs：与 Lila Sciences 签下最高 1 亿美元协议，用 AI + 自主实验室攻关新材料",
+   "summary": "AWS Startups 宣布 Amazon Discovery Labs，把 AI 科研公司 Lila Sciences 的科学 AI 模型与自主实验室用于亚马逊各业务的重大难题，首个方向是新材料发现，双方协议金额最高 1 亿美元；Lila 称其目标是「科学超级智能」。信号：「AI 驱动自主实验室」从药物扩展到材料与工业研发，科研自动化工具、实验数据平台与行业解读内容有机会。",
+   "links": [
+    "https://x.com/i/status/2127909529170108585",
+    "https://x.com/i/status/2127951323018752235"
+   ],
+   "topic": "amazon-discovery-labs-lila-100m",
+   "firstSeen": "2026-12-02T11:23:05+08:00"
+  },
+  {
+   "id": "029547caeb",
+   "title": "瑞典 AirForestry 的 6 米宽 AI 电动无人机完成首次真实林场采伐：自动选树、削枝、锯断，整棵吊运出林",
+   "summary": "X 上一条 11 万浏览的视频帖介绍瑞典初创 AirForestry：约 20 英尺宽的六旋翼电动无人机悬停在林冠上方，由 AI 与计算机视觉挑选需要疏伐的树，放下工具沿树干下滑削掉枝杈并在底部锯断，再把整根树干吊到最近的道路；今年已在真实生产林完成首次完整采伐，可替代需开辟行车道的 15 吨柴油伐木机。信号：重型 AI 无人机进入林业等传统作业，垂直行业自动化与「AI + 实体作业」案例内容有关注度。",
+   "links": [
+    "https://x.com/i/status/2127860599531213063"
+   ],
+   "topic": "airforestry-ai-tree-harvesting-drone",
+   "firstSeen": "2026-12-02T11:23:05+08:00"
   }
  ],
- "lastChecked": "2026-12-02T11:10:18+08:00"
+ "lastChecked": "2026-12-02T11:23:05+08:00"
 }
