@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T23:39:30+08:00",
+ "lastUpdated": "2026-12-03T00:16:32+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61122,7 +61122,30 @@
    ],
    "topic": "gergely-orosz-every-company-building-software-factory",
    "firstSeen": "2026-12-02T23:39:30+08:00"
+  },
+  {
+   "id": "a0f2083863",
+   "title": "美国 NSA 敦促国家安全系统「立即」切换后量子密码：称前沿 SI 公司已向政府披露影响现有部分密码系统安全的新发现",
+   "summary": "NSA 12 月 2 日发布新闻稿和网络安全通告《Immediate Actions to Push Toward Post-Quantum》，要求国家安全系统的所有者、运营方和供应商立即加速向后量子密码（PQC）迁移，优先落实 CNSA 2.0。NSA 特别提到「前沿 SI 公司已与美国政府接触，负责任地披露了影响部分现用密码系统安全的最新发现」，叠加量子计算威胁和「先收集、后解密」风险；建议立即盘点公钥算法、数字签名和固件验证等密码依赖，优先改造难以升级的固件签名和硬件信任根，并在采购时就要求抗量子能力。该消息登上 HN 首页。信号：PQC 迁移从「规划」变成「立即行动」，密码资产盘点、代码库/证书中脆弱算法扫描、PQC 迁移咨询和合规报告工具需求会快速上升。",
+   "links": [
+    "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "https://news.ycombinator.com/item?id=50730738"
+   ],
+   "topic": "nsa-immediate-transition-post-quantum-cryptography",
+   "firstSeen": "2026-12-03T00:16:32+08:00"
+  },
+  {
+   "id": "02fb5318ae",
+   "title": "蚂蚁 Ming-Image-0.2-Design-Layer 以 MIT 协议开源：把扁平插画拆成可编辑的 RGBA 图层，可按身体部位分层用于 2D 绑骨动画，vLLM-Omni 首日支持",
+   "summary": "蚂蚁百灵（AntLingAGI）宣布 Ming-Image-0.2-Design-Layer 以 MIT 协议开源（约 3 万浏览）：能把单张扁平图片拆成可编辑的 RGBA 图层，把角色的头、手臂等部位分开以便做 2D 绑骨和动画，也可用边界框单独抽取指定物体；官方演示把一张角色插画拆成 35 个子图层再叠回原图。权重已上架 Hugging Face 和 ModelScope，vLLM 项目宣布 vLLM-Omni 首日支持。信号：「AI 图 → 可编辑分层素材」打通设计与动画管线，Live2D/2D 动画分层、海报改稿、电商主图分层编辑等工具可直接基于开源模型快速做。",
+   "links": [
+    "https://x.com/AntLingAGI/status/2128099860029259904",
+    "https://x.com/AntLingAGI/status/2128099863154044996",
+    "https://x.com/vllm_project/status/2128104168833646725"
+   ],
+   "topic": "ant-ming-image-02-design-layer-open-source-mit",
+   "firstSeen": "2026-12-03T00:16:32+08:00"
   }
  ],
- "lastChecked": "2026-12-02T23:39:30+08:00"
+ "lastChecked": "2026-12-03T00:16:32+08:00"
 }
