@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T07:24:09+08:00",
+ "lastUpdated": "2026-12-02T08:59:33+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60287,7 +60287,29 @@
    ],
    "topic": "scaledown-5m-free-december",
    "firstSeen": "2026-12-02T07:24:09+08:00"
+  },
+  {
+   "id": "13fe0c24ff",
+   "title": "Margelo 发布 NitroUI：用 React 和 TypeScript 写原生移动应用，组件直接跑在 UI 线程并通过类型绑定调用 Swift/Kotlin",
+   "summary": "react-native-vision-camera 作者 Marc Rousavy（Margelo）宣布 NitroUI，定位下一代 React 原生移动框架：沿用 React 组件、Hooks 与 TypeScript，跳过传统 React Native 的异步桥，直接通过类型化绑定调用 Swift 或 Kotlin，复杂交互更流畅。信号：React Native 生态出现性能新路线，迁移教程、组件库与 AI 生成移动 App 的模板有机会。",
+   "links": [
+    "https://x.com/mrousavy/status/2127824197334323252",
+    "https://x.com/birch_js/status/2127881666987442615"
+   ],
+   "topic": "margelo-nitroui-launch",
+   "firstSeen": "2026-12-02T08:59:33+08:00"
+  },
+  {
+   "id": "c5f624b367",
+   "title": "「美国复兴」互动地图上线：追踪 38 个州 160 个 AI 数据中心、芯片、能源与制造项目，宣布投资合计 2.44 万亿美元",
+   "summary": "Larry Goldberg 推出常驻网站 The American Renaissance，用地图标出全美十亿美元级项目，首批 160 个项目覆盖 38 个州，宣布投资 2.44 万亿美元、已落实 1.32 万亿美元，据 X 新闻汇总 AI 数据中心超过 1 万亿美元，得州以 4620 亿美元居首；配套 YouTube 节目讲数据中心给小镇带来的变化。信号：「基建投资数据可视化 + 本地影响报道」受关注，垂直行业项目追踪站与数据订阅有机会。",
+   "links": [
+    "https://x.com/TeslaLarry/status/2127834593344532717",
+    "https://x.com/TeslaLarry/status/2127798171598270584"
+   ],
+   "topic": "american-renaissance-project-map",
+   "firstSeen": "2026-12-02T08:59:33+08:00"
   }
  ],
- "lastChecked": "2026-12-02T07:24:09+08:00"
+ "lastChecked": "2026-12-02T08:59:33+08:00"
 }
