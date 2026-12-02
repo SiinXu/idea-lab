@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T15:11:49+08:00",
+ "lastUpdated": "2026-12-02T15:57:41+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60835,7 +60835,19 @@
    ],
    "topic": "google-search-console-ai-impression-share-clicks-launch",
    "firstSeen": "2026-12-02T15:11:49+08:00"
+  },
+  {
+   "id": "c64a7f7dc1",
+   "title": "Grok Bot 1.4.0 上线「事件触发」：客户回信、发票到账、Slack 消息、新邮件、PR 等事件一发生，Bot 立刻开工，不再定时轮询",
+   "summary": "Grok Bot 官方账号发帖称 Bot 现在能在事件发生时立即行动（约 288 万浏览、1 万赞）；团队成员 Eric Zakariasson 称 1.4.0 正在推送，事件唤醒可大幅节省用量，建议对 Bot 说「update my routines」迁移旧的定时任务（约 23 万浏览）；另一位成员解释此前主要靠每小时定时检查，现在内置 Slack/Teams 消息、邮件、工单等事件。信号：常驻 AI 助手从「定时任务」转向「事件驱动」，事件型自动化模板、跨应用触发器配方和迁移教程有流量。",
+   "links": [
+    "https://x.com/bot/status/2127825509849743636",
+    "https://x.com/ericzakariasson/status/2127826563123278297",
+    "https://x.com/mattyp/status/2127876249452511497"
+   ],
+   "topic": "grok-bot-1-4-0-event-triggers",
+   "firstSeen": "2026-12-02T15:57:41+08:00"
   }
  ],
- "lastChecked": "2026-12-02T15:11:49+08:00"
+ "lastChecked": "2026-12-02T15:57:41+08:00"
 }
