@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T10:27:49+08:00",
+ "lastUpdated": "2026-12-02T10:38:22+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60342,7 +60342,31 @@
    ],
    "topic": "caveling-2-mini-less-overthinking",
    "firstSeen": "2026-12-02T10:27:49+08:00"
+  },
+  {
+   "id": "0adc3c4c3b",
+   "title": "JetBrains 26 周年宣布「自愿离职与支持计划」：AI 改变软件开发方式，公司缩减团队、重排产品优先级",
+   "summary": "JetBrains CEO Kirill Skrygan 在官方博客《JetBrains at 26: Our Priorities》中宣布，符合条件的员工可自主选择带离职补偿离开，并非强制；公司称 AI 正在改变软件开发方式和客户需求，将缩减整体团队，把人手转向更优先的方向。消息登上 Hacker News 首页，X 上相关帖子浏览量超过 13 万，被称为「一个时代的结束」。信号：传统 IDE 厂商被 AI 编码智能体挤压，开发者工具格局重排，迁移指南与 AI 时代 IDE 选型内容有需求。",
+   "links": [
+    "https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/",
+    "https://news.ycombinator.com/item?id=50719984",
+    "https://x.com/i/status/2127852416372789539"
+   ],
+   "topic": "jetbrains-voluntary-departure-2026-12",
+   "firstSeen": "2026-12-02T10:38:22+08:00"
+  },
+  {
+   "id": "afd2d8cd2a",
+   "title": "Meta 测试本地活动 App「IRL」：汇总演出、市集、问答之夜等线下活动，主打「让人下线出门」，App Store 预计 2027 年 4 月 27 日上线",
+   "summary": "Meta 在美区 App Store 上架独立 App「IRL: Discover local events」（目前为预约状态），设日历、地图、发现、搜索四个标签，把散落在场地 Instagram、咖啡店传单、图书馆日历里的本地活动汇总到一处，并显示朋友感兴趣的活动；TechCrunch、The Verge、9to5Mac 均有报道。X 上有活动组织者分析，Meta 借数十亿用户数据与 AI 助手 Muse 做「个人社交智能体」。信号：「线上导流到线下」成为社交新赛道，本地活动聚合、小型城市活动站与活动主办方工具有机会。",
+   "links": [
+    "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
+    "https://apps.apple.com/us/app/irl-discover-local-events/id6795373936",
+    "https://x.com/i/status/2127859982884561169"
+   ],
+   "topic": "meta-irl-local-events-app",
+   "firstSeen": "2026-12-02T10:38:22+08:00"
   }
  ],
- "lastChecked": "2026-12-02T10:27:49+08:00"
+ "lastChecked": "2026-12-02T10:38:22+08:00"
 }
