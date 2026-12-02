@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T03:37:34+08:00",
+ "lastUpdated": "2026-12-03T04:32:12+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61280,7 +61280,52 @@
    ],
    "topic": "amber-eye-slay-the-spire-alphazero-engine",
    "firstSeen": "2026-12-03T03:37:34+08:00"
+  },
+  {
+   "id": "82acb73ac3",
+   "title": "密码学家 Filippo Valsorda 解读 NSA 后量子通告：256 位椭圆曲线（P-256、Curve25519/Ed25519）很可能已被攻破或远弱于预期，ML-KEM/ML-DSA 迁移必须大幅提速",
+   "summary": "Go 密码学前维护者 Filippo 连夜撰文解读 NSA「立即迁移后量子密码」通告：读懂字里行间的意思是 256 位椭圆曲线可能已不安全，RSA 与 P-384 只能当过渡方案，应尽快切换到 ML-KEM 和 ML-DSA。文章上线不久即登上 HN 首页。机会：PQC 迁移扫描、依赖与证书审计工具、面向中小企业的密码学体检服务。",
+   "links": [
+    "https://words.filippo.io/nsa-advisory/",
+    "https://news.ycombinator.com/item?id=50734452"
+   ],
+   "topic": "filippo-nsa-pqc-advisory",
+   "firstSeen": "2026-12-03T04:32:12+08:00"
+  },
+  {
+   "id": "2a2dd0dfd3",
+   "title": "Anthropic 发布 AI 使用与幸福感研究：约 2000 名 Claude 用户跟踪半年，用多少不重要，「有意识地用」才和更高幸福感相关；18–24 岁群体能力感下降最明显",
+   "summary": "Anthropic 做了付费观察性研究：调查约 2000 名 Claude 用户的生活满意度、能力感、人际关系和自我认知，半年后回访约 600 人。结论：使用时长与幸福感关系不大，使用方式（是否有明确目的）更关键；年轻用户最不「有意识」，能力感下滑最陡。属早期相关性研究。机会：「有意识用 AI」习惯教练、学生 AI 使用素养课程与工具。",
+   "links": [
+    "https://www.anthropic.com/research/wellbeing-ai-use",
+    "https://x.com/AnthropicAI/status/2128191064435802542"
+   ],
+   "topic": "anthropic-wellbeing-ai-use",
+   "firstSeen": "2026-12-03T04:32:12+08:00"
+  },
+  {
+   "id": "25ccf90f4c",
+   "title": "《智能体记忆的苦涩教训》：让智能体直接用 SQL 查询自己的原始事件日志，就在主流记忆基准上拿到 SOTA，且随模型变强而提升，「做梦」式压缩记忆几乎无增益",
+   "summary": "Hatchery 的 Arjun Kumar 发文称：现有记忆系统在压缩时丢掉了任务相关信息，而在不可变事件日志上做智能体式检索、把压缩推迟到查询时，效果更好、成本更低，并会随模型能力自然提升；他提出以不可变事件日志为底、层层派生视图的记忆架构。机会：面向智能体的事件日志存储/查询中间件、轻量记忆 SDK。",
+   "links": [
+    "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "https://x.com/arjunkmrm/status/2128150195246661867"
+   ],
+   "topic": "bitter-lesson-agent-memory",
+   "firstSeen": "2026-12-03T04:32:12+08:00"
+  },
+  {
+   "id": "f9a2f4e064",
+   "title": "《堡垒之夜》Windows 版正式通过 Proton 兼容层登陆 Linux：Epic 官方宣布支持，冲上 HN 首页",
+   "summary": "Epic 宣布从今天起，《堡垒之夜》Windows 版可通过 Proton 兼容层在 Linux 上运行（含 Steam Deck 等设备的潜在利好），此前因反作弊长期不支持。这是 Linux 游戏生态的重要里程碑。机会：Linux 游戏配置指南、兼容性检测与性能调优工具。",
+   "links": [
+    "https://fn.gg/FortniteonLinux",
+    "https://x.com/FortniteStatus/status/2128130519758234032",
+    "https://news.ycombinator.com/item?id=50732593"
+   ],
+   "topic": "fortnite-linux-proton",
+   "firstSeen": "2026-12-03T04:32:12+08:00"
   }
  ],
- "lastChecked": "2026-12-03T03:37:34+08:00"
+ "lastChecked": "2026-12-03T04:32:50+08:00"
 }
