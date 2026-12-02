@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T23:15:50+08:00",
+ "lastUpdated": "2026-12-02T23:26:13+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61098,7 +61098,19 @@
    ],
    "topic": "gamemaker-adopts-godot-ai-contribution-policy",
    "firstSeen": "2026-12-02T23:15:50+08:00"
+  },
+  {
+   "id": "67608d3581",
+   "title": "OpenAI 常驻智能体 Dots 向 Plus、Pro、Business、Enterprise 全球开放，欧盟、英国、冰岛、挪威、瑞士、列支敦士登也同步上线；手机端 ChatGPT 同时改版",
+   "summary": "OpenAI 官方账号宣布 Dots 即日起纳入 Plus、Pro、Business 和 Enterprise 套餐并向全球推送，特别点名此前受限的欧盟、英国、冰岛、挪威、瑞士和列支敦士登（首帖约 29 万浏览）；ChatGPT 账号也回应「Dots 什么时候给 Plus？什么时候到欧盟？今天！」。同时推出新的移动端体验：可把常用功能固定到底部标签栏，新增「更多」标签，更快进入自己的 Dot。信号：常驻型个人智能体从高价套餐下沉到 20 美元档并覆盖欧洲，用户量将骤增，Dots 的使用教程、场景模板、可复制工作流和「常驻智能体对比」内容需求会上升。",
+   "links": [
+    "https://x.com/OpenAI/status/2128136924430991456",
+    "https://x.com/ChatGPTapp/status/2128138256768528505",
+    "https://x.com/OpenAI/status/2128136991359504664"
+   ],
+   "topic": "openai-dots-plus-worldwide-eu-uk-rollout",
+   "firstSeen": "2026-12-02T23:26:13+08:00"
   }
  ],
- "lastChecked": "2026-12-02T23:15:50+08:00"
+ "lastChecked": "2026-12-02T23:26:13+08:00"
 }
