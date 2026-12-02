@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T16:23:40+08:00",
+ "lastUpdated": "2026-12-02T16:44:09+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60869,7 +60869,19 @@
    ],
    "topic": "claude-code-400k-auto-compact-default",
    "firstSeen": "2026-12-02T16:23:40+08:00"
+  },
+  {
+   "id": "abef72665a",
+   "title": "路透独家：腾讯、阿里、字节把 2027 年部分英伟达芯片与算力预算转向国产替代，腾讯或将其约 42 亿美元英伟达预算的一半改投华为、燧原等",
+   "summary": "路透社发帖称，美国新限制威胁中国公司在海外获取先进算力，腾讯、阿里巴巴和字节跳动正将 2027 年英伟达芯片及算力服务预算的一部分转向国产供应商（约 3.6 万浏览）；WhaleInsider 转述称腾讯可能把约 42 亿美元的 2027 年英伟达预算最多一半转给中国芯片商（约 5.4 万浏览）。X 新闻摘要提到的供应商包括华为和燧原（Enflame）。信号：国产 AI 芯片适配、模型迁移到昇腾等平台的工具与服务、异构算力调度需求上升。",
+   "links": [
+    "https://x.com/Reuters/status/2127995934982238590",
+    "https://x.com/WhaleInsider/status/2127983835438879090",
+    "https://x.com/ValerioCNN/status/2127993872324382733"
+   ],
+   "topic": "tencent-alibaba-bytedance-shift-2027-nvidia-budget-domestic-chips",
+   "firstSeen": "2026-12-02T16:44:09+08:00"
   }
  ],
- "lastChecked": "2026-12-02T16:24:31+08:00"
+ "lastChecked": "2026-12-02T16:44:09+08:00"
 }
