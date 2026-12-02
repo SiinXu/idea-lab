@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T22:00:55+08:00",
+ "lastUpdated": "2026-12-02T22:15:57+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61019,7 +61019,18 @@
    ],
    "topic": "bitter-lesson-ate-your-ai-factory-hn",
    "firstSeen": "2026-12-02T22:00:55+08:00"
+  },
+  {
+   "id": "d9c81d8829",
+   "title": "英国主权 AI 首批合同落地：Doubleword 拿下「国王陛下 Token 服务」，在英国本土基础设施上为政府提供开源权重模型推理；Arondite 帮国防部在断网前线部署 AI",
+   "summary": "英国主权 AI 部门（UK Sovereign AI）宣布 1.8 亿英镑研发采购计划首批合同：Doubleword 与科学创新技术部合作，开发降低英国国家级 AI 模型运行成本的技术；Arondite 帮助国防部在系统中部署 AI，包括云连接有限或没有云连接的前线环境。Doubleword 官方发帖称将打造「His Majesty's Token Service」国家级开源模型 Token 服务，让政府在英国本土基础设施上使用领先的开源权重模型，使命是「在国家规模上让推理更便宜、更高效」（约 3.5 万浏览）；X 新闻摘要称该合同金额约 200 万英镑。信号：「主权 AI + 开源模型 + 本地推理」成为政府采购方向，面向政府/企业的私有化推理平台、模型合规托管、离线边缘 AI 部署有市场。",
+   "links": [
+    "https://x.com/Doubleword_/status/2128052373297713441",
+    "https://x.com/UKSovereignAI/status/2128044223387554218"
+   ],
+   "topic": "uk-sovereign-ai-his-majestys-token-service-doubleword",
+   "firstSeen": "2026-12-02T22:15:57+08:00"
   }
  ],
- "lastChecked": "2026-12-02T22:00:55+08:00"
+ "lastChecked": "2026-12-02T22:15:57+08:00"
 }
