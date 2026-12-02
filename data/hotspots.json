@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T22:41:28+08:00",
+ "lastUpdated": "2026-12-02T23:01:50+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61065,7 +61065,18 @@
    ],
    "topic": "tesla-intel-foundry-ai-chips-terafab-backup",
    "firstSeen": "2026-12-02T22:41:28+08:00"
+  },
+  {
+   "id": "27e5166a2a",
+   "title": "Sophos 揭秘 ARTEX 实战攻击：一台暴露的操作服务器泄露 AI 智能体自动化入侵约 100 家机构的全过程，八成是金融支付和银行业",
+   "summary": "Sophos 反威胁部门（CTU）11 月发现一台公网暴露的 ARTEX 操作服务器：Python SimpleHTTPServer（9999 端口）把 /tmp 整个共享出去，任务数据库、逐个目标的报告、管理脚本、私钥和 Windows 后门都可浏览，还有一个兼容 OpenAI 接口的模型代理（8888 端口）。该活动在 10 月 9 日到 11 月 11 日之间针对约 100 家机构，最多 16 个入侵任务并行，约 80% 目标是金融业（支付、银行，集中在东南亚）。ARTEX 给定一个域名，就能自动做子域发现、端口与服务识别、漏洞匹配、凭证收集，直到远程代码执行，几乎不需人工介入；突破口多是老旧数据库和配置缺陷。信号：「智能体化攻击」已从预警（FBI/CISA 通告）进入真实大规模作案，中小金融/支付企业的外部攻击面体检、配置基线扫描和「AI 红队自测」服务需求上升。",
+   "links": [
+    "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign",
+    "https://x.com/DFIR_Radar/status/2128128006195683328"
+   ],
+   "topic": "sophos-artex-exposed-operator-server-100-orgs-finance",
+   "firstSeen": "2026-12-02T23:01:50+08:00"
   }
  ],
- "lastChecked": "2026-12-02T22:41:28+08:00"
+ "lastChecked": "2026-12-02T23:01:50+08:00"
 }
