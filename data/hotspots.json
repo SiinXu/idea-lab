@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T15:57:41+08:00",
+ "lastUpdated": "2026-12-02T16:23:40+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60847,7 +60847,29 @@
    ],
    "topic": "grok-bot-1-4-0-event-triggers",
    "firstSeen": "2026-12-02T15:57:41+08:00"
+  },
+  {
+   "id": "2e873c1c4a",
+   "title": "Lumine 2 发布：首个能通关完整 3A 大作的通用游戏智能体，纯像素输入、键鼠实时操作，23.7 小时打通《赛博朋克 2077》主线",
+   "summary": "作者 Weihao Tan 发帖介绍 Lumine 2（约 7.3 万浏览、1300+ 赞、1000+ 收藏）：只看画面、用键盘鼠标实时操作，通关《赛博朋克 2077》（23.7 小时）和《漫威蜘蛛侠 2》（约 23 小时），还玩了训练中没见过的「往日之影」以及魔兽世界、原神等。转述帖称其基于 Qwen3.5-9B，在单张 RTX 5090 上运行，并开放权重、数据、训练配方和推理引擎，附 134 款游戏共 8788 小时人类操作数据。信号：通用电脑/游戏操作智能体走向开源可复现，游戏测试自动化、AI 陪玩/Boss AI、录屏数据集服务有想象空间。",
+   "links": [
+    "https://x.com/WeihaoTan64/status/2127980313880223900",
+    "https://x.com/aitoolboxnews/status/2128023416217149859"
+   ],
+   "topic": "lumine-2-generalist-agent-aaa-games",
+   "firstSeen": "2026-12-02T16:23:40+08:00"
+  },
+  {
+   "id": "6d0c05fc52",
+   "title": "Claude Code 默认把 1M 上下文模型的自动压缩阈值降到约 40 万 token，省用量；想保留全窗口可用 /autocompact 1m",
+   "summary": "Claude Code 团队成员 Lydia Hallie 发帖称 400K 自动压缩正向多数 1M 模型默认推送，长会话可节省用量，仍可通过「/autocompact 1m」或 /config 保留完整 1M 窗口（约 15.7 万浏览、近 2000 赞）。有开发者补充：此前会话会涨到约 96.7 万 token 才首次总结，v2.1.334 改了默认值。信号：长上下文编程智能体的「用量 vs 记忆」取舍成为热点，上下文管理、会话压缩与用量监控工具有需求。",
+   "links": [
+    "https://x.com/lydiahallie/status/2127937350835806672",
+    "https://x.com/harden_369741/status/2127968624874832220"
+   ],
+   "topic": "claude-code-400k-auto-compact-default",
+   "firstSeen": "2026-12-02T16:23:40+08:00"
   }
  ],
- "lastChecked": "2026-12-02T15:57:41+08:00"
+ "lastChecked": "2026-12-02T16:24:18+08:00"
 }
