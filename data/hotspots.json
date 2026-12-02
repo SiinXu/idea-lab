@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T11:00:18+08:00",
+ "lastUpdated": "2026-12-02T11:10:18+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60388,7 +60388,18 @@
    ],
    "topic": "anthropic-ant-stock-rally-near-record",
    "firstSeen": "2026-12-02T11:00:18+08:00"
+  },
+  {
+   "id": "8642e5e6bc",
+   "title": "英伟达在 GTC 华盛顿发布「太空计算平台」：与 SpaceX 联合设计 Kyber Galaxy，把 Vera Rubin NVL72 级算力搬上低轨卫星",
+   "summary": "英伟达官方宣布 NVIDIA Space Computing 平台，核心是与 SpaceX 共同设计的 Kyber Galaxy 基础设施；据 X 上的详细解读，它基于 Vera Rubin NVL72 架构，单套 72 颗 Rubin GPU + 36 颗 Vera CPU，体积和重量约为地面版的三分之一（约 500 公斤），无线缆、抗辐射并能自动从辐射错误中恢复，装进 100% 太阳能供电的 SpaceX 低轨卫星，用液冷回路和可展开散热板散热，地面与轨道共用 CUDA 生态。官方帖浏览近百万。信号：「轨道数据中心」从概念走向产品，太空算力科普、供应链追踪与相关投资解读内容有流量。",
+   "links": [
+    "https://x.com/i/status/2127706594309980434",
+    "https://x.com/i/status/2127730522420109500"
+   ],
+   "topic": "nvidia-spacex-kyber-galaxy-space-computing",
+   "firstSeen": "2026-12-02T11:10:18+08:00"
   }
  ],
- "lastChecked": "2026-12-02T11:00:18+08:00"
+ "lastChecked": "2026-12-02T11:10:18+08:00"
 }
