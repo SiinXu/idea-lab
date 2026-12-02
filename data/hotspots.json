@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T00:25:15+08:00",
+ "lastUpdated": "2026-12-03T00:58:20+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61168,7 +61168,18 @@
    ],
    "topic": "erik-hoel-aguirre-treatise-against-ai-personhood",
    "firstSeen": "2026-12-03T00:25:15+08:00"
+  },
+  {
+   "id": "14ac7a6780",
+   "title": "Jeff Dean 的 Discovery Loop 宣布 12 亿美元种子轮：Radical Ventures、Khosla 领投，谷歌、Hinton、LeCun、李飞飞等 200 多位科学家个人跟投，目标是加速科学与工程",
+   "summary": "前谷歌首席科学家 Jeff Dean 发帖宣布（约 14 万浏览），他与 Oriol Vinyals、Quoc Le、Sanjay Ghemawat 今年 8 月创立的 Discovery Loop 完成 12 亿美元种子轮，由 Radical Ventures 和 Khosla Ventures 领投，Lightspeed、Kleiner Perkins、Doerr Capital 和谷歌参投，另有 Geoffrey Hinton、Yann LeCun、John Hennessy、Jennifer Doudna、李飞飞、Raquel Urtasun、Vint Cerf 等 200 多位个人投资人；团队已从 4 位创始人扩到 43 人。据 X 账号 DocumentingAGI 报道，公司称其 AI 智能体已在自家模型和基础设施上跑过 5000 多次自动改进循环；X 新闻摘要称公司为公益公司（PBC）。信号：「AI 做科研 / 自我改进循环」成为超大额种子轮的叙事核心，科研智能体、自动实验设计、面向实验室的 AI 工作流工具将持续吸金。",
+   "links": [
+    "https://x.com/JeffDean/status/2128148742809497633",
+    "https://x.com/DocumentingAGI/status/2128159316746121554"
+   ],
+   "topic": "jeff-dean-discovery-loop-1-2b-seed",
+   "firstSeen": "2026-12-03T00:58:20+08:00"
   }
  ],
- "lastChecked": "2026-12-03T00:25:15+08:00"
+ "lastChecked": "2026-12-03T00:58:20+08:00"
 }
