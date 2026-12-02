@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T13:10:46+08:00",
+ "lastUpdated": "2026-12-02T13:26:37+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60498,7 +60498,38 @@
    ],
    "topic": "mercor-china-data-sale-allegations",
    "firstSeen": "2026-12-02T13:10:46+08:00"
+  },
+  {
+   "id": "edee9a2382",
+   "title": "CISA 发布警报：攻击者正用 ARTEX、Cairn、PentAGI、HexStrike 等智能体进攻框架加速、规模化入侵",
+   "summary": "CISA 于 12 月 1 日在 X 发布警报（约 38 万浏览、3000 多赞、1600 多收藏），点名 ARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AI 等智能体化攻击框架，称其并未带来新战术，而是让侦察、利用漏洞和窃取凭据更快，并附上立即可执行的缓解措施。信号：「AI 加速攻击」已进入政府正式预警，面向中小企业的暴露面自查、补丁优先级与凭据泄露监测工具有需求。",
+   "links": [
+    "https://x.com/i/status/2127749432837873840"
+   ],
+   "topic": "cisa-alert-agentic-offensive-frameworks",
+   "firstSeen": "2026-12-02T13:26:37+08:00"
+  },
+  {
+   "id": "79b1210841",
+   "title": "Google Antigravity 一周年：Mission Report 第 10 集回顾「史上最大发版冲刺」，同时有用户吐槽 Gemini 4 Neon 翻车",
+   "summary": "Google Antigravity 官方账号发布 Mission Report 第 10 集庆祝平台上线一周年（约 7 万浏览），回顾 Gemini 4 Neon 等一系列发布；同一时间一条「说好的 Gemini 4 Neon 很强呢」吐槽帖获约 1800 赞、5 万浏览。信号：AI 编程平台进入周年复盘与口碑拉锯期，模型实测对比、Antigravity 上手教程和额度/条款解读内容仍有流量。",
+   "links": [
+    "https://x.com/antigravity/status/2127893291878293581",
+    "https://x.com/i/status/2127851337438409050"
+   ],
+   "topic": "google-antigravity-one-year-mission-report-10",
+   "firstSeen": "2026-12-02T13:26:37+08:00"
+  },
+  {
+   "id": "42e2dd6cab",
+   "title": "antfu 开源 img-auto-parallax：一个 <img> 即插即用组件，在设备端把任意照片变成带景深的视差动图",
+   "summary": "Anthony Fu 新开源的 WebComponent（11 月 30 日创建，已约 630 星），替换 <img> 即可在本地为普通照片估算深度并加上视差效果，无需服务器。信号：端侧 AI 视觉效果进入前端组件化，作品集/电商商品图「2.5D 动效」、落地页视觉增强有现成可用的玩法。",
+   "links": [
+    "https://github.com/antfu/img-auto-parallax"
+   ],
+   "topic": "antfu-img-auto-parallax",
+   "firstSeen": "2026-12-02T13:26:37+08:00"
   }
  ],
- "lastChecked": "2026-12-02T13:10:46+08:00"
+ "lastChecked": "2026-12-02T13:26:37+08:00"
 }
