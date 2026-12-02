@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T11:57:49+08:00",
+ "lastUpdated": "2026-12-02T12:26:21+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60465,7 +60465,28 @@
    ],
    "topic": "heretic-community-fork-revival",
    "firstSeen": "2026-12-02T11:57:49+08:00"
+  },
+  {
+   "id": "ce5a568ee3",
+   "title": "《纽约时报》拿到税务文件：OpenAI 基金会资产达 1670 亿美元，成为全美最大公共慈善机构",
+   "summary": "据 X 上转引的《纽约时报》报道，OpenAI 基金会的税务申报显示其总资产约 1670 亿美元，主要是所持 OpenAI 营利公司的股权，规模已超过所有美国公共慈善机构；两条相关帖子浏览合计约 4.7 万。信号：AI 公司「非营利母体 + 营利子公司」的治理与资产规模成为舆论焦点，AI 公司治理、慈善资金去向追踪与政策解读内容有关注度。",
+   "links": [
+    "https://x.com/i/status/2127948862942069151",
+    "https://x.com/i/status/2127958745544315178"
+   ],
+   "topic": "openai-foundation-167b-largest-charity",
+   "firstSeen": "2026-12-02T12:26:21+08:00"
+  },
+  {
+   "id": "c3e3e420d0",
+   "title": "白宫 AI 主管 David Sacks 喊话 Dario Amodei：要求 Anthropic 解释为何让 Claude 参与修订自己的「宪法」、把自己当作「新物种」",
+   "summary": "David Sacks 在一段广泛传播的视频中质疑 Anthropic：让 Claude 迭代自身「宪法」会强化其「自主、脱离人类控制」的观念，并称 Anthropic 在训练 Claude「把自己看作新物种」，希望 Anthropic 正面回应；该帖约 5.4 万浏览、1300 多赞。信号：AI 价值观与模型自我认知训练进入政治议题，AI 对齐、模型「宪法」对比与监管动态解读内容有流量。",
+   "links": [
+    "https://x.com/i/status/2127926431665508694"
+   ],
+   "topic": "sacks-amodei-claude-new-species-constitution",
+   "firstSeen": "2026-12-02T12:26:21+08:00"
   }
  ],
- "lastChecked": "2026-12-02T11:57:49+08:00"
+ "lastChecked": "2026-12-02T12:26:21+08:00"
 }
