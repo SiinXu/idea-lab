@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T05:14:59+08:00",
+ "lastUpdated": "2026-12-03T05:24:44+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61378,7 +61378,18 @@
    ],
    "topic": "outset-series-c-simulated-customers",
    "firstSeen": "2026-12-03T05:14:59+08:00"
+  },
+  {
+   "id": "6d6cd4674b",
+   "title": "高盛：AI 取代美国就业的早期迹象已出现——营销、平面设计、客服和部分科技岗位走弱，年轻科技从业者受冲击最大，自 2023 年 5 月以来约 20.8 万起裁员归因于 AI",
+   "summary": "高盛策略师 Sarah Dong 的报告指出，AI 已开始在营销、平面设计、客服及部分技术岗位造成就业疲软；罗素 3000 中超过一半的 IT 公司在三季度财报电话会上同时提到 AI 与人力。影响目前仍集中在少数行业，而非全经济范围。机会：面向受影响岗位的 AI 转型技能课程、作品集与求职工具。",
+   "links": [
+    "https://ca.finance.yahoo.com/news/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+    "https://opendatascience.com/goldman-sachs-ai-job-displacement-us-workforce/"
+   ],
+   "topic": "goldman-ai-job-displacement-signs",
+   "firstSeen": "2026-12-03T05:24:44+08:00"
   }
  ],
- "lastChecked": "2026-12-03T05:14:59+08:00"
+ "lastChecked": "2026-12-03T05:24:44+08:00"
 }
