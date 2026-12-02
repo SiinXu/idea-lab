@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T11:23:05+08:00",
+ "lastUpdated": "2026-12-02T11:39:48+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60420,7 +60420,29 @@
    ],
    "topic": "airforestry-ai-tree-harvesting-drone",
    "firstSeen": "2026-12-02T11:23:05+08:00"
+  },
+  {
+   "id": "c4cf0f1f4c",
+   "title": "八州家长集体起诉谷歌：指其借学校 Chromebook 把 Gemini AI 强推给数百万学生；国会议员要求司法部调查",
+   "summary": "据 X 新闻汇总，来自 8 个州的家庭提起集体诉讼，指控谷歌通过学校 Chromebook 向数百万学生强制推送 Gemini AI 工具；另有国会议员（联合 Jayapal 等人）发帖称谷歌对学校表示「不想让学生用 AI 就不能用谷歌搜索」，借市场地位把 AI 塞进校园，要求司法部调查并向谷歌 CEO 追问。信号：「AI 进校园」的合规与家长知情权成为焦点，面向学校与家长的 AI 管控、内容过滤和政策解读工具有需求。",
+   "links": [
+    "https://x.com/i/status/2127860802464137376",
+    "https://x.com/i/status/2127791007433433422"
+   ],
+   "topic": "parents-sue-google-gemini-school-chromebooks",
+   "firstSeen": "2026-12-02T11:39:48+08:00"
+  },
+  {
+   "id": "2690245034",
+   "title": "设计师 Thiago Costa 发布个人 3D 网页作品「Fragments」：戴耳机花 10 分钟，在浏览器里穿行六个主题场景",
+   "summary": "Thiago Costa 在 tcosta.com 上线「Fragments」，称是他最个人化的作品：一段需要耳机、约 10 分钟的浏览器 3D 沉浸体验，按方向键依次进入「意识」等六个主题场景；X 发布帖约 3.6 万浏览、近 400 收藏，在设计圈传播。信号：沉浸式 3D 叙事网页仍是设计师作品集的流量密码，WebGL 叙事模板、3D 作品集教程与相关组件有市场。",
+   "links": [
+    "https://x.com/i/status/2127832087529156855",
+    "https://tcosta.com"
+   ],
+   "topic": "thiago-costa-fragments-3d-web",
+   "firstSeen": "2026-12-02T11:39:48+08:00"
   }
  ],
- "lastChecked": "2026-12-02T11:23:05+08:00"
+ "lastChecked": "2026-12-02T11:39:48+08:00"
 }
