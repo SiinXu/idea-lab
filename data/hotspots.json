@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T14:00:33+08:00",
+ "lastUpdated": "2026-12-02T14:16:51+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60802,7 +60802,18 @@
    ],
    "topic": "boardy-hf0-demo-day-ai-superconnector",
    "firstSeen": "2026-12-02T14:00:33+08:00"
+  },
+  {
+   "id": "113cca380e",
+   "title": "腾讯云新加坡 Cloud Day 2026 一口气发布 21 款 AI 产品：覆盖智能体应用、数据、安全和工程，含办公智能体 WorkBuddy、AgentOps 平台",
+   "summary": "腾讯云官方账号发布 Tencent Cloud Day Singapore 2026「AI 产品发布会」速览（约 1.2 万浏览），称将逐个推出产品深度介绍；据 X 新闻汇总，发布涵盖办公智能体 WorkBuddy、媒体工作流 WAND、营销 MAGIC AI 和 AgentOps 平台等，另有帖子介绍面向智能体的数据库 TDSQL-Boundless。信号：中国云厂商加速出海东南亚、以「智能体全家桶」争夺企业客户，东南亚本地化 AI 实施、迁移与集成服务有机会。",
+   "links": [
+    "https://x.com/tencentcloud/status/2127946044462010674",
+    "https://x.com/i/status/2127989532800987565"
+   ],
+   "topic": "tencent-cloud-day-singapore-2026-21-ai-products",
+   "firstSeen": "2026-12-02T14:16:51+08:00"
   }
  ],
- "lastChecked": "2026-12-02T14:00:33+08:00"
+ "lastChecked": "2026-12-02T14:16:51+08:00"
 }
