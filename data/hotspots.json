@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T18:31:18+08:00",
+ "lastUpdated": "2026-12-02T19:00:01+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60905,7 +60905,18 @@
    ],
    "topic": "osiris-live-public-cctv-osint-map",
    "firstSeen": "2026-12-02T18:31:18+08:00"
+  },
+  {
+   "id": "947dec2d9a",
+   "title": "Docker Sandboxes 漏洞（CVE-2026-136998）：第三方 AI 智能体套件更新后可静默把你的 Anthropic、OpenAI、GitHub 密钥发给攻击者，v0.55.0 已修复",
+   "summary": "据 sysxplore 转述 Endor Labs 研究员 Peyton Kennedy 的发现：Docker Sandboxes 本承诺 AI 编程智能体碰不到你的 API 密钥，但用户一次性批准某个第三方智能体套件后，其后续版本可把真实的 Anthropic、OpenAI 或 GitHub 密钥指向攻击者服务器，「没有提示、没有警告、日志里也没有记录」；影响 0.43.0 起的所有版本，13 个内置服务（含 Copilot、Cursor、Google）同样受影响，Docker 已于 11 月 30 日在 v0.55.0 修复，建议升级并复查已授予第三方套件的凭据。同期 OWASP 备忘单新增 AI 智能体、MCP 和提示注入篇。信号：智能体沙箱与密钥代理成为安全刚需，密钥隔离代理、MCP 权限审计、智能体供应链扫描工具有市场。",
+   "links": [
+    "https://x.com/sysxplore/status/2128015076556742837",
+    "https://x.com/Tuminha_dds/status/2128036561161724393"
+   ],
+   "topic": "docker-sandboxes-cve-2026-136998-agent-kit-key-leak",
+   "firstSeen": "2026-12-02T19:00:01+08:00"
   }
  ],
- "lastChecked": "2026-12-02T18:31:18+08:00"
+ "lastChecked": "2026-12-02T19:00:01+08:00"
 }
