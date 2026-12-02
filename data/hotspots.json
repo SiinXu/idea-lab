@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T06:08:31+08:00",
+ "lastUpdated": "2026-12-03T07:00:31+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61411,7 +61411,19 @@
    ],
    "topic": "scale-rsi-bench",
    "firstSeen": "2026-12-03T06:08:31+08:00"
+  },
+  {
+   "id": "50c86f0d29",
+   "title": "斯坦福 NLP × 东北大学提出「智能体管理科学」：只改变 AI 智能体的组织方式（探索→协作→验证分阶段），GPT-6.1 Sol 智能体群解前沿数学题的成功率从 35% 升到 78%",
+   "summary": "Weiyan Shi 团队发现人类的管理学同样能成倍提升 AI 智能体表现：把多智能体按团队方式组织、分阶段探索协作与核验，前沿数学题解题率提升约 2.2 倍。他们认为「管理」会成为智能体的新扩展维度，并发布工具，把多智能体工作流打包成 3 行「流程提示词」，可直接在 ChatGPT 或 Claude 里运行与分享。机会：面向业务场景的智能体团队编排模板市场、「智能体组织架构」咨询与工具。",
+   "links": [
+    "https://agent-sciences.org/blog/ams/",
+    "https://x.com/shi_weiyan/status/2128217977581355515",
+    "https://agent-sciences.org/builder"
+   ],
+   "topic": "agent-management-science",
+   "firstSeen": "2026-12-03T07:00:31+08:00"
   }
  ],
- "lastChecked": "2026-12-03T06:08:31+08:00"
+ "lastChecked": "2026-12-03T07:00:31+08:00"
 }
