@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T00:16:32+08:00",
+ "lastUpdated": "2026-12-03T00:25:15+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61145,7 +61145,30 @@
    ],
    "topic": "ant-ming-image-02-design-layer-open-source-mit",
    "firstSeen": "2026-12-03T00:16:32+08:00"
+  },
+  {
+   "id": "4a518221d9",
+   "title": "红杉领投金属铸造初创 Rangeview 4300 万美元 A 轮：机器人自动化 + 3D 打印砂型绕开钢模，缩短美国铸件交期",
+   "summary": "加州 El Segundo 的 Rangeview 创始人 Cameron 宣布完成 4300 万美元 A 轮，红杉领投，合伙人 Shaun Maguire 加入董事会（约 3.5 万浏览）；据 Techmeme 援引《财富》，公司用机器人自动化和 3D 打印铸型绕过传统钢制模具，大幅缩短交付周期。Maguire 同时发长文列出「美国再工业化」需要大规模重建的约 5 大类、20 项基础能力（采矿、冶炼、合金、永磁体、化工、金属成形等）。信号：硅谷顶级基金继续押注「硬科技再工业化」，面向工厂和铸造车间的 AI 排产、报价、质检软件，以及供应链/产能对接平台有机会。",
+   "links": [
+    "https://x.com/cameron62s/status/2128130737736122619",
+    "https://x.com/shaunmmaguire/status/2128151955763875954",
+    "https://x.com/Techmeme/status/2128133771262398499"
+   ],
+   "topic": "rangeview-43m-series-a-sequoia-metal-casting",
+   "firstSeen": "2026-12-03T00:25:15+08:00"
+  },
+  {
+   "id": "33f6fdd11d",
+   "title": "神经科学家 Erik Hoel 与 FLI 的 Anthony Aguirre 发布反对「AI 人格」论著：称赋予 AI 法律人格既无依据、又会滑向人类失权；与 CAIS「意识工程」论文同日引爆争论",
+   "summary": "作家、神经科学家 Erik Hoel 发帖称，团队今日发布一份结合神经科学、哲学和法律的论著，论证基于 AI 系统的本质，赋予其「人格」（personhood）没有正当理由，并会形成「人类逐步失权」的滑坡；X 新闻摘要称合著者包括未来生命研究所（FLI）的 Anthony Aguirre。同日 AI 安全中心（CAIS）的「意识工程」论文也在发酵，研究者 Ruben Laukkonen 等人反驳：意识理论有上百种，所谓「中和意识」最多只是压制模型报告自己有意识的能力。信号：「AI 权利 / 人格 / 意识」从哲学话题进入政策与立法讨论，AI 伦理政策追踪、企业 AI 治理与合规解读内容有持续热度。",
+   "links": [
+    "https://x.com/erikphoel/status/2128140510392930439",
+    "https://x.com/RubenLaukkonen/status/2128129323827601568"
+   ],
+   "topic": "erik-hoel-aguirre-treatise-against-ai-personhood",
+   "firstSeen": "2026-12-03T00:25:15+08:00"
   }
  ],
- "lastChecked": "2026-12-03T00:16:32+08:00"
+ "lastChecked": "2026-12-03T00:25:15+08:00"
 }
