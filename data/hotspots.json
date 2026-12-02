@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T05:24:44+08:00",
+ "lastUpdated": "2026-12-03T05:47:28+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61389,7 +61389,18 @@
    ],
    "topic": "goldman-ai-job-displacement-signs",
    "firstSeen": "2026-12-03T05:24:44+08:00"
+  },
+  {
+   "id": "91372320f6",
+   "title": "WireGuard 作者回应「AI 数学突破威胁密码学」：建议立即启用 256 位预共享密钥或在隧道内叠加后量子密钥交换，并已着手设计 WireGuard v2",
+   "summary": "Jason A. Donenfeld 在 WireGuard 邮件列表发文称项目已注意到近期 AI 带来的数学进展可能影响密码安全：若能离线安全分发 256 位预共享密钥，安全性就只取决于 ChaCha20 对称密钥；否则可在已建隧道中运行（或组合多个）后量子密钥交换，再把结果填进预共享密钥槽。他已开始研究协议升级版 WireGuard v2，并坦言用现有 PQ 原语保持 WireGuard 的简洁优雅很难。机会：后量子 VPN 配置向导、PSK 轮换管理工具。",
+   "links": [
+    "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "https://news.ycombinator.com/item?id=50736464"
+   ],
+   "topic": "wireguard-pq-v2",
+   "firstSeen": "2026-12-03T05:47:28+08:00"
   }
  ],
- "lastChecked": "2026-12-03T05:24:44+08:00"
+ "lastChecked": "2026-12-03T05:47:28+08:00"
 }
