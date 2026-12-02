@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T23:01:50+08:00",
+ "lastUpdated": "2026-12-02T23:15:50+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61076,7 +61076,29 @@
    ],
    "topic": "sophos-artex-exposed-operator-server-100-orgs-finance",
    "firstSeen": "2026-12-02T23:01:50+08:00"
+  },
+  {
+   "id": "13a779a921",
+   "title": "Mastodon 创始人 Eugen Rochko 发长文《对「AI」的反对意见》，40 分钟冲上 HN 第 2、百余条评论激辩",
+   "summary": "2025 年卸任 Mastodon 负责人的 Eugen Rochko 在个人站发布持续更新的文档《Objections to \"AI\"》，从伦理、个人、社会三个层面列出反对使用大语言模型的理由：训练数据被「窃取」、能耗与气候代价、经济与信息权力向少数亿万富翁集中、生成内容造成「数字污染」让真实信息更难找、助长孤独与依赖等。文章发出约 40 分钟即以约 155 分、138 条评论登上 Hacker News 首页第 2。信号：开发者与创作者圈的「反 AI」情绪仍有强共鸣，「人工创作认证」「无 AI 内容标识」、透明披露 AI 使用比例的工具与社区有受众。",
+   "links": [
+    "https://eugenrochko.com/robots",
+    "https://news.ycombinator.com/item?id=50729515"
+   ],
+   "topic": "eugen-rochko-objections-to-ai-hn",
+   "firstSeen": "2026-12-02T23:15:50+08:00"
+  },
+  {
+   "id": "5124a3a671",
+   "title": "GameMaker 采纳 Godot 的 AI 贡献规范：开放源码后要求所有架构、修复和审批都由人把关，明确不搞「不再手写代码」、不把编辑器换成聊天机器人",
+   "summary": "GameMaker 官方博客（12 月 1 日）宣布，随着源码向社区开放，正式采用 Godot 引擎项目制定的 AI 辅助贡献准则：人类开发者必须是贡献的「第一站和最后一站」，所有架构、规划、Bug 修复和审批都要有人审阅；官方表态不认同别家强推的「不再手写代码」，也不会把编辑器替换成聊天机器人，「角色跳多高不该被自动化」。理由是 AI 让低质量贡献的门槛大降，维护压力剧增，希望借统一标准给游戏开发行业带来一致性。该文登上 HN 首页。信号：开源/源码开放项目开始集体出台 AI 贡献政策，「AI 生成 PR 检测与分流」、贡献者声明与审核工具有需求。",
+   "links": [
+    "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+    "https://news.ycombinator.com/item?id=50729675"
+   ],
+   "topic": "gamemaker-adopts-godot-ai-contribution-policy",
+   "firstSeen": "2026-12-02T23:15:50+08:00"
   }
  ],
- "lastChecked": "2026-12-02T23:01:50+08:00"
+ "lastChecked": "2026-12-02T23:15:50+08:00"
 }
