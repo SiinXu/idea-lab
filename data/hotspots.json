@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T16:44:09+08:00",
+ "lastUpdated": "2026-12-02T17:29:45+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60881,7 +60881,19 @@
    ],
    "topic": "tencent-alibaba-bytedance-shift-2027-nvidia-budget-domestic-chips",
    "firstSeen": "2026-12-02T16:44:09+08:00"
+  },
+  {
+   "id": "d7503ec477",
+   "title": "DECA Labs 晒出「AI 造 App 工厂」：引擎 DECA Mono 每 10 分钟扫描 6 万多款 App，三周写出 3400+ 个点子、只放行不到 200 个，旗下应用用户已超 15 万",
+   "summary": "DECA Labs 官方介绍 DECA Mono（约 4.5 万浏览、1600+ 引用）：每 10 分钟读取 6 万多款 App 的数据，把市场已验证的留存和变现模式改造成新 App，不到三周产出 3400 多个点子、通过筛选的不到 200 个，流程是四步加一个循环；随后又发帖称已有超过 15 万人在用其构建的 App（约 1.8 万浏览）。有开发者点评：把 App Store 增速和用户评论转成经过验证的需求点，再用另一个模型做对抗式压力测试，能省下大量做错产品的时间。信号：「数据驱动的 AI 点子筛选 + 批量造 App」成为新打法，与 Idea Lab 自身的点子追踪直接相关；App 榜单监控、评论挖掘、点子打分工具有需求。",
+   "links": [
+    "https://x.com/deca_labs/status/2127506670167462091",
+    "https://x.com/deca_labs/status/2127803196483498278",
+    "https://x.com/QuyCoc_TienSinh/status/2127791795870584941"
+   ],
+   "topic": "deca-labs-deca-mono-ai-app-factory",
+   "firstSeen": "2026-12-02T17:29:45+08:00"
   }
  ],
- "lastChecked": "2026-12-02T16:44:09+08:00"
+ "lastChecked": "2026-12-02T17:29:45+08:00"
 }
