@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T14:16:51+08:00",
+ "lastUpdated": "2026-12-02T15:11:49+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60813,7 +60813,29 @@
    ],
    "topic": "tencent-cloud-day-singapore-2026-21-ai-products",
    "firstSeen": "2026-12-02T14:16:51+08:00"
+  },
+  {
+   "id": "4d8cc45fc4",
+   "title": "字节 Seed TTS 3.0 发布并登顶 Artificial Analysis 克隆音色榜：剧本里写 80+ 控制标签调语气，支持 100+ 语言和 17 种中文方言",
+   "summary": "BytePlus 官方发布 Seed TTS 3.0（约 10.7 万浏览）：可在文本中直接写 80 多种控制标签塑造每句的语气，支持复刻自己的声音或选用 1000+ 现成音色，覆盖 100 多种语言和 17 种中文方言；Artificial Analysis 随后称其在统一用 8 个克隆音色、美式/英式英语和普通话测试的 Controlled Voice Arena 中排第 1，超过 Qwen-Audio-3.1-TTS-Plus。信号：可控 TTS 进入「导演级」标签控制阶段，方言配音、有声书/短剧多角色配音和本地化口播工具有机会。",
+   "links": [
+    "https://x.com/BytePlusGlobal/status/2127736393896227082",
+    "https://x.com/ArtificialAnlys/status/2127986314566115655"
+   ],
+   "topic": "bytedance-seed-tts-3-0-tops-voice-arena",
+   "firstSeen": "2026-12-02T15:11:49+08:00"
+  },
+  {
+   "id": "b39546bba0",
+   "title": "谷歌 Search Console 正式上线 AI 搜索指标：AI 展示份额、AI 点击与点击率、AI 查询分组成官方数据",
+   "summary": "谷歌 Search Console 团队的 Daniel Waisberg 宣布新功能（约 27 万浏览）：AI 查询分组与展示份额、AI 点击和点击率、平台类资源的生成式 AI 报告，以及按资源组统一概览；SEO 博主整理称「AI 展示份额」按主题显示 AI 回答中引用你网站的比例，分 0–20% 至 80–100% 五档（约 20 万浏览、3000 收藏）。信号：GEO/AEO 首次有了谷歌官方度量，AI 可见度报表、按主题优化引用率的咨询和 SaaS 有明确需求。",
+   "links": [
+    "https://x.com/danielwaisberg/status/2127757235967201762",
+    "https://x.com/Ldnbox/status/2127832343201149369"
+   ],
+   "topic": "google-search-console-ai-impression-share-clicks-launch",
+   "firstSeen": "2026-12-02T15:11:49+08:00"
   }
  ],
- "lastChecked": "2026-12-02T14:16:51+08:00"
+ "lastChecked": "2026-12-02T15:11:49+08:00"
 }
