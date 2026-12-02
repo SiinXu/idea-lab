@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T07:00:31+08:00",
+ "lastUpdated": "2026-12-03T07:25:17+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61423,7 +61423,29 @@
    ],
    "topic": "agent-management-science",
    "firstSeen": "2026-12-03T07:00:31+08:00"
+  },
+  {
+   "id": "cfd0869596",
+   "title": "OpenAI 模型也能进企业自家机房：通过 AWS AI Factories + Amazon Bedrock 本地部署，推理不出客户安全边界",
+   "summary": "继 Anthropic Claude 之后，OpenAI 宣布客户可借助 AWS AI Factories 在自有数据中心运行其模型：AWS 负责建设和运维专用基础设施，推理留在客户安全边界内，开发团队沿用与 AWS 云区域相同的 Bedrock API。此前 OpenAI 还宣布 GPT-6.2 Cyber 并为关键基础设施行业的网络安全用例提供最高 2500 万美元 AWS 额度。机会：金融、医疗等强监管行业的私有化大模型部署咨询、合规评估与迁移服务。",
+   "links": [
+    "https://x.com/OpenAI/status/2128193948124619259",
+    "https://x.com/OpenAI/status/2127923202923860274"
+   ],
+   "topic": "openai-aws-ai-factories-onprem",
+   "firstSeen": "2026-12-03T07:25:17+08:00"
+  },
+  {
+   "id": "d21c3e206f",
+   "title": "开发者在 TempleOS 里用 HolyC 从零训练出 151 万参数的 Transformer「Elijah」，以「上帝」口吻作答，X 上近 70 万浏览",
+   "summary": "一名开发者在 Terry Davis 独自编写的操作系统 TempleOS 中，用其自创语言 HolyC 从零实现并训练了一个 1.51M 参数的 Transformer 模型「Elijah」，不依赖 Python 等现代工具，基于圣经文本训练，以「上帝」身份回答问题，项目页已公开。这类「在极简/复古环境里从零跑 AI」的硬核作品持续引爆技术圈。机会：「从零手写小模型」教学课程与系列内容、复古平台上的 AI 演示项目。",
+   "links": [
+    "https://veriepicc.github.io/Elijah/",
+    "https://x.com/IntCyberDigest/status/2128173599655600326"
+   ],
+   "topic": "templeos-elijah-holyc-llm",
+   "firstSeen": "2026-12-03T07:25:17+08:00"
   }
  ],
- "lastChecked": "2026-12-03T07:00:31+08:00"
+ "lastChecked": "2026-12-03T07:25:17+08:00"
 }
