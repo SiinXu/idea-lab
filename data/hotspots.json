@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T12:26:21+08:00",
+ "lastUpdated": "2026-12-02T13:10:46+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60479,14 +60479,26 @@
   },
   {
    "id": "c3e3e420d0",
-   "title": "白宫 AI 主管 David Sacks 喊话 Dario Amodei：要求 Anthropic 解释为何让 Claude 参与修订自己的「宪法」、把自己当作「新物种」",
+   "title": "David Sacks 喊话 Dario Amodei：要求 Anthropic 解释为何让 Claude 参与修订自己的「宪法」、把自己当作「新物种」",
    "summary": "David Sacks 在一段广泛传播的视频中质疑 Anthropic：让 Claude 迭代自身「宪法」会强化其「自主、脱离人类控制」的观念，并称 Anthropic 在训练 Claude「把自己看作新物种」，希望 Anthropic 正面回应；该帖约 5.4 万浏览、1300 多赞。信号：AI 价值观与模型自我认知训练进入政治议题，AI 对齐、模型「宪法」对比与监管动态解读内容有流量。",
    "links": [
     "https://x.com/i/status/2127926431665508694"
    ],
    "topic": "sacks-amodei-claude-new-species-constitution",
    "firstSeen": "2026-12-02T12:26:21+08:00"
+  },
+  {
+   "id": "515afed128",
+   "title": "X 上爆出指控：AI 数据公司 Mercor 被指把美国前沿模型轨迹数据卖给中国实验室，Mercor 尚未证实，引发行业争议",
+   "summary": "一条回复 micro1 的帖子（约 10 万浏览）指控 Mercor 向中国实验室出售 OpenAI、Anthropic、谷歌模型的推理轨迹，还在美国实验室提出数据需求后向中国实验室出售同类数据集，从而暴露美国实验室的训练方向；转发者称 Mercor 是「最恶劣的」，一条只写「Pretty concerning」的引用帖获 1000 多赞。据 X 新闻汇总，micro1 的政策简报称中国实验室每年采购约 5 亿美元训练数据。以上均为指控，尚未证实。信号：AI 训练数据供应链的安全与合规成为焦点，数据来源审计、标注供应商尽调工具有需求。",
+   "links": [
+    "https://x.com/i/status/2127853656129327383",
+    "https://x.com/dogboosted/status/2127930834531520903",
+    "https://x.com/i/status/2127945894985417171"
+   ],
+   "topic": "mercor-china-data-sale-allegations",
+   "firstSeen": "2026-12-02T13:10:46+08:00"
   }
  ],
- "lastChecked": "2026-12-02T12:26:21+08:00"
+ "lastChecked": "2026-12-02T13:10:46+08:00"
 }
