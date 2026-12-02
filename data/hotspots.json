@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T20:40:20+08:00",
+ "lastUpdated": "2026-12-02T20:55:00+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60972,7 +60972,20 @@
    ],
    "topic": "accenture-jio-autonomous-operations-jv",
    "firstSeen": "2026-12-02T20:40:20+08:00"
+  },
+  {
+   "id": "f9f2ae78d5",
+   "title": "杜罗夫在 Blockchain Life 2026 宣布 Telegram 上线算法新闻信息流：把不同频道的帖子汇进个人 Feed，先向 Premium 用户推送",
+   "summary": "据多位现场与科技博主转述，Telegram 创始人 Pavel Durov 在迪拜 Blockchain Life 2026 演讲中宣布 Telegram 将推出算法新闻信息流（News Feed），把用户订阅及其他频道的帖子聚合到同一个个人 Feed 中；他称这个 Feed 是「为了告知而不是让人上瘾」，不希望用户每天刷 4 小时，并称约一小时后先向 Premium 用户推送（DegenerateNews 帖约 8000 浏览，TestingCatalog 等跟进）。同场 TON 的 Steve Yun 还宣布成立 Gram Foundation。信号：Telegram 频道从「只靠转发和搜索」变成有推荐分发，频道增长逻辑将改写；频道运营分析、内容排期、信息流优化（类似 Feed SEO）与多语种频道工具有机会。",
+   "links": [
+    "https://x.com/DegenerateNews/status/2128107253303476382",
+    "https://x.com/testingcatalog/status/2128108981973324014",
+    "https://x.com/Rus_Khairullin/status/2128102595357249595",
+    "https://x.com/s0meone_u_know/status/2128101258493837680"
+   ],
+   "topic": "telegram-algorithmic-news-feed-durov-blockchain-life-2026",
+   "firstSeen": "2026-12-02T20:55:00+08:00"
   }
  ],
- "lastChecked": "2026-12-02T20:40:20+08:00"
+ "lastChecked": "2026-12-02T20:55:00+08:00"
 }
