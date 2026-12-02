@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T10:38:22+08:00",
+ "lastUpdated": "2026-12-02T11:00:18+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60366,7 +60366,29 @@
    ],
    "topic": "meta-irl-local-events-app",
    "firstSeen": "2026-12-02T10:38:22+08:00"
+  },
+  {
+   "id": "10d652ea4b",
+   "title": "The Information：OpenAI 洽谈租用软银旗下 SB Energy 约 300MW 数据中心，部署自研「Jalapeño」AI 芯片，贷款利率传在十几个点高位",
+   "summary": "据 The Information 报道，OpenAI 正与 SB Energy 商谈租用一座新建数据中心，约 300 兆瓦容量用于部署自研 Jalapeño 芯片；SB Energy 由软银控股，正与贷款方谈数十亿美元融资，知情人士称讨论中的利率在「十几个点的高位」，反映市场对这类项目的风险判断。信号：自研芯片 + 专用算力园区的融资成本走高，AI 基建融资、算力租赁与能源配套的数据追踪内容有关注度。",
+   "links": [
+    "https://x.com/i/status/2127931278418907261",
+    "https://x.com/i/status/2127930616876597713"
+   ],
+   "topic": "openai-jalapeno-sb-energy-300mw",
+   "firstSeen": "2026-12-02T11:00:18+08:00"
+  },
+  {
+   "id": "9bda117833",
+   "title": "Anthropic 股价（$ANT）连涨：12 月 1 日站上 112 美元，较 11 月 25 日低点反弹 51%，距历史高点不到 3%",
+   "summary": "X 上多条刷屏帖跟踪 Anthropic 上市后走势：11 月 30 日单日涨超 10%、站上 101 美元，比 83 美元的 IPO 价高约 22%；12 月 1 日继续涨到 112 美元以上，较 11 月 25 日低点反弹 51%，接近上市以来最高点，两条帖子浏览量均约 30 万。信号：AI 头部公司上市后的二级市场情绪持续是流量话题，AI 股追踪看板、财报与估值解读内容有受众。",
+   "links": [
+    "https://x.com/i/status/2127821586510094611",
+    "https://x.com/i/status/2127449897418809430"
+   ],
+   "topic": "anthropic-ant-stock-rally-near-record",
+   "firstSeen": "2026-12-02T11:00:18+08:00"
   }
  ],
- "lastChecked": "2026-12-02T10:38:22+08:00"
+ "lastChecked": "2026-12-02T11:00:18+08:00"
 }
