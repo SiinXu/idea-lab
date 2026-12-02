@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T19:25:08+08:00",
+ "lastUpdated": "2026-12-02T19:38:30+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60939,7 +60939,18 @@
    ],
    "topic": "bytedance-seed-audio-1-5-video-reference",
    "firstSeen": "2026-12-02T19:25:08+08:00"
+  },
+  {
+   "id": "42700665b2",
+   "title": "Zoho 创始人 Sridhar Vembu：Zoho Schools 因就业前景差停招软件开发学员，转向培养医疗器械、芯片设计和机器人人才",
+   "summary": "Zoho 创始人兼首席科学家 Sridhar Vembu 发帖称，Zoho Schools 不再招收新学员学软件开发，因为「就业前景不好」，将转为培养医疗器械、芯片设计和机器人方向的学生（约 13 万浏览、3600 赞、430 转发）。媒体人 Chandra R. Srikanth 此前报道 Zoho Schools 暂停对申请者的津贴和就业保障，背景是 AI 冲击 SaaS 行业、Vembu 近几个月持续警告软件岗位前景暗淡（约 15 万浏览），报道随后按 Vembu 的澄清做了更新。此前 JetBrains 也推出了自愿离职计划。信号：「AI 时代学什么」焦虑升温，硬件/芯片/机器人转行指南、技能迁移评估、程序员转型课程与社群有需求。",
+   "links": [
+    "https://x.com/svembu/status/2128041580812726683",
+    "https://x.com/chandrarsrikant/status/2127971210621591664"
+   ],
+   "topic": "zoho-schools-stops-software-dev-training",
+   "firstSeen": "2026-12-02T19:38:30+08:00"
   }
  ],
- "lastChecked": "2026-12-02T19:25:51+08:00"
+ "lastChecked": "2026-12-02T19:38:30+08:00"
 }
