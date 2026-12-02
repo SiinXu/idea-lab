@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T00:58:20+08:00",
+ "lastUpdated": "2026-12-03T01:13:41+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61179,7 +61179,18 @@
    ],
    "topic": "jeff-dean-discovery-loop-1-2b-seed",
    "firstSeen": "2026-12-03T00:58:20+08:00"
+  },
+  {
+   "id": "09a850916c",
+   "title": "Zomato 母公司 Eternal 向全球企业开放内部 AI 平台 Ether：几名「叛逆」工程师悄悄搭建，零工程背景员工已在上面造了 5000+ 个应用、工作流和智能体",
+   "summary": "Eternal（Zomato、Blinkit 母公司）创始人 Deepinder Goyal 发帖（约 17.6 万浏览）：几位厌倦了「什么都要自动化」需求的工程师悄悄做了企业 AI 平台 Ether，几个月内公司内部零工程背景的员工在上面搭了 5000 多个应用、工作流和智能体；Ether 可连接 Slack、Gmail、Notion、Teams、Asana、Linear、Claude、Databricks、Salesforce、HubSpot 等大多数企业应用。他举例：财务团队有人做了一个应用替代原有月结软件，每年省 20 万美元，并称「员工知道该做什么，就让他们绕过 PM、CTO、CEO 这些把关人去做」。即日起向所有企业开放。信号：「员工自建 AI 应用」平台（内部无代码智能体工厂）从大厂内部工具走向外售，替代财务、运营等垂直 SaaS 的叙事会加速；面向中小企业的模板库、连接器和落地咨询有空间。",
+   "links": [
+    "https://x.com/deepigoyal/status/2128141210326081700",
+    "https://x.com/REDBOXINDIA/status/2128144084376383639"
+   ],
+   "topic": "eternal-zomato-ether-enterprise-ai-platform-public",
+   "firstSeen": "2026-12-03T01:13:41+08:00"
   }
  ],
- "lastChecked": "2026-12-03T00:58:20+08:00"
+ "lastChecked": "2026-12-03T01:13:41+08:00"
 }
