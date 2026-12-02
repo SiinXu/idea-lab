@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T20:55:00+08:00",
+ "lastUpdated": "2026-12-02T21:28:04+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60985,7 +60985,30 @@
    ],
    "topic": "telegram-algorithmic-news-feed-durov-blockchain-life-2026",
    "firstSeen": "2026-12-02T20:55:00+08:00"
+  },
+  {
+   "id": "0811e4f24b",
+   "title": "智谱 GLM-5.4 API 全面开放：基于「循环 Transformer（Loop Transformer）」架构，性能更强、价格与 GLM-5.3 持平，上线 OpenRouter、Modal、Baseten 等平台",
+   "summary": "Z.ai 官方宣布 GLM-5.4 API 已在 Z.ai API 平台和合作伙伴生态上线，称借助 Loop Transformer 架构获得更强性能，定价与 GLM-5.3 相同（约 17 万浏览、1500 赞、120 次引用）。X 新闻摘要称该模型约 7530 亿参数，通过复用层做更深推理，能力对标 2–3 万亿参数的大模型，输入约 1.4 美元/百万 token，并可通过 Modal、OpenRouter、Baseten 调用。信号：用「层复用」换算力的新架构让中国模型继续打价格战，基于 GLM 的低价编程/智能体套壳产品、模型路由与比价工具有机会。",
+   "links": [
+    "https://x.com/Zai_org/status/2127978422441767192",
+    "https://api.z.ai"
+   ],
+   "topic": "zai-glm-5-4-api-loop-transformer",
+   "firstSeen": "2026-12-02T21:28:04+08:00"
+  },
+  {
+   "id": "4219cf3252",
+   "title": "《纽约时报》：黑五到网络星期一，经 Stripe Link 钱包由 AI 智能体下的订单只有约 2000 万美元，相比 Stripe 同期约 400 亿美元交易几乎可忽略；Shopify 称 AI 辅助选品带来的订单同比增 560%",
+   "summary": "Techmeme 援引《纽约时报》报道：黑五到网络星期一期间，AI 智能体用 Stripe 的数字钱包 Link 下单总额仅约 2000 万美元，而 Stripe 去年同期处理了约 400 亿美元支付，「对一年最忙的购物周来说微不足道」；同时 Shopify 表示，涉及 AI 辅助商品发现的订单同比增长 560%。SEO 专家 Glenn Gabe 等人调侃「今年是不是只有 10 个人让 AI 智能体在 Shopify 上买东西」。信号：「智能体代买」仍极早期，但「AI 帮你挑、人来下单」已在放量；面向 AI 搜索/AI 购物助手的商品信息优化（GEO for 电商）、比价与导购内容站更现实。",
+   "links": [
+    "https://x.com/Techmeme/status/2128049269454352537",
+    "https://x.com/glenngabe/status/2128097785774022923",
+    "https://x.com/joinyellowbrick/status/2128110620578881729"
+   ],
+   "topic": "nyt-stripe-link-agent-orders-20m-shopify-ai-discovery-560",
+   "firstSeen": "2026-12-02T21:28:04+08:00"
   }
  ],
- "lastChecked": "2026-12-02T20:55:00+08:00"
+ "lastChecked": "2026-12-02T21:28:04+08:00"
 }
