@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T11:39:48+08:00",
+ "lastUpdated": "2026-12-02T11:57:49+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60442,7 +60442,30 @@
    ],
    "topic": "thiago-costa-fragments-3d-web",
    "firstSeen": "2026-12-02T11:39:48+08:00"
+  },
+  {
+   "id": "9c8b0ef315",
+   "title": "OpenMono 开源等宽字体发布：为编码智能体 OpenCode 打造，基于 Iosevka，9 个字重 × 5 种宽度共 90 款，完全免费",
+   "summary": "Anomaly 为开源终端编码智能体 OpenCode 制作并发布 OpenMono，定位「人人可用的开源等宽字体」，覆盖终端、编辑器、App、网页与图形排版；基于 Iosevka，提供从 Thin 到 Black 的 9 个字重、5 种宽度共 90 款样式，55 个连字、3527 个字符，登上 Hacker News 首页。信号：AI 编码工具开始用字体等品牌资产做生态，开发者字体、终端主题与编辑器配色包有关注度。",
+   "links": [
+    "https://openmono.com/",
+    "https://news.ycombinator.com/item?id=50724381"
+   ],
+   "topic": "openmono-opencode-font",
+   "firstSeen": "2026-12-02T11:57:49+08:00"
+  },
+  {
+   "id": "af2306a147",
+   "title": "原作者归档后，Heretic 社区接手维护：新仓库宣布成为「官方社区版」，延续无需训练的大模型行为修改工具",
+   "summary": "Heretic 原仓库（p-e-w/heretic）已于 11 月 28 日归档，该工具无需训练即可修改本地大模型行为（去审查、减少「AI 腔」和谄媚），据新仓库说明，Hugging Face 上超过三分之二的 abliterated 模型由它制作，累计下载超 1 亿；现在社区成员在 Vinay-Umrethe/heretic 接手维护，继续沿用 AGPL-3.0 许可，登上 Hacker News 首页。信号：明星开源项目「作者退场、社区接棒」的治理模式受关注，本地模型调校工具与教程需求延续。",
+   "links": [
+    "https://github.com/Vinay-Umrethe/heretic",
+    "https://github.com/Vinay-Umrethe/heretic/issues/1",
+    "https://news.ycombinator.com/item?id=50724245"
+   ],
+   "topic": "heretic-community-fork-revival",
+   "firstSeen": "2026-12-02T11:57:49+08:00"
   }
  ],
- "lastChecked": "2026-12-02T11:39:48+08:00"
+ "lastChecked": "2026-12-02T11:57:49+08:00"
 }
