@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T23:26:13+08:00",
+ "lastUpdated": "2026-12-02T23:39:30+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61110,7 +61110,19 @@
    ],
    "topic": "openai-dots-plus-worldwide-eu-uk-rollout",
    "firstSeen": "2026-12-02T23:26:13+08:00"
+  },
+  {
+   "id": "88854d5814",
+   "title": "Gergely Orosz：他接触的每家中型以上科技公司都在建（或评估建）「软件工厂」，没人说得清最终形态，但方向出奇一致",
+   "summary": "《The Pragmatic Engineer》作者 Gergely Orosz 发帖（约 4.6 万浏览）称：与他交流的每家中型及以上科技公司都在打造一个甚至多个并行的「软件工厂」，或在评估要不要做；包括有现金牛产品的盈利公司和开发者工具公司，不管叫什么名字，方向几乎一模一样，但没人确切知道它最终会是什么。同期讨论把它概括为从「单人模式」（开发者各自驱动智能体）走向「多人模式」（所有人往同一个交付平台贡献）；也有人引用 Steve Yegge 的 2027 预测：智能体清掉其他瓶颈后，人的注意力是最后的约束。与同日 HN 热帖《苦涩的教训吃掉了你的 AI 工厂》形成正反对照。信号：企业内部「软件工厂」平台、智能体任务看板、人审队列与注意力分配工具是确定的采购方向。",
+   "links": [
+    "https://x.com/GergelyOrosz/status/2128114887070998743",
+    "https://x.com/ZoharEiny/status/2128084799617175881",
+    "https://x.com/JoshDaws/status/2128089119888691375"
+   ],
+   "topic": "gergely-orosz-every-company-building-software-factory",
+   "firstSeen": "2026-12-02T23:39:30+08:00"
   }
  ],
- "lastChecked": "2026-12-02T23:26:13+08:00"
+ "lastChecked": "2026-12-02T23:39:30+08:00"
 }
