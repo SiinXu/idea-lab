@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T01:56:35+08:00",
+ "lastUpdated": "2026-12-03T02:15:58+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61223,7 +61223,19 @@
    ],
    "topic": "polymarket-databricks-pre-ipo-perpetual",
    "firstSeen": "2026-12-03T01:56:35+08:00"
+  },
+  {
+   "id": "210d7c92d1",
+   "title": "艾伦人工智能研究所发布 MolmoWeb 2 开源网页智能体：4B / 9B / 27B 三档全开放权重和训练数据，在真实网站上做强化学习",
+   "summary": "Ai2 发布视觉网页智能体家族 MolmoWeb 2，开箱即可完成长链路浏览任务（滚动、点击、输入等多步操作），开放 4B、9B、27B 权重及训练数据，代码在 GitHub allenai/molmoweb。团队称它是目前最强的开源网页智能体，在网页任务基准上超过 GPT-5.4 与 Opus 4.6，仅次于 Gemini 3.5 Flash，关键在于直接在真实网站上做异步多模态强化学习。信号：可本地部署的「浏览器操作」智能体门槛继续降低，表单填写、比价、后台运营自动化等小工具可直接基于开源权重搭建，私有化 RPA 替代方案有空间。",
+   "links": [
+    "https://x.com/allen_ai/status/2128163475713106245",
+    "https://github.com/allenai/molmoweb",
+    "https://x.com/i/status/2128165138855608549"
+   ],
+   "topic": "ai2-molmoweb-2-open-web-agents",
+   "firstSeen": "2026-12-03T02:15:58+08:00"
   }
  ],
- "lastChecked": "2026-12-03T01:56:35+08:00"
+ "lastChecked": "2026-12-03T02:15:58+08:00"
 }
