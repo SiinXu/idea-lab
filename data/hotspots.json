@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T01:31:43+08:00",
+ "lastUpdated": "2026-12-03T01:56:35+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61212,7 +61212,18 @@
    ],
    "topic": "anil-ai-prepping-medium-term-digital-resilience",
    "firstSeen": "2026-12-03T01:31:43+08:00"
+  },
+  {
+   "id": "2deb6ae882",
+   "title": "Polymarket 上线 Databricks「上市前永续合约」：散户可在 IPO 前做多或做空这家 AI 数据公司估值",
+   "summary": "Polymarket 推出首个针对 Databricks 的 pre-IPO 永续合约，用户可在其上市前押注估值涨跌（相关快讯约 13 万浏览、百余条评论）。讨论帖称 Databricks 年化营收已超 70 亿美元，七成财富 500 强在用。信号：预测市场正从事件押注扩展到未上市 AI 公司的估值交易，「私有公司二级定价」被散户化；围绕 AI 独角兽 IPO 的数据看板、估值追踪与风险解读内容有流量，但需注意合规与地区限制。",
+   "links": [
+    "https://x.com/i/status/2128167061092548765",
+    "https://x.com/i/status/2128163604805669161"
+   ],
+   "topic": "polymarket-databricks-pre-ipo-perpetual",
+   "firstSeen": "2026-12-03T01:56:35+08:00"
   }
  ],
- "lastChecked": "2026-12-03T01:32:23+08:00"
+ "lastChecked": "2026-12-03T01:56:35+08:00"
 }
