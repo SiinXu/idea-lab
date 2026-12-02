@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T03:22:40+08:00",
+ "lastUpdated": "2026-12-03T03:37:34+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61269,7 +61269,18 @@
    ],
    "topic": "instinct-noah-shinn-podcast-cost-10x",
    "firstSeen": "2026-12-03T03:22:40+08:00"
+  },
+  {
+   "id": "d8bb7396ce",
+   "title": "个人开发者用一台台式机训练一个月：AlphaZero 式《杀戮尖塔》引擎 Amber Eye 在最高难度 A20 心脏局 100 局赢 90 局",
+   "summary": "开发者 8e9f 发布 Amber Eye：一个从零开始、AlphaZero 风格自我对弈训练的《杀戮尖塔》（Slay the Spire 1）引擎，专打铁甲战士 Ascension 20 + 心脏局。在自家台式机上训练约一个月、自玩约 1380 万局，100 局样本赢了 90 局，最长连胜 19，接近顶尖人类水平。实战时通过改造的 CommunicationMod 控制真实游戏，每步搜索 26.2 万个局面（每局 30–60 分钟），引擎看不到随机种子。长文详细拆解了模拟器、搜索、Transformer 特征编码、奖励塑形等工程细节，上了 HN（约 50 分）。信号：消费级硬件上做强化学习游戏 AI 的门槛继续降低，「个人训练超人类游戏引擎 + 公开复盘」是很好的技术内容方向，也可延伸为卡牌 / Roguelike 游戏的 AI 教练与牌组分析工具。",
+   "links": [
+    "https://8e9f.github.io/amber_eye/",
+    "https://news.ycombinator.com/item?id=50733552"
+   ],
+   "topic": "amber-eye-slay-the-spire-alphazero-engine",
+   "firstSeen": "2026-12-03T03:37:34+08:00"
   }
  ],
- "lastChecked": "2026-12-03T03:22:40+08:00"
+ "lastChecked": "2026-12-03T03:37:34+08:00"
 }
