@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T19:00:01+08:00",
+ "lastUpdated": "2026-12-02T19:25:08+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60916,7 +60916,30 @@
    ],
    "topic": "docker-sandboxes-cve-2026-136998-agent-kit-key-leak",
    "firstSeen": "2026-12-02T19:00:01+08:00"
+  },
+  {
+   "id": "0169ac4f80",
+   "title": "Anthropic 推出首款 Apple Watch 版 Claude：手腕上语音对话，开会间隙、跑步或手机不在身边时也能用",
+   "summary": "Anthropic 员工 Robert Bye 发帖介绍 Apple Watch 版 Claude（约 31 万浏览、3200 赞），作为 Claude iPhone 应用的更新推送，可在手表上发起或继续语音对话，并清楚显示「正在听 / 思考 / 回复」状态；9to5Mac 报道称这是首个官方 Claude 手表应用（约 10 万浏览）。此前 Meta Muse 也已登陆 Apple Watch。信号：AI 助手抢占可穿戴入口，手表端语音快捷指令、跑步/通勤场景的语音笔记与提醒、手表小组件类工具有机会。",
+   "links": [
+    "https://x.com/RobertJBye/status/2127960837868634450",
+    "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/",
+    "https://x.com/9to5mac/status/2127845713010704537"
+   ],
+   "topic": "claude-apple-watch-app",
+   "firstSeen": "2026-12-02T19:25:08+08:00"
+  },
+  {
+   "id": "926dd65c78",
+   "title": "字节 Seed Audio 1.5 支持「视频参考生成」：看画面自动配台词、音效和音乐，还能分轨导出，创作者称「AI 配音终于解决了」",
+   "summary": "BytePlus 官方发布 Seed Audio 1.5 视频参考生成（约 64 万浏览、340 次引用）：输入视频和音频参考，即可生成与画面匹配的对白、音效和配乐，X 新闻摘要称单次可处理最长约 6 分钟视频、支持 6 个声音参考；AI 创作博主 EHuanglu 演示其生成录音棚级人声、音效和音乐并拆成独立音轨（约 15.6 万浏览、2800 收藏）。信号：声音从后期补丁变成生成流程的一部分，短视频自动配音配乐、多语种解说、分轨音频编辑工具有需求。",
+   "links": [
+    "https://x.com/BytePlusGlobal/status/2127297773590712359",
+    "https://x.com/EHuanglu/status/2127659945281851774"
+   ],
+   "topic": "bytedance-seed-audio-1-5-video-reference",
+   "firstSeen": "2026-12-02T19:25:08+08:00"
   }
  ],
- "lastChecked": "2026-12-02T19:00:01+08:00"
+ "lastChecked": "2026-12-02T19:25:08+08:00"
 }
