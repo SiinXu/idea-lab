@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T21:28:04+08:00",
+ "lastUpdated": "2026-12-02T22:00:55+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61008,7 +61008,18 @@
    ],
    "topic": "nyt-stripe-link-agent-orders-20m-shopify-ai-discovery-560",
    "firstSeen": "2026-12-02T21:28:04+08:00"
+  },
+  {
+   "id": "488644cd26",
+   "title": "HN 热帖《苦涩的教训吃掉了你的 AI 工厂》：每个精心设计的 AI 工作流，都会被下一代模型淘汰",
+   "summary": "开发者 Stanislav Zmiev 的博文登上 Hacker News 首页（约 2 小时 110 分）：他认为代码补全、提示词工程、harness 工程、规格驱动开发、「软件工厂 / 黑灯工厂」等 AI 工作流都已被「苦涩的教训」（更大更聪明的模型胜过人工设计的领域知识和流程）淘汰，并引用实测：Dan Luu 测试 26 种测试指令和热门测试 skill，不加任何额外指令的表现反而高于平均；要求智能体做 TDD 会变差；在 DeepSWE 上几乎裸跑的 mini-swe-agent 不输 Claude Code 和 Codex CLI。文中按模型梳理了哪代模型让哪种工作流过时。信号：重流程的智能体框架和「skill 包」价值受质疑，轻量化、可随模型升级快速替换的工具和「工作流有效性评测」更有需求。",
+   "links": [
+    "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+    "https://news.ycombinator.com/item?id=50727922"
+   ],
+   "topic": "bitter-lesson-ate-your-ai-factory-hn",
+   "firstSeen": "2026-12-02T22:00:55+08:00"
   }
  ],
- "lastChecked": "2026-12-02T21:28:04+08:00"
+ "lastChecked": "2026-12-02T22:00:55+08:00"
 }
