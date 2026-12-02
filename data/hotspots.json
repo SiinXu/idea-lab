@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T22:26:52+08:00",
+ "lastUpdated": "2026-12-02T22:41:28+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61041,7 +61041,31 @@
    ],
    "topic": "bernie-sanders-ai-national-emergency-senate-floor",
    "firstSeen": "2026-12-02T22:26:52+08:00"
+  },
+  {
+   "id": "adabfef3e5",
+   "title": "智能体初创 Ora 结束隐身：成立约半年拿下 7500 万美元（红杉、Index、Bessemer 领投），要做「智能体网络」的基础设施与开放标准",
+   "summary": "联合创始人 Liad Yosef 与 Assaf Elovic 在 X 宣布 Ora 结束隐身，种子轮+A 轮共 7500 万美元，由红杉、Index Ventures、Bessemer 领投，吴恩达、Marc Benioff、Guillermo Rauch、Dharmesh Shah 等跟投；X 新闻摘要称估值约 4.35 亿美元、公司成立仅约 6 个月。Ora 自称「研究驱动的产品实验室」，研究智能体如何与外部世界交互，目标是让每个产品和商家都「为智能体做好准备」，构建 Agentic Web 的基础设施与开放标准。信号：「让网站/商家可被 AI 智能体调用」成为资本热门赛道，面向中小商家的智能体可读化（llms.txt、MCP、结构化商品/服务数据）改造服务有机会。",
+   "links": [
+    "https://x.com/liadyosef/status/2128125470751195478",
+    "https://x.com/oradotai/status/2128127569937432642",
+    "https://x.com/assaf_elovic/status/2128127044760314080"
+   ],
+   "topic": "ora-agentic-web-75m-sequoia-index-bessemer",
+   "firstSeen": "2026-12-02T22:41:28+08:00"
+  },
+  {
+   "id": "b2f467d83e",
+   "title": "彭博：特斯拉与英特尔洽谈代工定制 AI 芯片，作为马斯克 Terafab 自建晶圆厂计划的备选方案",
+   "summary": "据彭博社报道（经 Walter Bloomberg/DeItaone、Kalshi 等转发，首条约 7.6 万浏览），特斯拉已与英特尔初步讨论使用英特尔晶圆代工服务生产其定制 AI 芯片，属于马斯克 Terafab 项目的应急规划；目前尚无协议，讨论仍处初期。信号：AI 芯片产能焦虑外溢到车企与机器人厂商，「台积电之外的第二供应源」叙事利好英特尔代工；芯片供应链追踪、产能/交期情报类内容和工具有关注度。",
+   "links": [
+    "https://x.com/DeItaone/status/2128127802125762899",
+    "https://x.com/StockMKTNewz/status/2128128380990267824",
+    "https://x.com/Kalshi/status/2128128378213695848"
+   ],
+   "topic": "tesla-intel-foundry-ai-chips-terafab-backup",
+   "firstSeen": "2026-12-02T22:41:28+08:00"
   }
  ],
- "lastChecked": "2026-12-02T22:26:52+08:00"
+ "lastChecked": "2026-12-02T22:41:28+08:00"
 }
