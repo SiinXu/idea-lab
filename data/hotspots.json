@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T19:38:30+08:00",
+ "lastUpdated": "2026-12-02T20:22:50+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60950,7 +60950,18 @@
    ],
    "topic": "zoho-schools-stops-software-dev-training",
    "firstSeen": "2026-12-02T19:38:30+08:00"
+  },
+  {
+   "id": "60d3c6079a",
+   "title": "Pieter Levels 晒女友在新加坡街头抱着开盖的 MacBook 走路，只为让 Claude Code 别断：「还没用上 VPS，那是下一步」",
+   "summary": "独立开发者 Pieter Levels（levelsio）发帖称女友为了让 Claude Code 持续跑任务，在新加坡街头一直开着 MacBook 走动，并调侃她「还没 VPS 化」（约 13 万浏览、250 多条回复）；前一天他还发帖说女友用 Claude Code 后来问他怎么用 Google 的 Neon 模型，他才发现 Google 有类似的 Antigravity CLI，用任意 Google 账号即可免费试用（约 27 万浏览）。信号：非程序员也开始长时间跑编程智能体，「合上电脑就断」成为痛点，云端常驻智能体、一键 VPS 托管 Claude Code、手机远程看任务进度的工具有需求。",
+   "links": [
+    "https://x.com/levelsio/status/2128062772823183383",
+    "https://x.com/levelsio/status/2127780455626014983"
+   ],
+   "topic": "levelsio-gf-claude-code-macbook-open-vps",
+   "firstSeen": "2026-12-02T20:22:50+08:00"
   }
  ],
- "lastChecked": "2026-12-02T19:38:30+08:00"
+ "lastChecked": "2026-12-02T20:22:50+08:00"
 }
