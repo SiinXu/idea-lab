@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T04:58:30+08:00",
+ "lastUpdated": "2026-12-03T05:14:59+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61357,7 +61357,28 @@
    ],
    "topic": "yc-f26-demo-day",
    "firstSeen": "2026-12-03T04:58:30+08:00"
+  },
+  {
+   "id": "076a2847d4",
+   "title": "Dwarkesh Patel 发文《Anthropic 和 OpenAI 应该公开秘密内部模型》：回应 Amodei 的「减速」立法提议，主张消除内部与外部模型之间的能力差距",
+   "summary": "Dario Amodei 近日发文提出立法设想：新训练出的模型需等待 60–90 天（以后可能更长），才能被用来开发更强的模型，以减缓递归自我改进。Dwarkesh 支持这一思路，但提出修正：实验室不应在内部使用比公开版本更强的模型，即「没有内外差距」，以提升透明度和社会适应速度。文章上了 HN 首页。机会：前沿模型能力追踪与内外版本对比看板。",
+   "links": [
+    "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "https://news.ycombinator.com/item?id=50735572"
+   ],
+   "topic": "dwarkesh-no-internal-external-gap",
+   "firstSeen": "2026-12-03T05:14:59+08:00"
+  },
+  {
+   "id": "afbcae0250",
+   "title": "AI 用户研究平台 Outset 完成 8000 万美元 C 轮（估值约 8 亿美元）：用「模拟人类」测试产品和营销，断言一年后九成以上新品发布都会先经模拟用户检验",
+   "summary": "Outset 宣布 C 轮融资，由 Scale Venture Partners 领投，Dropbox、Figma、HubSpot 等参投，累计融资 1.31 亿美元；客户包括微软、Figma、雀巢、贝恩。创始人称 12 个月后超过 90% 的产品和营销发布将先用模拟用户测试。机会：面向中小企业和独立开发者的低价「AI 焦点小组」/落地页模拟用户测试工具。",
+   "links": [
+    "https://x.com/i/status/2128170428447494324"
+   ],
+   "topic": "outset-series-c-simulated-customers",
+   "firstSeen": "2026-12-03T05:14:59+08:00"
   }
  ],
- "lastChecked": "2026-12-03T04:58:30+08:00"
+ "lastChecked": "2026-12-03T05:14:59+08:00"
 }
