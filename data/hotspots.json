@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T04:32:12+08:00",
+ "lastUpdated": "2026-12-03T04:42:15+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61325,7 +61325,29 @@
    ],
    "topic": "fortnite-linux-proton",
    "firstSeen": "2026-12-03T04:32:12+08:00"
+  },
+  {
+   "id": "05c70dd24a",
+   "title": "Subquadratic 发布 SubQ Savant：非 Transformer 架构推理模型，400 万 token 上下文、价格约为 Sonnet 的 1/20（输入 $0.10 / 输出 $0.50 每百万 token）",
+   "summary": "Subquadratic 推出基于新版次二次稀疏注意力的 SubQ Savant，号称向取代 Transformer 迈出一大步：4M 上下文且不收长上下文溢价，输出约 386 token/秒，4M 长度下 RULER 92.6%、DeepSWE 66.4%。机会：超长上下文的整库代码审查、长文档/合同分析等低价批处理应用。",
+   "links": [
+    "https://x.com/subquadratic/status/2128158992551587996",
+    "https://subq.ai"
+   ],
+   "topic": "subq-savant-4m-context",
+   "firstSeen": "2026-12-03T04:42:15+08:00"
+  },
+  {
+   "id": "4cc854751a",
+   "title": "彭博：Meta 接近签下价值数百亿美元的算力租约，向谷歌与黑石合资的 Crux AI 租用约 375MW 谷歌 TPU，另有一笔谷歌云容量协议",
+   "summary": "据彭博报道，Meta 正敲定一份为期约五年的协议，从 Crux AI（Alphabet 与黑石支持）租用约 375MW TPU 算力，约占 Crux 明年计划容量的 75%，另一笔谷歌云容量交易规模相近。TPU 正在成为英伟达之外的主力算力来源。机会：多加速器（GPU/TPU）推理迁移与成本对比工具。",
+   "links": [
+    "https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg",
+    "https://www.techmeme.com/261202/p35"
+   ],
+   "topic": "meta-crux-tpu-lease",
+   "firstSeen": "2026-12-03T04:42:15+08:00"
   }
  ],
- "lastChecked": "2026-12-03T04:32:50+08:00"
+ "lastChecked": "2026-12-03T04:42:15+08:00"
 }
