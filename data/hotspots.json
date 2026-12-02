@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T09:17:04+08:00",
+ "lastUpdated": "2026-12-02T10:27:49+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -60319,7 +60319,30 @@
    ],
    "topic": "rightnow-mini-inkling-open-source",
    "firstSeen": "2026-12-02T09:17:04+08:00"
+  },
+  {
+   "id": "76a4a99a07",
+   "title": "The Sandbox 上线 Sandbox Studio：用 Claude、Gemini 等现成 AI 工具写 TypeScript，两小时内把想法做成可链接分享的多人游戏",
+   "summary": "The Sandbox 发布免费 AI 游戏创作平台 Sandbox Studio：AI 智能体在游戏编辑器里写代码，还能亲自试玩刚做好的游戏来验证实现；平台自带服务器、托管、匹配与分发，做好的多人游戏发一个链接即可在任意浏览器（含手机）游玩，并可从第一版就开始售卖，上线时已有 230 多款游戏。信号：「AI 写游戏 + 平台包办多人后端与分发」降低小游戏发布门槛，玩法模板、AI 游戏教程与小团队快速出品有机会。",
+   "links": [
+    "https://x.com/i/status/2127784795832725669",
+    "https://x.com/i/status/2127789943871455612",
+    "https://sandbox.game"
+   ],
+   "topic": "the-sandbox-studio-ai-multiplayer",
+   "firstSeen": "2026-12-02T10:27:49+08:00"
+  },
+  {
+   "id": "5275c82aad",
+   "title": "Caveman 开源 Caveling-2-Mini：给 Inkling-2-Mini 做后训练去掉「反复自检」，推理 token 少 43%、准确率不降、答案快约 1.7 倍",
+   "summary": "Caveman 以 Apache-2.0 在 Hugging Face 开源 Caveling-2-Mini，基于 Thinking Machines 的 Inkling-2-Mini（26B 总参数、3.4B 激活、1M 上下文）后训练，专门去掉重复自检和死胡同式推理：xhigh 档在 9 项基准上保留 100.5% 准确率、推理 token 减少 43.1%，未训练过的视觉基准输出 token 少 54%，架构、分词器与聊天模板不变；登上 Hacker News 首页。信号：「治过度思考」成为开源小模型新优化方向，低延迟本地推理与按 token 计费场景有机会。",
+   "links": [
+    "https://caveman.so/news/introducing-caveling-2-mini",
+    "https://news.ycombinator.com/item?id=50721160"
+   ],
+   "topic": "caveling-2-mini-less-overthinking",
+   "firstSeen": "2026-12-02T10:27:49+08:00"
   }
  ],
- "lastChecked": "2026-12-02T09:17:04+08:00"
+ "lastChecked": "2026-12-02T10:27:49+08:00"
 }
