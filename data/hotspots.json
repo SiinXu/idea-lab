@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T07:25:17+08:00",
+ "lastUpdated": "2026-12-03T08:09:14+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61445,7 +61445,18 @@
    ],
    "topic": "templeos-elijah-holyc-llm",
    "firstSeen": "2026-12-03T07:25:17+08:00"
+  },
+  {
+   "id": "2a6b847d34",
+   "title": "马克龙在巴黎召开 Tech Creators Summit：空客、ASML、宝马、Mistral、SAP、西门子等与冯德莱恩齐聚，承诺联手建算力、芯片与工业 AI，摆脱对中美依赖",
+   "summary": "12 月 2 日法国总统马克龙在巴黎召集欧洲科技与工业巨头（空客、ASML、宝马、爱立信、Mistral AI、诺基亚、SAP、西门子）及欧委会主席冯德莱恩，宣布在算力基础设施、芯片设计和工业 AI 项目上协作，目标到 2030–2035 年为欧洲新增约 1500 亿欧元 GDP。马克龙称「我们可以赢下这场竞赛」，冯德莱恩强调欧洲的工程能力与高质量工业数据，并推出工业 AI 蓝图；也有声音质疑欧洲的资金与执行力。机会：面向欧洲制造业的工业 AI 落地服务、主权 AI / 数据合规方案。",
+   "links": [
+    "https://x.com/EmmanuelMacron/status/2128222605509533934",
+    "https://x.com/vonderleyen/status/2128195768385237184"
+   ],
+   "topic": "paris-tech-creators-summit-eu-ai",
+   "firstSeen": "2026-12-03T08:09:14+08:00"
   }
  ],
- "lastChecked": "2026-12-03T07:25:17+08:00"
+ "lastChecked": "2026-12-03T08:09:14+08:00"
 }
