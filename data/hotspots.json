@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T08:09:14+08:00",
+ "lastUpdated": "2026-12-03T09:34:52+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61456,7 +61456,18 @@
    ],
    "topic": "paris-tech-creators-summit-eu-ai",
    "firstSeen": "2026-12-03T08:09:14+08:00"
+  },
+  {
+   "id": "6f61a8beab",
+   "title": "Variant UI 团队发布设计模型 Gestalt：先构思设计再指挥一组编程模型实现，盲测 Elo 1931、对职业设计师胜率约 90%，正在 X 上直播 12 小时现场接单出稿",
+   "summary": "Gestalt 主打「创意优先而非写代码优先」：先思考、探索设计方向，再调度多个编程模型把方案做出来。据介绍，在数十位专家参与的盲测中它在布局、视觉与品牌一致性上胜过 Claude 等模型，Elo 达 1931，对职业设计师胜率约 90%。发布后团队开启 12 小时直播，按评论区需求现场生成界面与落地页，有人建议多展示其思考过程。机会：AI 设计稿 → 代码的一站式落地页服务、面向小商家的「AI 设计师」订阅、设计评测与提示词模板。",
+   "links": [
+    "https://x.com/bnj/status/2128237377483350340",
+    "https://x.com/i/broadcasts/2BlqpZKAQbdZbL"
+   ],
+   "topic": "variant-gestalt-design-model",
+   "firstSeen": "2026-12-03T09:34:52+08:00"
   }
  ],
- "lastChecked": "2026-12-03T08:09:14+08:00"
+ "lastChecked": "2026-12-03T09:34:52+08:00"
 }
