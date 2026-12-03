@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T11:46:57+08:00",
+ "lastUpdated": "2026-12-03T15:05:41+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61609,7 +61609,198 @@
    ],
    "topic": "california-saas-sales-tax-2027-sb122",
    "firstSeen": "2026-12-03T11:46:57+08:00"
+  },
+  {
+   "id": "891bfd8996",
+   "title": "Show HN: Pine – AI agents that react to events, not just chat",
+   "summary": "Hacker News · 2 points · Show HN: Pine – AI agents that react to events, not just chat",
+   "links": [
+    "https://pine.pmnd.re/",
+    "https://news.ycombinator.com/item?id=50731924"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
+  },
+  {
+   "id": "d98472028d",
+   "title": "wrong-nebula/forma — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo",
+   "summary": "GitHub · 1917 stars · A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "links": [
+    "https://github.com/wrong-nebula/forma"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
+  },
+  {
+   "id": "2f4589b910",
+   "title": "mxhm11cr/WSM — Run macOS applications on your Windows desktop, with a background runtime and in",
+   "summary": "GitHub · 1192 stars · Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+   "links": [
+    "https://github.com/mxhm11cr/WSM"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
+  },
+  {
+   "id": "080dd63b3c",
+   "title": "paipiange/uncensored-nsfw-ai-zh — 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+   "summary": "GitHub · 968 stars · 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+   "links": [
+    "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
+  },
+  {
+   "id": "1620cb5b6d",
+   "title": "finiteloop/truss — Truss is a programming language designed for agent-written software",
+   "summary": "GitHub · 652 stars · Truss is a programming language designed for agent-written software",
+   "links": [
+    "https://github.com/finiteloop/truss"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
+  },
+  {
+   "id": "17db52fb29",
+   "title": "Root0ne/gguf-radar — Checks LLM model files for hidden malware and poisoned chat templates without ru",
+   "summary": "GitHub · 631 stars · Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+   "links": [
+    "https://github.com/Root0ne/gguf-radar"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
+  },
+  {
+   "id": "74bc230384",
+   "title": "ReTerryDavis/ReVIctory",
+   "summary": "GitHub · 612 stars",
+   "links": [
+    "https://github.com/ReTerryDavis/ReVIctory"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
+  },
+  {
+   "id": "c3f312f285",
+   "title": "Futureppo/fuck_baidunetdisk — 去你妈的限速，百度网盘不限速下载！",
+   "summary": "GitHub · 566 stars · 去你妈的限速，百度网盘不限速下载！",
+   "links": [
+    "https://github.com/Futureppo/fuck_baidunetdisk"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
+  },
+  {
+   "id": "875858c27d",
+   "title": "forguse/ref-to-pptx-skill — Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill",
+   "summary": "GitHub · 543 stars · Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill",
+   "links": [
+    "https://github.com/forguse/ref-to-pptx-skill"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
+  },
+  {
+   "id": "5c77c8b3af",
+   "title": "mocasus/unprompted — Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG a",
+   "summary": "GitHub · 532 stars · Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+   "links": [
+    "https://github.com/mocasus/unprompted"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
+  },
+  {
+   "id": "bd8afeec1c",
+   "title": "是否要离婚",
+   "summary": "V2EX · 341 replies · 是否要离婚",
+   "links": [
+    "https://www.v2ex.com/t/1261774"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
+  },
+  {
+   "id": "0fbd1272ce",
+   "title": "大家会在街上怼烟人吗",
+   "summary": "V2EX · 118 replies · 大家会在街上怼烟人吗",
+   "links": [
+    "https://www.v2ex.com/t/1261648"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
+  },
+  {
+   "id": "b281d4ffe7",
+   "title": "公务员原来不能编程接私活啊",
+   "summary": "V2EX · 75 replies · 公务员原来不能编程接私活啊",
+   "links": [
+    "https://www.v2ex.com/t/1261765"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
+  },
+  {
+   "id": "febb3f0174",
+   "title": "给孩子买的衣服，可能是狗穿过的...",
+   "summary": "V2EX · 68 replies · 给孩子买的衣服，可能是狗穿过的...",
+   "links": [
+    "https://www.v2ex.com/t/1261793"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
+  },
+  {
+   "id": "ec86c1c8a2",
+   "title": "还有未来吗？",
+   "summary": "V2EX · 65 replies · 还有未来吗？",
+   "links": [
+    "https://www.v2ex.com/t/1261839"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
+  },
+  {
+   "id": "4484c2126a",
+   "title": "uu 远程平替有了吗，会自动打洞的那种？",
+   "summary": "V2EX · 63 replies · uu 远程平替有了吗，会自动打洞的那种？",
+   "links": [
+    "https://www.v2ex.com/t/1261769"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
+  },
+  {
+   "id": "a98815c57d",
+   "title": "菊花一紧！千万别随便退登你的谷歌老号！",
+   "summary": "V2EX · 56 replies · 菊花一紧！千万别随便退登你的谷歌老号！",
+   "links": [
+    "https://www.v2ex.com/t/1261776"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
+  },
+  {
+   "id": "65a7eb9cad",
+   "title": "🎉 新站正式上线｜[阿姆斯特 AI] 今日注册可领体验金",
+   "summary": "V2EX · 53 replies · 🎉 新站正式上线｜[阿姆斯特 AI] 今日注册可领体验金",
+   "links": [
+    "https://www.v2ex.com/t/1261777"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
+  },
+  {
+   "id": "7549287999",
+   "title": "大家常年开 tun 吗，还是只是偶尔开一下？",
+   "summary": "V2EX · 49 replies · 大家常年开 tun 吗，还是只是偶尔开一下？",
+   "links": [
+    "https://www.v2ex.com/t/1261805"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-03T15:05:41+08:00"
   }
  ],
- "lastChecked": "2026-12-03T11:46:57+08:00"
+ "lastChecked": "2026-12-03T15:05:41+08:00"
 }
