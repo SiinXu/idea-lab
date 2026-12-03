@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T10:43:12+08:00",
+ "lastUpdated": "2026-12-03T11:02:05+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61555,7 +61555,39 @@
    ],
    "topic": "hermes-desktop-redesign-v0-23-6",
    "firstSeen": "2026-12-03T10:43:12+08:00"
+  },
+  {
+   "id": "5441e657f6",
+   "title": "Meta 发售首款 Muse 专属硬件 Muse Charm：钥匙扣大小的 5G 小设备，不用手机就能直接跟 AI 智能体对话，售价 299 美元含一年 Verizon 流量",
+   "summary": "扎克伯格亲自预热，Muse Charm 12 月 1 日起通过 Muse App 开售并进 Meta 门店：带小屏和可爱头像，续航 24 小时，内置实时语音模型，可揣兜里或挂在钥匙上，独立联网执行任务。是继 iMessage 接入、购物代下单之后 Muse 智能体往「离开手机」再走一步。机会：AI 随身硬件配件与周边、面向老人和孩子的「语音智能体」使用场景教程、Muse 任务模板。",
+   "links": [
+    "https://x.com/niccruzpatane/status/2127834808256794786",
+    "https://x.com/finkd/status/2127817557554143561"
+   ],
+   "topic": "meta-muse-charm-device",
+   "firstSeen": "2026-12-03T11:02:05+08:00"
+  },
+  {
+   "id": "5bcfefdaca",
+   "title": "Xbox 向所有开发者开放工具链：新着色器编译器提速 4–5 倍、免费 PlayFab 后端，新 Xbox CLI 支持 JSON 输出并自带给 AI 智能体用的 skill 指南",
+   "summary": "Xbox 负责人宣布「让用 Xbox 开发更容易」的第一步：引入 AMD FSR 4.1.2 / Lite，新着色器编译器编译快 4–5 倍、运行时性能最高提升 16%，免费提供 PlayFab 匹配等后端服务。新 Xbox CLI 可在终端发起试玩测试，任何命令都能返回 JSON，xbox --skill 会按已安装版本给智能体一份使用指南，成就等服务配置可「配置即代码」。机会：独立游戏的 AI 智能体发版流水线、Xbox CLI 教程与模板。",
+   "links": [
+    "https://x.com/asha_shar/status/2128202307942908195",
+    "https://x.com/scottvanvliet/status/2128218314711400860"
+   ],
+   "topic": "xbox-dev-tools-cli-agent-skill",
+   "firstSeen": "2026-12-03T11:02:05+08:00"
+  },
+  {
+   "id": "64538ec300",
+   "title": "Replit 全公司默认切到 Gemini 4 Neon：总裁称两周内获全员一致信任，已成为构建 Replit 和日常运营的主力模型",
+   "summary": "Replit 联合创始人 Michele Catasta 表示，2026 年模型发布接连不断，但只有 Gemini 4 Neon 在两周内赢得全公司一致信任，今早起把所有人默认切换到 Neon。Neon 定位在更深的 Gemini 4 Carbon 与更快的 Hydrogen 之间，主打编程、调试和智能体工作流，可调节思考强度。机会：模型选型对比与成本测算工具、基于 Neon 的编程智能体工作流模板。",
+   "links": [
+    "https://x.com/pirroh/status/2128174767408889905"
+   ],
+   "topic": "replit-default-gemini-4-neon",
+   "firstSeen": "2026-12-03T11:02:05+08:00"
   }
  ],
- "lastChecked": "2026-12-03T10:43:12+08:00"
+ "lastChecked": "2026-12-03T11:02:05+08:00"
 }
