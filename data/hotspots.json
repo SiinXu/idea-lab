@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T11:14:42+08:00",
+ "lastUpdated": "2026-12-03T11:46:57+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61597,7 +61597,19 @@
    ],
    "topic": "oxford-word-of-year-2026-slopaganda",
    "firstSeen": "2026-12-03T11:14:42+08:00"
+  },
+  {
+   "id": "fc0447271a",
+   "title": "加州 2027 年 1 月 1 日起对 SaaS 和数字产品征收销售税（约 7.25%–11.25%）：SB 122 把远程访问软件纳入「有形个人财产」，境外卖家也要注册代收",
+   "summary": "加州税务局 CDTFA 指南显示，SB 122（2026 年第 23 章）把数字产品——无论实体介质、下载还是远程访问——都纳入征税范围，包括 SaaS 订阅；IaaS / PaaS 基础设施、定制软件与服务除外。卖给加州客户的零售商（包括州外卖家）可能需要向 CDTFA 注册、申报并代收税款；单个客户 2027 年远程访问采购超过 500 万美元时，纳税义务转给客户。Variant 创始人 bnj 等独立开发者在 X 上惊呼「怎么漏看了」。机会：面向独立开发者 / 小 SaaS 的加州销售税自查与合规工具、订阅定价含税调整模板、Stripe Tax 等配置教程。",
+   "links": [
+    "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/",
+    "https://cdtfa.ca.gov/formspubs/L1036.pdf",
+    "https://x.com/bnj/status/2127880659486265832"
+   ],
+   "topic": "california-saas-sales-tax-2027-sb122",
+   "firstSeen": "2026-12-03T11:46:57+08:00"
   }
  ],
- "lastChecked": "2026-12-03T11:14:42+08:00"
+ "lastChecked": "2026-12-03T11:46:57+08:00"
 }
