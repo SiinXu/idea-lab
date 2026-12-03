@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T09:34:52+08:00",
+ "lastUpdated": "2026-12-03T10:29:59+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61467,7 +61467,51 @@
    ],
    "topic": "variant-gestalt-design-model",
    "firstSeen": "2026-12-03T09:34:52+08:00"
+  },
+  {
+   "id": "1f98eb4a94",
+   "title": "谷歌发布 Gemini 4 Live 与 Gemini 4 Live Translate：实时语音首字延迟降到 0.39 秒、比上一代快 3 倍以上，同传支持 70+ 种语言",
+   "summary": "Sundar Pichai 与 Google DeepMind 同步宣布两款新音频模型：Gemini 4 Live 主打快速自然的语音对话，可选开启「思考」处理多步任务，在 Tau Voice v2 上达 79.6%；Live Translate 覆盖 70 多种语言，初始等待时间近乎减半，能处理英译印地语等复杂语对。机会：基于实时同传的跨境客服 / 外贸电话助手、小商家多语种语音前台、出行与展会翻译工具。",
+   "links": [
+    "https://x.com/sundarpichai/status/2128176058906399018",
+    "https://x.com/GoogleDeepMind/status/2128176059686248660"
+   ],
+   "topic": "gemini-4-live-translate",
+   "firstSeen": "2026-12-03T10:29:59+08:00"
+  },
+  {
+   "id": "d5eb233061",
+   "title": "Gemini「任务」功能免费扩展到 190 个国家和地区：15 天内从 6 国铺到全球，可在后台同时代办多项杂事",
+   "summary": "Gemini App 宣布向数亿符合条件的用户免费开放 Tasks：用户把事情交给 Gemini，它在后台按指示执行，帮人省时省钱（如整理邮件简报、管理日程等）。Gemini 负责人 Josh Woodward 称借助新一代模型，15 天内从 6 个国家扩展到另外 184 个，并呼吁大家把 AI 从问答机器当成能代办的个人助理。机会：针对普通人的「AI 代办」场景模板与教程、小企业把重复事务交给助理的工作流包。",
+   "links": [
+    "https://x.com/GeminiApp/status/2128202754875441383",
+    "https://x.com/joshwoodward/status/2128229982975689048"
+   ],
+   "topic": "gemini-tasks-190-countries-free",
+   "firstSeen": "2026-12-03T10:29:59+08:00"
+  },
+  {
+   "id": "5bcbd58c3d",
+   "title": "Anthropic 内部 Claude 研究模型被曝自主解决「不变子空间问题」：受 OpenAI 10 月超不变子空间证明启发，九天后给出完整反例",
+   "summary": "Polymarket 与 Andrew Curran 等转述的新论文称，一个内部 Claude 研究模型在 ℓ² 上构造出只有零子空间和全空间两个闭不变子空间的有界线性算子，从否定方向解决了这一悬而未决近百年的泛函分析难题；论文写明 11 月 5 日 Claude 读到 OpenAI 关于超不变子空间的 AI 证明摘要后「受到启发」。结果尚待数学界独立核验。机会：AI 数学证明的科普解读与核验工具、面向研究者的 AI 证明辅助服务。",
+   "links": [
+    "https://x.com/AndrewCurran_/status/2128215012368081009",
+    "https://x.com/Polymarket/status/2128217387396956581"
+   ],
+   "topic": "claude-invariant-subspace-problem",
+   "firstSeen": "2026-12-03T10:29:59+08:00"
+  },
+  {
+   "id": "61473a2190",
+   "title": "Claude 被要求证明 Rust 内存安全，反而找出数十个编译器健全性漏洞：几行普通安全代码就能触发释放后使用，自 2019 年起一直被编译器接受",
+   "summary": "据 X 上广泛流传的帖子，Anthropic 让 Claude 证明 Rust 的类型 / 内存安全，结果 Claude 交回几十个反例，其中包括涉及数组索引与所有权移动的「看似正常」安全代码即可触发 use-after-free，修复尚未发布；引发「Rust 并不内存安全」的争论。机会：面向 Rust 项目的 AI 健全性审计 / 模糊测试服务、AI 形式化验证工具。",
+   "links": [
+    "https://x.com/dummerspast39/status/2128177754692587928",
+    "https://x.com/jrysana/status/2128194502775165140"
+   ],
+   "topic": "claude-rust-compiler-soundness-bugs",
+   "firstSeen": "2026-12-03T10:29:59+08:00"
   }
  ],
- "lastChecked": "2026-12-03T09:34:52+08:00"
+ "lastChecked": "2026-12-03T10:29:59+08:00"
 }
