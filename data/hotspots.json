@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T10:29:59+08:00",
+ "lastUpdated": "2026-12-03T10:43:12+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61511,7 +61511,51 @@
    ],
    "topic": "claude-rust-compiler-soundness-bugs",
    "firstSeen": "2026-12-03T10:29:59+08:00"
+  },
+  {
+   "id": "5007d7ecca",
+   "title": "Perplexity 披露两周攻防：攻击者用自主 AI 智能体狂刷请求偷 Amazon Bedrock 凭证，峰值 13 分钟约 4.8 万次，被其 AI 全部拦下并反查出另外两家受害公司",
+   "summary": "Perplexity CEO Aravind Srinivas 与官方博客称，10 月底至 11 月初有攻击者用开源智能体框架连续两周自动化探测，目标是窃取 Bedrock 云凭证以白嫖前沿模型算力。Perplexity 的 Computer 智能体拦截了所有尝试，并顺着探测流量追到攻击者服务器，发现另有两家公司正遭攻击。机会：面向中小 SaaS 的「AI 智能体攻击」检测与蜜罐服务、云凭证泄露自查清单与告警工具。",
+   "links": [
+    "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+    "https://x.com/AravSrinivas/status/2128185898470908147"
+   ],
+   "topic": "perplexity-autonomous-ai-attacker-bedrock",
+   "firstSeen": "2026-12-03T10:43:12+08:00"
+  },
+  {
+   "id": "49dd547c55",
+   "title": "富士康在台交所公告遭网络攻击：黑客组织 WhiteArmor 声称窃取 55GB 数据并索要 1500 万美元比特币赎金",
+   "summary": "富士康（鸿海）表示部分集团系统遭攻击，受影响服务器已隔离、营运正常、无重大财务影响。WhiteArmor 声称窃取的文件包括中国身份证号、20 多万份求职者记录、约 2 万条供应商信息与工厂门禁记录，并在暗网放出样本。机会：制造业供应链数据泄露监测、面向工厂与供应商的勒索防护与应急演练服务。",
+   "links": [
+    "https://x.com/dnystedt/status/2128284053996810595",
+    "https://x.com/HormuzLetter/status/2128278968067600798"
+   ],
+   "topic": "foxconn-whitearmor-cyberattack-ransom",
+   "firstSeen": "2026-12-03T10:43:12+08:00"
+  },
+  {
+   "id": "6de323f7da",
+   "title": "南华早报：多位中国 AI 界重要人物在香港论坛表态，反对跟随 OpenAI 和 Anthropic 呼吁「放慢前沿 AI」，警告中国不应无谓减速",
+   "summary": "在 Altman 与 Amodei 接连发文主张为前沿 AI 设速度上限、政府测试等规则后，据《南华早报》报道，香港一场论坛上的中国 AI 专家明确拒绝放缓，认为中国 AI 产业不应不必要地减速。中美在 AI 节奏与监管上的分歧进一步公开化。机会：中美 AI 政策对比追踪与解读内容、出海企业的合规与风险简报。",
+   "links": [
+    "https://x.com/spectatorindex/status/2128303774963990905",
+    "https://x.com/WatcherGuru/status/2128301495992881595"
+   ],
+   "topic": "china-ai-experts-reject-slowdown-hk-forum",
+   "firstSeen": "2026-12-03T10:43:12+08:00"
+  },
+  {
+   "id": "10e26731ca",
+   "title": "Hermes 智能体桌面端全面改版：新首页、智能体与会话合一的侧边栏、持久工作区，v0.23.6 新增定时任务收件箱与 /loop --forever",
+   "summary": "开源智能体 Hermes 的桌面端重设计已合入主分支（切到「每次提交」更新即可抢先用），重做导航，专注管理多个智能体及其进行中的工作。稳定版 v0.23.6 同步上线：定时任务结果进入桌面与网页端的新收件箱，可直接接着对话；/loop --forever 在同一聊天中按定时无限重跑提示词；/mute 静音。机会：Hermes 常驻智能体的场景模板与教程、定时任务 + 收件箱的工作流包。",
+   "links": [
+    "https://x.com/HermesWatcher/status/2128179789261607286",
+    "https://x.com/HermesWatcher/status/2128240311898116197"
+   ],
+   "topic": "hermes-desktop-redesign-v0-23-6",
+   "firstSeen": "2026-12-03T10:43:12+08:00"
   }
  ],
- "lastChecked": "2026-12-03T10:29:59+08:00"
+ "lastChecked": "2026-12-03T10:43:12+08:00"
 }
