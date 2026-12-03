@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T11:02:05+08:00",
+ "lastUpdated": "2026-12-03T11:14:42+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -61587,7 +61587,17 @@
    ],
    "topic": "replit-default-gemini-4-neon",
    "firstSeen": "2026-12-03T11:02:05+08:00"
+  },
+  {
+   "id": "2260a44bab",
+   "title": "牛津大学出版社公布 2026 年度词「Slopaganda」（AI 垃圾宣传）：击败 doomerism、microdrama、post-literate，用量一年暴涨约 1300%",
+   "summary": "牛津将其定义为「用生成式 AI 批量制作、在网上广泛传播的低质量宣传内容」，入围词还有「末日论（doomerism）」「微短剧（microdrama）」「后识字时代（post-literate）」。继韦氏 11 月收录该词后，AI 垃圾内容疲劳再次成为大众话题，X 上不少人借此吐槽 AI 水军和机器人回复。机会：AI 生成内容识别 / 打标工具、面向品牌的「真人可信内容」认证与创作服务、反 AI 垃圾的信息过滤订阅。",
+   "links": [
+    "https://x.com/Dexerto/status/2128323493301293397"
+   ],
+   "topic": "oxford-word-of-year-2026-slopaganda",
+   "firstSeen": "2026-12-03T11:14:42+08:00"
   }
  ],
- "lastChecked": "2026-12-03T11:02:05+08:00"
+ "lastChecked": "2026-12-03T11:14:42+08:00"
 }
