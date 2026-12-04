@@ -310,7 +310,29 @@
 "https://github.com/kenzamn/lily": "h0edab3872",
 "https://github.com/henglie/evihcra": "h7602020f2",
 "https://github.com/jamesdimachkie/make-the-film": "h93d62dcc3",
-"https://github.com/gta-vi-port-download/.github": "he56b39a64"
+"https://github.com/gta-vi-port-download/.github": "he56b39a64",
+"https://gotpqc.com": "h475303b21",
+"https://blog.hboeck.de/archives/910-how-i-almost-found-the-emudhra-d4-private-key.html": "h786e8d265",
+"https://reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai": "hfd55e5d2d",
+"https://righto.com/2017/08/inside-fake-ram-chip-i-found-something.html": "h12b1e12af",
+"https://timdbg.com/posts/dbgos-actor-model": "h6d1c89afe",
+"https://melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit": "hc2802f3d8",
+"https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j": "hca0a7fe17",
+"https://tornikeo.com/avoiding-embarrassment": "hf101464c3",
+"https://theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off": "hf51f5f4df",
+"https://tarides.com/blog/2026-11-26-wax": "hf5bb61af0",
+"https://plaintextaccounting.org": "h067f23c4e",
+"https://noemamag.com/intellectual-debt-after-generative-ai": "h25e8d7178",
+"https://teodordermendzhiev.com/writing/why-arent-we-working-less": "h0a151bd7b",
+"https://bexx.io/post/future-of-software-is-open-source": "h0b76e0d29",
+"https://reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04": "hbdfacb07e",
+"https://v2ex.com/t/1262104": "cdcd36a7a7",
+"https://v2ex.com/t/1262079": "801389479b",
+"https://v2ex.com/t/1262166": "118495fce9",
+"https://v2ex.com/t/1262118": "39af16c3b3",
+"https://v2ex.com/t/1262138": "7c50dca30c",
+"https://bleacherreport.com/articles/25541225-chip-kelly-reportedly-linked-oregon-oc-job-dan-lannings-coaching-staff": "h608becd26",
+"https://github.com/sarvarbekabdupattoyev/dictator-win": "360e890db0"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -1852,6 +1874,116 @@
 "title": "GTA-VI-Port-Download/.github — Grand Theft Auto VI takes players to Leonida, a fictional state inspired by Florida, where sun-soaked coastlines meet cr",
 "link": "https://github.com/GTA-VI-Port-Download/.github",
 "first": "2026-12-04T06:00:00Z"
+},
+"h475303b21": {
+"title": "Got PQC?",
+"link": "https://www.gotpqc.com",
+"first": "2026-12-04T15:00:00Z"
+},
+"h786e8d265": {
+"title": "How I almost found the eMudhra d=4 Private Key",
+"link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+"first": "2026-12-04T15:00:00Z"
+},
+"hfd55e5d2d": {
+"title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+"link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+"first": "2026-12-04T15:00:00Z"
+},
+"h12b1e12af": {
+"title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
+"link": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
+"first": "2026-12-04T15:00:00Z"
+},
+"h6d1c89afe": {
+"title": "An OS with no threads: The Actor Model",
+"link": "https://www.timdbg.com/posts/dbgos-actor-model/",
+"first": "2026-12-04T15:00:00Z"
+},
+"hc2802f3d8": {
+"title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+"link": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+"first": "2026-12-04T15:00:00Z"
+},
+"hca0a7fe17": {
+"title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+"link": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+"first": "2026-12-04T15:00:00Z"
+},
+"hf101464c3": {
+"title": "Avoiding embarrassment is getting expensive",
+"link": "https://tornikeo.com/avoiding-embarrassment/",
+"first": "2026-12-04T15:00:00Z"
+},
+"hf51f5f4df": {
+"title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+"link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+"first": "2026-12-04T15:00:00Z"
+},
+"hf5bb61af0": {
+"title": "Wax: A User-Friendly Syntax for WebAssembly",
+"link": "https://tarides.com/blog/2026-11-26-wax/",
+"first": "2026-12-04T15:00:00Z"
+},
+"h067f23c4e": {
+"title": "Plain Text Accounting",
+"link": "https://plaintextaccounting.org/",
+"first": "2026-12-04T15:00:00Z"
+},
+"h25e8d7178": {
+"title": "Intellectual Debt After Generative AI",
+"link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+"first": "2026-12-04T15:00:00Z"
+},
+"h0a151bd7b": {
+"title": "Why Aren't We Working Less?",
+"link": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+"first": "2026-12-04T15:00:00Z"
+},
+"h0b76e0d29": {
+"title": "Future of Software Is Open Source",
+"link": "https://bexx.io/post/future-of-software-is-open-source/",
+"first": "2026-12-04T15:00:00Z"
+},
+"hbdfacb07e": {
+"title": "US economy unexpectedly loses jobs in November with unemployment rate at 4%",
+"link": "https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/",
+"first": "2026-12-04T15:00:00Z"
+},
+"cdcd36a7a7": {
+"title": "Token 滞销，领福利啦！",
+"link": "https://www.v2ex.com/t/1262104",
+"first": "2026-12-04T15:00:00Z"
+},
+"801389479b": {
+"title": "又要到周末了，大家周末又啥安排",
+"link": "https://www.v2ex.com/t/1262079",
+"first": "2026-12-04T15:00:00Z"
+},
+"118495fce9": {
+"title": "workbuddy 这种中转产品的优势在哪？",
+"link": "https://www.v2ex.com/t/1262166",
+"first": "2026-12-04T15:00:00Z"
+},
+"39af16c3b3": {
+"title": "曾经的朋友都渐行渐远了",
+"link": "https://www.v2ex.com/t/1262118",
+"first": "2026-12-04T15:00:00Z"
+},
+"7c50dca30c": {
+"title": "假如公司要求程序员签团播协议，每天直播写代码 8 小时，合法吗",
+"link": "https://www.v2ex.com/t/1262138",
+"first": "2026-12-04T15:00:00Z"
+},
+"h608becd26": {
+"title": "chip kelly",
+"link": "https://bleacherreport.com/articles/25541225-chip-kelly-reportedly-linked-oregon-oc-job-dan-lannings-coaching-staff",
+"first": "2026-12-04T15:00:00Z"
+},
+"360e890db0": {
+"title": "sarvarbekabdupattoyev/dictator-win — Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under y",
+"link": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+"first": "2026-12-04T15:00:00Z"
 }
 }
 }
