@@ -265,7 +265,52 @@
 "https://github.com/nebusec/artexpot": "h7ff8bbf20",
 "https://github.com/vix0e0e/victory-lite": "h0c506cb5d",
 "https://github.com/swordpdf/ps5-mvfg": "hc672ec9d1",
-"https://github.com/3kh0/portal-2": "hc32489a36"
+"https://github.com/3kh0/portal-2": "hc32489a36",
+"https://blog.google/security/keeping-https-connections-safe-in-chrome": "habb531f43",
+"https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10": "h2a7b6cbaf",
+"https://drawsolve.com/blog/building-with-ai": "h6adc200fb",
+"https://huggingface.co/qwen/qwen4-35b-a3b": "hd50114473",
+"https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html": "he320273d0",
+"https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090": "h68bf163bb",
+"https://superlogical.com/updates/rex-available-to-everyone": "h3d6cda521",
+"https://blog.cloudflare.com/project-quantum-leap": "h81b772761",
+"https://tailscale.com/blog/pqc-key-exchange": "h7a1fb5cf2",
+"https://futurism.com/artificial-intelligence/openai-financial-trouble": "h0f95fa92e",
+"https://github.com/minimax-ai/minimax-m4": "6d680a4da8",
+"https://github.com/pihedy/laravel-cobol": "h28f674e09",
+"https://openeurollm.eu/blog/prelude-announcement": "h27013ee30",
+"https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901": "h236ba2972",
+"https://thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding": "hf1a5d9770",
+"https://hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler": "h7469b9904",
+"https://daemonology.net/blog/2026-12-02-launching-s3-wormhole.html": "h5a83eecd5",
+"https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous": "hffda7fc2e",
+"https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings": "hc1c8b7e0b",
+"https://politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031": "hd750ce1ee",
+"https://bfl.ai/blog/flux-3-1": "h60c467420",
+"https://ctlogs.dev": "hb772daa85",
+"https://claude.com/resources/articles/introducing-personal-finance-in-claude": "claude-personal-finance-beta-2026-11",
+"https://nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html": "habd6c8f83",
+"https://latacora.com/blog/post-quantum-right-answers-december-2026": "h00bd33aba",
+"https://harmful.cat-v.org/software": "h9af87934e",
+"https://nixos.org/blog/announcements/2026/nixos-2611": "hc52c004cb",
+"https://playground.archlang.uk": "hb80d2bd8c",
+"https://github.com/adriantips/boltossource": "h69123d7d0",
+"https://v2ex.com/t/1262024": "c899c23097",
+"https://v2ex.com/t/1261913": "20208b9e75",
+"https://v2ex.com/t/1261947": "1a9ed8bb1b",
+"https://v2ex.com/t/1261967": "83498eafd3",
+"https://v2ex.com/t/1262135": "789dd2aee7",
+"https://v2ex.com/t/1262069": "28176427cd",
+"https://v2ex.com/t/1262003": "ba4607cbd1",
+"https://v2ex.com/t/1262039": "06590d3c3d",
+"https://github.com/luka0x12/lyra": "3af0c8ff07",
+"https://github.com/lumineresearch/lumine2": "53f76383a8",
+"https://github.com/rx-003/g1-multiline-research": "he9d6a5b28",
+"https://github.com/rparagon/launcher-do-rafa": "h90bb510f5",
+"https://github.com/kenzamn/lily": "h0edab3872",
+"https://github.com/henglie/evihcra": "h7602020f2",
+"https://github.com/jamesdimachkie/make-the-film": "h93d62dcc3",
+"https://github.com/gta-vi-port-download/.github": "he56b39a64"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -1582,6 +1627,231 @@
 "title": "3kh0/portal-2 — The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source ",
 "link": "https://github.com/3kh0/portal-2",
 "first": "2026-12-03T07:00:00Z"
+},
+"habb531f43": {
+"title": "Keeping HTTPS Connections Safe in Chrome",
+"link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+"first": "2026-12-04T06:00:00Z"
+},
+"h2a7b6cbaf": {
+"title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+"link": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+"first": "2026-12-04T06:00:00Z"
+},
+"h6adc200fb": {
+"title": "I quit big tech to build with AI",
+"link": "https://drawsolve.com/blog/building-with-ai",
+"first": "2026-12-04T06:00:00Z"
+},
+"hd50114473": {
+"title": "Qwen4-35B-A3B",
+"link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+"first": "2026-12-04T06:00:00Z"
+},
+"he320273d0": {
+"title": "How far behind are open-weight models?",
+"link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+"first": "2026-12-04T06:00:00Z"
+},
+"h68bf163bb": {
+"title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+"link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+"first": "2026-12-04T06:00:00Z"
+},
+"h3d6cda521": {
+"title": "Rex is now available to everyone",
+"link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+"first": "2026-12-04T06:00:00Z"
+},
+"h81b772761": {
+"title": "Cloudflare will be fully post-quantum in 2027",
+"link": "https://blog.cloudflare.com/project-quantum-leap/",
+"first": "2026-12-04T06:00:00Z"
+},
+"h7a1fb5cf2": {
+"title": "Post-quantum key exchange in Tailscale v1.106",
+"link": "https://tailscale.com/blog/pqc-key-exchange",
+"first": "2026-12-04T06:00:00Z"
+},
+"h0f95fa92e": {
+"title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+"link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+"first": "2026-12-04T06:00:00Z"
+},
+"6d680a4da8": {
+"title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+"link": "https://github.com/MiniMax-AI/MiniMax-M4",
+"first": "2026-12-04T06:00:00Z"
+},
+"h28f674e09": {
+"title": "Laravel for COBOL",
+"link": "https://github.com/pihedy/laravel-cobol",
+"first": "2026-12-04T06:00:00Z"
+},
+"h27013ee30": {
+"title": "Prelude 9B open European model",
+"link": "https://openeurollm.eu/blog/prelude-announcement",
+"first": "2026-12-04T06:00:00Z"
+},
+"h236ba2972": {
+"title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+"link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+"first": "2026-12-04T06:00:00Z"
+},
+"hf1a5d9770": {
+"title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+"link": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+"first": "2026-12-04T06:00:00Z"
+},
+"h7469b9904": {
+"title": "Am I a developer or just a good Googler? (2013)",
+"link": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+"first": "2026-12-04T06:00:00Z"
+},
+"h5a83eecd5": {
+"title": "Launching S3 Wormhole",
+"link": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+"first": "2026-12-04T06:00:00Z"
+},
+"hffda7fc2e": {
+"title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+"link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+"first": "2026-12-04T06:00:00Z"
+},
+"hc1c8b7e0b": {
+"title": "Fingerprinting Chess Players by Their Move Timings",
+"link": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+"first": "2026-12-04T06:00:00Z"
+},
+"hd750ce1ee": {
+"title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+"link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+"first": "2026-12-04T06:00:00Z"
+},
+"h60c467420": {
+"title": "Flux 3.1 Image",
+"link": "https://bfl.ai/blog/flux-3-1",
+"first": "2026-12-04T06:00:00Z"
+},
+"hb772daa85": {
+"title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+"link": "https://ctlogs.dev/",
+"first": "2026-12-04T06:00:00Z"
+},
+"claude-personal-finance-beta-2026-11": {
+"title": "Personal Finance in Claude",
+"link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+"first": "2026-12-04T06:00:00Z"
+},
+"habd6c8f83": {
+"title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+"link": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+"first": "2026-12-04T06:00:00Z"
+},
+"h00bd33aba": {
+"title": "The post-quantum right answers for December 2026",
+"link": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+"first": "2026-12-04T06:00:00Z"
+},
+"h9af87934e": {
+"title": "All software sucks (2007)",
+"link": "https://harmful.cat-v.org/software/",
+"first": "2026-12-04T06:00:00Z"
+},
+"hc52c004cb": {
+"title": "NixOS 26.11",
+"link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+"first": "2026-12-04T06:00:00Z"
+},
+"hb80d2bd8c": {
+"title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+"link": "https://playground.archlang.uk/",
+"first": "2026-12-04T06:00:00Z"
+},
+"h69123d7d0": {
+"title": "Show HN: Custom X64-86 Operating System Written from Scratch",
+"link": "https://github.com/adriantips/boltossource",
+"first": "2026-12-04T06:00:00Z"
+},
+"c899c23097": {
+"title": "被阿里云封了，不光是封实例，账号也永封",
+"link": "https://www.v2ex.com/t/1262024",
+"first": "2026-12-04T06:00:00Z"
+},
+"20208b9e75": {
+"title": "非对称加密可能已经不安全，感觉 BTC 归零已经进入倒计时了",
+"link": "https://www.v2ex.com/t/1261913",
+"first": "2026-12-04T06:00:00Z"
+},
+"1a9ed8bb1b": {
+"title": "多年经验开发的面后感：现在开发在外行人眼里真的那么不值钱了吗？",
+"link": "https://www.v2ex.com/t/1261947",
+"first": "2026-12-04T06:00:00Z"
+},
+"83498eafd3": {
+"title": "便宜机场就是用的烧心",
+"link": "https://www.v2ex.com/t/1261967",
+"first": "2026-12-04T06:00:00Z"
+},
+"789dd2aee7": {
+"title": "年轻人的第一套房交作业！",
+"link": "https://www.v2ex.com/t/1262135",
+"first": "2026-12-04T06:00:00Z"
+},
+"28176427cd": {
+"title": "登录反重力要验证身份信息",
+"link": "https://www.v2ex.com/t/1262069",
+"first": "2026-12-04T06:00:00Z"
+},
+"ba4607cbd1": {
+"title": "下个月不会续订 Codex 了",
+"link": "https://www.v2ex.com/t/1262003",
+"first": "2026-12-04T06:00:00Z"
+},
+"06590d3c3d": {
+"title": "记一件路上看见的小事",
+"link": "https://www.v2ex.com/t/1262039",
+"first": "2026-12-04T06:00:00Z"
+},
+"3af0c8ff07": {
+"title": "luka0x12/Lyra — A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the f",
+"link": "https://github.com/luka0x12/Lyra",
+"first": "2026-12-04T06:00:00Z"
+},
+"53f76383a8": {
+"title": "LumineResearch/Lumine2",
+"link": "https://github.com/LumineResearch/Lumine2",
+"first": "2026-12-04T06:00:00Z"
+},
+"he9d6a5b28": {
+"title": "RX-003/g1-multiline-research — Google One 多商品订阅链路复现笔记：AI 可执行手册 + 踩坑清单",
+"link": "https://github.com/RX-003/g1-multiline-research",
+"first": "2026-12-04T06:00:00Z"
+},
+"h90bb510f5": {
+"title": "RParagon/Launcher-do-rafa — Launcher open-source que mantém o Victory NVIDIA atualizado (com backup das releases). Não inclui arquivos do jogo.",
+"link": "https://github.com/RParagon/Launcher-do-rafa",
+"first": "2026-12-04T06:00:00Z"
+},
+"h0edab3872": {
+"title": "Kenzamn/lily",
+"link": "https://github.com/Kenzamn/lily",
+"first": "2026-12-04T06:00:00Z"
+},
+"h7602020f2": {
+"title": "Henglie/Evihcra — 不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
+"link": "https://github.com/Henglie/Evihcra",
+"first": "2026-12-04T06:00:00Z"
+},
+"h93d62dcc3": {
+"title": "JamesDimachkie/make-the-film — Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+"link": "https://github.com/JamesDimachkie/make-the-film",
+"first": "2026-12-04T06:00:00Z"
+},
+"he56b39a64": {
+"title": "GTA-VI-Port-Download/.github — Grand Theft Auto VI takes players to Leonida, a fictional state inspired by Florida, where sun-soaked coastlines meet cr",
+"link": "https://github.com/GTA-VI-Port-Download/.github",
+"first": "2026-12-04T06:00:00Z"
 }
 }
 }
