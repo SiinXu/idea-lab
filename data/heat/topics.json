@@ -332,7 +332,32 @@
 "https://v2ex.com/t/1262118": "39af16c3b3",
 "https://v2ex.com/t/1262138": "7c50dca30c",
 "https://bleacherreport.com/articles/25541225-chip-kelly-reportedly-linked-oregon-oc-job-dan-lannings-coaching-staff": "h608becd26",
-"https://github.com/sarvarbekabdupattoyev/dictator-win": "360e890db0"
+"https://github.com/sarvarbekabdupattoyev/dictator-win": "360e890db0",
+"https://an.dywa.ng/ecc.html": "h28b623dd6",
+"https://spectrum.ieee.org/anthropic-ipo-security": "h977b13d55",
+"https://blesswrong.com": "hfeb46bcae",
+"https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys": "h7d5f5749e",
+"https://cleanyour.tv": "cleanyourtv-ai-debloat-smart-tv-2026-10",
+"https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum": "ha88472c70",
+"https://anthropic.com/research/measuring-capabilities-pacing-frontier": "h3267369d6",
+"https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation": "hf297171d9",
+"https://schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html": "h47508f0a0",
+"https://ritmps.github.io/chumps": "h1b5edfa0d",
+"https://github.com/needlestack/lest-c64": "h1a7d01721",
+"https://dmitryfrank.com/articles/ai_for_coding_in_2026": "hd004d5b27",
+"https://github.com/weavon/weavon": "h13935a871",
+"https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9": "ha11aeff51",
+"https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve": "he1d8ee843",
+"https://artificialanalysis.ai/models/minimax-m4": "h1630ce80a",
+"https://bauer.codes/post/2026/12/post-quantum-github-ssh": "hac1eb5aa4",
+"https://psycnet.apa.org/fulltext/2026-76741-001.html": "h2ddac74fa",
+"https://offlaneai.com": "hc8727fde8",
+"https://hnjobs.mathieularose.com": "hfffcebe29",
+"https://filfre.net/2026/12/icewind-dale": "h9cea0cffc",
+"https://amiga-news.de/en/news/an-2026-12-00023-en.html": "h6ba743e40",
+"https://v2ex.com/t/1262080": "c392c767de",
+"https://cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html": "hae479ee5b",
+"https://github.com/seearms/keystone": "hb38078ff1"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -1984,6 +2009,131 @@
 "title": "sarvarbekabdupattoyev/dictator-win — Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under y",
 "link": "https://github.com/sarvarbekabdupattoyev/dictator-win",
 "first": "2026-12-04T15:00:00Z"
+},
+"h28b623dd6": {
+"title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+"link": "https://an.dywa.ng/ecc.html",
+"first": "2026-12-04T23:00:00Z"
+},
+"h977b13d55": {
+"title": "Claude still falls for old jailbreak exploits",
+"link": "https://spectrum.ieee.org/anthropic-ipo-security",
+"first": "2026-12-04T23:00:00Z"
+},
+"hfeb46bcae": {
+"title": "Into which trinitarian heresy hath ye fallen?",
+"link": "https://blesswrong.com",
+"first": "2026-12-04T23:00:00Z"
+},
+"h7d5f5749e": {
+"title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+"link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+"first": "2026-12-04T23:00:00Z"
+},
+"cleanyourtv-ai-debloat-smart-tv-2026-10": {
+"title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+"link": "https://cleanyour.tv",
+"first": "2026-12-04T23:00:00Z"
+},
+"ha88472c70": {
+"title": "Rare books destroyed in truck crash, upending Oakland man's future",
+"link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+"first": "2026-12-04T23:00:00Z"
+},
+"h3267369d6": {
+"title": "Measuring model capabilities for pacing the frontier",
+"link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+"first": "2026-12-04T23:00:00Z"
+},
+"hf297171d9": {
+"title": "Our next chapter: Thunderbird Technologies Corporation",
+"link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+"first": "2026-12-04T23:00:00Z"
+},
+"h47508f0a0": {
+"title": "I just heard from a reliable source that ECC P-256 was broken",
+"link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+"first": "2026-12-04T23:00:00Z"
+},
+"h1b5edfa0d": {
+"title": "Open Source Volumetric Capture",
+"link": "https://ritmps.github.io/chumps/",
+"first": "2026-12-04T23:00:00Z"
+},
+"h1a7d01721": {
+"title": "C64 3D first person game written in assembly by an LLM",
+"link": "https://github.com/needlestack/lest-c64",
+"first": "2026-12-04T23:00:00Z"
+},
+"hd004d5b27": {
+"title": "The spectrum between coding and vibe coding",
+"link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+"first": "2026-12-04T23:00:00Z"
+},
+"h13935a871": {
+"title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+"link": "https://github.com/weavon/weavon",
+"first": "2026-12-04T23:00:00Z"
+},
+"ha11aeff51": {
+"title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+"link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+"first": "2026-12-04T23:00:00Z"
+},
+"he1d8ee843": {
+"title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+"link": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+"first": "2026-12-04T23:00:00Z"
+},
+"h1630ce80a": {
+"title": "Minimax M4 Benchmarks on Artificial Analysis",
+"link": "https://artificialanalysis.ai/models/minimax-m4",
+"first": "2026-12-04T23:00:00Z"
+},
+"hac1eb5aa4": {
+"title": "Post-Quantum GitHub SSH",
+"link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+"first": "2026-12-04T23:00:00Z"
+},
+"h2ddac74fa": {
+"title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+"link": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
+"first": "2026-12-04T23:00:00Z"
+},
+"hc8727fde8": {
+"title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+"link": "https://offlaneai.com/",
+"first": "2026-12-04T23:00:00Z"
+},
+"hfffcebe29": {
+"title": "HN Jobs Trends",
+"link": "https://hnjobs.mathieularose.com/",
+"first": "2026-12-04T23:00:00Z"
+},
+"h9cea0cffc": {
+"title": "Icewind Dale",
+"link": "https://www.filfre.net/2026/12/icewind-dale/",
+"first": "2026-12-04T23:00:00Z"
+},
+"h6ba743e40": {
+"title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
+"link": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
+"first": "2026-12-04T23:00:00Z"
+},
+"c392c767de": {
+"title": "米家空气净化器是否是智商税",
+"link": "https://www.v2ex.com/t/1262080",
+"first": "2026-12-04T23:00:00Z"
+},
+"hae479ee5b": {
+"title": "crypto",
+"link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+"first": "2026-12-04T23:00:00Z"
+},
+"hb38078ff1": {
+"title": "seeARMS/keystone — A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-par",
+"link": "https://github.com/seeARMS/keystone",
+"first": "2026-12-04T23:00:00Z"
 }
 }
 }
