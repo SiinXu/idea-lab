@@ -389,7 +389,39 @@
 "https://github.com/okimesem1983/blender-ai-mcp-addon": "h9e60e4b04",
 "https://github.com/sfumato-ai/tela": "h6057cebfc",
 "https://github.com/openai/mcpfs": "hfde640dfb",
-"https://github.com/starx237/readable-ai-writing": "h7d34cf5e0"
+"https://github.com/starx237/readable-ai-writing": "h7d34cf5e0",
+"https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8": "h6fb3a0fe5",
+"https://consumerrights.wiki/w/google_play_integrity_locks_out_alternative_operating_systems": "hdb1626340",
+"https://mistral.ai/products/vibe": "h5e0b8e738",
+"https://vulncheck.com/blog/openemr-under-siege": "h7589b0b71",
+"https://rlvrbook.com": "h5e2a303b4",
+"https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe": "heddcdb2f5",
+"https://github.com/microtun/microtun-boot": "h97932e8d3",
+"https://butterfly.so/pond": "h63fbf6bc3",
+"https://tornikeo.com/your-attention-costs-100k": "h3b87dde72",
+"https://journals.sagepub.com/doi/10.1177/10949968261487442": "hefc461748",
+"https://cell.com/iscience/fulltext/s2589-0042(26)03807-1": "hb3e07ad50",
+"https://scene.p10node.org/en": "hf50963e73",
+"https://microsoft.github.io/freehand": "h4b00b8c02",
+"https://github.com/eslint/eslint/discussions/21626": "h0ff6fe705",
+"https://bernsteinbear.com/blog/ssa-bytecode": "hb225f1290",
+"https://catpassword.com": "hfdad6f289",
+"https://ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada": "h817d02069",
+"https://calmatters.digitaldemocracy.org/bills/b-29278": "h4664779bd",
+"https://kidger.site/thoughts/just-know-stuff": "h7c08f69e9",
+"https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave": "h37c3ac82d",
+"https://github.com/jiaminres/drop-the-ffn": "h97e568146",
+"https://emi-h.com/articles/binary-lifting.html": "hce868365b",
+"https://v2ex.com/t/1262406": "9d1d3912f3",
+"https://v2ex.com/t/1262395": "070ff16442",
+"https://v2ex.com/t/1262345": "4801962565",
+"https://v2ex.com/t/1262392": "279e558ab5",
+"https://v2ex.com/t/1262387": "8153daf561",
+"https://v2ex.com/t/1262378": "664e0cabed",
+"https://v2ex.com/t/1262423": "fbffe91af4",
+"https://fortune.com/article/nvidia-cofounder-curtis-priem-sold-13-percent-stake-early-could-be-worth-450-billion-missed-opportunity": "h21766506e",
+"https://github.com/gta-vl-port-pc/.github": "668f9837ba",
+"https://github.com/dimitrifourny/vibeos": "h8e64c8841"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -2321,6 +2353,166 @@
 "title": "starx237/readable-ai-writing — 解决 GPT 不说人话问题的强效 prompt",
 "link": "https://github.com/starx237/readable-ai-writing",
 "first": "2026-12-05T07:00:00Z"
+},
+"h6fb3a0fe5": {
+"title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+"link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+"first": "2026-12-05T17:00:00Z"
+},
+"hdb1626340": {
+"title": "Google Play Integrity locks out alternative operating systems",
+"link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+"first": "2026-12-05T17:00:00Z"
+},
+"h5e0b8e738": {
+"title": "Mistral Vibe: The coding agent for chonky codebases",
+"link": "https://mistral.ai/products/vibe/",
+"first": "2026-12-05T17:00:00Z"
+},
+"h7589b0b71": {
+"title": "OpenEMR Electronic Health Record Platform Under Siege",
+"link": "https://www.vulncheck.com/blog/openemr-under-siege",
+"first": "2026-12-05T17:00:00Z"
+},
+"h5e2a303b4": {
+"title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+"link": "https://rlvrbook.com/",
+"first": "2026-12-05T17:00:00Z"
+},
+"heddcdb2f5": {
+"title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+"link": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+"first": "2026-12-05T17:00:00Z"
+},
+"h97932e8d3": {
+"title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+"link": "https://github.com/microtun/microtun-boot",
+"first": "2026-12-05T17:00:00Z"
+},
+"h63fbf6bc3": {
+"title": "Pond – A Linux Operating System",
+"link": "https://www.butterfly.so/pond",
+"first": "2026-12-05T17:00:00Z"
+},
+"h3b87dde72": {
+"title": "Your Attention Costs $100k",
+"link": "https://tornikeo.com/your-attention-costs-100k/",
+"first": "2026-12-05T17:00:00Z"
+},
+"hefc461748": {
+"title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+"link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+"first": "2026-12-05T17:00:00Z"
+},
+"hb3e07ad50": {
+"title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+"link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+"first": "2026-12-05T17:00:00Z"
+},
+"hf50963e73": {
+"title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+"link": "https://scene.p10node.org/en",
+"first": "2026-12-05T17:00:00Z"
+},
+"h4b00b8c02": {
+"title": "FreeHand",
+"link": "https://microsoft.github.io/FreeHand/",
+"first": "2026-12-05T17:00:00Z"
+},
+"h0ff6fe705": {
+"title": "Why not rewrite ESLint in Rust?",
+"link": "https://github.com/eslint/eslint/discussions/21626",
+"first": "2026-12-05T17:00:00Z"
+},
+"hb225f1290": {
+"title": "SSA from Bytecode: Imperative Pearl",
+"link": "https://bernsteinbear.com/blog/ssa-bytecode/",
+"first": "2026-12-05T17:00:00Z"
+},
+"hfdad6f289": {
+"title": "Website where an animated cat generates your password",
+"link": "https://www.catpassword.com",
+"first": "2026-12-05T17:00:00Z"
+},
+"h817d02069": {
+"title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+"link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+"first": "2026-12-05T17:00:00Z"
+},
+"h4664779bd": {
+"title": "California to require businesses to provide customers with human support",
+"link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+"first": "2026-12-05T17:00:00Z"
+},
+"h7c08f69e9": {
+"title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+"link": "https://kidger.site/thoughts/just-know-stuff/",
+"first": "2026-12-05T17:00:00Z"
+},
+"h37c3ac82d": {
+"title": "Making cement in seconds just needs a big microwave",
+"link": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+"first": "2026-12-05T17:00:00Z"
+},
+"h97e568146": {
+"title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+"link": "https://github.com/jiaminres/drop-the-ffn",
+"first": "2026-12-05T17:00:00Z"
+},
+"hce868365b": {
+"title": "Binary Lifting",
+"link": "https://emi-h.com/articles/binary-lifting.html",
+"first": "2026-12-05T17:00:00Z"
+},
+"9d1d3912f3": {
+"title": "[聊感情] 和另一半关于周末出不出门带来的矛盾",
+"link": "https://www.v2ex.com/t/1262406",
+"first": "2026-12-05T17:00:00Z"
+},
+"070ff16442": {
+"title": "我有个朋友感觉对男的有感觉怎么办",
+"link": "https://www.v2ex.com/t/1262395",
+"first": "2026-12-05T17:00:00Z"
+},
+"4801962565": {
+"title": "大家在 PC 端的语音输入法用的哪个?",
+"link": "https://www.v2ex.com/t/1262345",
+"first": "2026-12-05T17:00:00Z"
+},
+"279e558ab5": {
+"title": "uu 远程有简单的替代产品推荐么?",
+"link": "https://www.v2ex.com/t/1262392",
+"first": "2026-12-05T17:00:00Z"
+},
+"8153daf561": {
+"title": "用纯 SwiftUI Canvas 给家里画了一本离线 2.5D 收纳手帐「纸上小屋 / TinyNook」（无账号、端侧 Vision 抠图、首周 $2.99 买断，评论抽送 15 个永久解锁码）",
+"link": "https://www.v2ex.com/t/1262387",
+"first": "2026-12-05T17:00:00Z"
+},
+"664e0cabed": {
+"title": "做了一个签证照片处理网站",
+"link": "https://www.v2ex.com/t/1262378",
+"first": "2026-12-05T17:00:00Z"
+},
+"fbffe91af4": {
+"title": "便宜没好货！慎用.xyz 域名",
+"link": "https://www.v2ex.com/t/1262423",
+"first": "2026-12-05T17:00:00Z"
+},
+"h21766506e": {
+"title": "nvidia cofounder curtis priem sold shares",
+"link": "https://fortune.com/article/nvidia-cofounder-curtis-priem-sold-13-percent-stake-early-could-be-worth-450-billion-missed-opportunity/",
+"first": "2026-12-05T17:00:00Z"
+},
+"668f9837ba": {
+"title": "GTA-Vl-Port-PC/.github — Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse ",
+"link": "https://github.com/GTA-Vl-Port-PC/.github",
+"first": "2026-12-05T17:00:00Z"
+},
+"h8e64c8841": {
+"title": "DimitriFourny/vibeOS — From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+"link": "https://github.com/DimitriFourny/vibeOS",
+"first": "2026-12-05T17:00:00Z"
 }
 }
 }
