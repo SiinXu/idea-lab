@@ -357,7 +357,39 @@
 "https://amiga-news.de/en/news/an-2026-12-00023-en.html": "h6ba743e40",
 "https://v2ex.com/t/1262080": "c392c767de",
 "https://cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html": "hae479ee5b",
-"https://github.com/seearms/keystone": "hb38078ff1"
+"https://github.com/seearms/keystone": "hb38078ff1",
+"https://echo.ls/dots-cwc": "h2ced144ca",
+"https://nordlenord.github.io/my-shared-notes?id=f86ed9e6f4ac17225617717a5a14255f": "hc9cb5f369",
+"https://bspicesim.com": "h0f4a01c0e",
+"https://github.com/openai/math/blob/main/preprints/exotic-four-spheres-detected-by-khovanov-homology-december-4-2026/paper.pdf": "hcb9a0d741",
+"https://newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice": "h6359d7780",
+"https://tinybrowser.ericc.ch": "h5369f64a4",
+"https://icecube.wisc.edu/science/icecube": "h64e6c9454",
+"https://kitsonkelly.com/posts/demise-of-deno": "h1d11a7d6f",
+"https://nand2mario.github.io/posts/2026/z86": "h3ae77e1e1",
+"https://status.perplexity.com/incidents/01m915pacnw98p5015nz4ntqhe": "h09d18424b",
+"https://blog.cr.yp.to/20220805-nsa.html": "hca5d3e830",
+"https://dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html": "h73a610688",
+"https://triplebit.org/blog/pqc-2026-caddy": "ha01032c7a",
+"https://rust.facepunch.com/news/skin-deep": "h972387ee2",
+"https://andonlabs.com/evals/mmm-bench": "hbcd077b20",
+"https://v2ex.com/t/1262221": "1f97809f6a",
+"https://v2ex.com/t/1262211": "27209cffb4",
+"https://v2ex.com/t/1262332": "0025a25118",
+"https://v2ex.com/t/1262216": "78a82136ee",
+"https://v2ex.com/t/1262327": "bb32f24f7e",
+"https://v2ex.com/t/1262254": "0bffcabff6",
+"https://v2ex.com/t/1262337": "b3a92e6392",
+"https://v2ex.com/t/1262273": "2b27d2b0b7",
+"https://v2ex.com/t/1262222": "c3893e1fb6",
+"https://v2ex.com/t/1262249": "01636dca42",
+"https://github.com/vrongithub/rustcord": "h661e34d28",
+"https://github.com/rinbayconra1977/mit-institute-free-ai-api": "h1a32b15ab",
+"https://github.com/xuliang2024/wechat-notify-agent": "he88e95e08",
+"https://github.com/okimesem1983/blender-ai-mcp-addon": "h9e60e4b04",
+"https://github.com/sfumato-ai/tela": "h6057cebfc",
+"https://github.com/openai/mcpfs": "hfde640dfb",
+"https://github.com/starx237/readable-ai-writing": "h7d34cf5e0"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -2134,6 +2166,161 @@
 "title": "seeARMS/keystone — A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-par",
 "link": "https://github.com/seeARMS/keystone",
 "first": "2026-12-04T23:00:00Z"
+},
+"h2ced144ca": {
+"title": "My OpenAI Dot made a discovery without me asking",
+"link": "https://echo.ls/dots-cwc/",
+"first": "2026-12-05T07:00:00Z"
+},
+"hc9cb5f369": {
+"title": "What broke when I enabled PQC for Git and SSH",
+"link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+"first": "2026-12-05T07:00:00Z"
+},
+"h0f4a01c0e": {
+"title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+"link": "https://bspicesim.com/",
+"first": "2026-12-05T07:00:00Z"
+},
+"hcb9a0d741": {
+"title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+"link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+"first": "2026-12-05T07:00:00Z"
+},
+"h6359d7780": {
+"title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+"link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+"first": "2026-12-05T07:00:00Z"
+},
+"h5369f64a4": {
+"title": "Tinybrowser: A browser running directly in the browser",
+"link": "https://tinybrowser.ericc.ch/",
+"first": "2026-12-05T07:00:00Z"
+},
+"h64e6c9454": {
+"title": "The IceCube Neutrino Observatory",
+"link": "https://icecube.wisc.edu/science/icecube/",
+"first": "2026-12-05T07:00:00Z"
+},
+"h1d11a7d6f": {
+"title": "The Demise of Deno",
+"link": "https://kitsonkelly.com/posts/demise-of-deno",
+"first": "2026-12-05T07:00:00Z"
+},
+"h3ae77e1e1": {
+"title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+"link": "https://nand2mario.github.io/posts/2026/z86/",
+"first": "2026-12-05T07:00:00Z"
+},
+"h09d18424b": {
+"title": "Pipedream Cybersecurity Incident",
+"link": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+"first": "2026-12-05T07:00:00Z"
+},
+"h73a610688": {
+"title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+"link": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+"first": "2026-12-05T07:00:00Z"
+},
+"ha01032c7a": {
+"title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
+"link": "https://www.triplebit.org/blog/pqc-2026-caddy/",
+"first": "2026-12-05T07:00:00Z"
+},
+"h972387ee2": {
+"title": "Rust (game) is being rewritten in C#",
+"link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+"first": "2026-12-05T07:00:00Z"
+},
+"hbcd077b20": {
+"title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+"link": "https://andonlabs.com/evals/mmm-bench",
+"first": "2026-12-05T07:00:00Z"
+},
+"1f97809f6a": {
+"title": "现金 100 个，房贷还有 75 个，能买 20 多万的车吗？买个 der",
+"link": "https://www.v2ex.com/t/1262221",
+"first": "2026-12-05T07:00:00Z"
+},
+"27209cffb4": {
+"title": "Gemini Jio Pro 突然被终止了",
+"link": "https://www.v2ex.com/t/1262211",
+"first": "2026-12-05T07:00:00Z"
+},
+"0025a25118": {
+"title": "这是被封了吗？You can find the next step in the Anthropic Verification Portal:",
+"link": "https://www.v2ex.com/t/1262332",
+"first": "2026-12-05T07:00:00Z"
+},
+"78a82136ee": {
+"title": "求美区苹果官网礼品卡带下单",
+"link": "https://www.v2ex.com/t/1262216",
+"first": "2026-12-05T07:00:00Z"
+},
+"bb32f24f7e": {
+"title": "一觉醒来，掉到 4.4+了。",
+"link": "https://www.v2ex.com/t/1262327",
+"first": "2026-12-05T07:00:00Z"
+},
+"0bffcabff6": {
+"title": "Claude ultra 被封了，Codex 和反重力哪个更能平替啊",
+"link": "https://www.v2ex.com/t/1262254",
+"first": "2026-12-05T07:00:00Z"
+},
+"b3a92e6392": {
+"title": "哪种 windows 触屏电脑支持从 iso 安装系统？",
+"link": "https://www.v2ex.com/t/1262337",
+"first": "2026-12-05T07:00:00Z"
+},
+"2b27d2b0b7": {
+"title": "大佬们，你们用的是什么信用卡来订阅 AI 的？",
+"link": "https://www.v2ex.com/t/1262273",
+"first": "2026-12-05T07:00:00Z"
+},
+"c3893e1fb6": {
+"title": "先帝创业未半而中道崩殂",
+"link": "https://www.v2ex.com/t/1262222",
+"first": "2026-12-05T07:00:00Z"
+},
+"01636dca42": {
+"title": "Gemini 4 Neon 项目实战体验",
+"link": "https://www.v2ex.com/t/1262249",
+"first": "2026-12-05T07:00:00Z"
+},
+"h661e34d28": {
+"title": "VRonGitHub/RustCord — Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
+"link": "https://github.com/VRonGitHub/RustCord",
+"first": "2026-12-05T07:00:00Z"
+},
+"h1a32b15ab": {
+"title": "rinbayconra1977/mit-institute-free-ai-api — Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-c",
+"link": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+"first": "2026-12-05T07:00:00Z"
+},
+"he88e95e08": {
+"title": "xuliang2024/wechat-notify-agent — 企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notificati",
+"link": "https://github.com/xuliang2024/wechat-notify-agent",
+"first": "2026-12-05T07:00:00Z"
+},
+"h9e60e4b04": {
+"title": "okimesem1983/blender-ai-mcp-addon — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude",
+"link": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+"first": "2026-12-05T07:00:00Z"
+},
+"h6057cebfc": {
+"title": "sfumato-ai/tela — Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM streaming, native 4–16 MP st",
+"link": "https://github.com/sfumato-ai/tela",
+"first": "2026-12-05T07:00:00Z"
+},
+"hfde640dfb": {
+"title": "openai/mcpfs — MCP Filesystem Tools",
+"link": "https://github.com/openai/mcpfs",
+"first": "2026-12-05T07:00:00Z"
+},
+"h7d34cf5e0": {
+"title": "starx237/readable-ai-writing — 解决 GPT 不说人话问题的强效 prompt",
+"link": "https://github.com/starx237/readable-ai-writing",
+"first": "2026-12-05T07:00:00Z"
 }
 }
 }
