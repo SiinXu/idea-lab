@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-06T01:10:43+08:00",
+ "lastUpdated": "2026-12-06T07:16:19+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -62270,7 +62270,17 @@
    ],
    "topic": "",
    "firstSeen": "2026-12-06T01:10:43+08:00"
+  },
+  {
+   "id": "2af3441f3f",
+   "title": "gamingwithhomie/larp — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l",
+   "summary": "GitHub · 1618 stars · larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+   "links": [
+    "https://github.com/gamingwithhomie/larp"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-06T07:16:19+08:00"
   }
  ],
- "lastChecked": "2026-12-06T01:10:43+08:00"
+ "lastChecked": "2026-12-06T07:16:19+08:00"
 }

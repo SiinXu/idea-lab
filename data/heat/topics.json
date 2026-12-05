@@ -421,7 +421,28 @@
 "https://v2ex.com/t/1262423": "fbffe91af4",
 "https://fortune.com/article/nvidia-cofounder-curtis-priem-sold-13-percent-stake-early-could-be-worth-450-billion-missed-opportunity": "h21766506e",
 "https://github.com/gta-vl-port-pc/.github": "668f9837ba",
-"https://github.com/dimitrifourny/vibeos": "h8e64c8841"
+"https://github.com/dimitrifourny/vibeos": "h8e64c8841",
+"https://toolbox.rss.here.now": "h8507463ce",
+"https://anthropic.com/news/joint-statement-cryptography": "hcf520d8e4",
+"https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors": "h94cee7c05",
+"https://openbridge.no": "hfb214834e",
+"https://dreamstation.systems/personal/dkimdebian.html": "h063580fd7",
+"https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601": "h409f49288",
+"https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up": "h2ca7a3af6",
+"https://johndcook.com/blog/2026/12/05/dlp-attack": "ha5f16e9eb",
+"https://int08h.com/post/how-cooked-are-your-keys": "h550b52825",
+"https://blog.ovalerio.net/archives/3359": "h0be79c41b",
+"https://lesswrong.com/posts/drj97tmuiwf3e9xya/anthropic-is-not-living-up-to-its-ideals": "ha859440cc",
+"https://arxiv.org/abs/1907.01470": "h830a3bc4d",
+"https://willcrichton.net/notes/verus-lean-bitset": "ha59f148a3",
+"https://d20bench.com": "h3e80c0b11",
+"https://quantumzeitgeist.com/nasa-prithvi-ai-years-data": "h0242d8aaa",
+"https://allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html": "h9a8d06ab5",
+"https://economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme": "h75e31bd77",
+"https://openidea.sh/en": "hc0c2044f0",
+"https://theatlantic.com/national-security/2026/12/jensen-huang-security-clearance-nvidia/689684": "hc14b2a172",
+"https://openai.com/index/joint-statement-recent-advances-cryptography": "h819f28e69",
+"https://github.com/gamingwithhomie/larp": "2af3441f3f"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -2513,6 +2534,111 @@
 "title": "DimitriFourny/vibeOS — From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
 "link": "https://github.com/DimitriFourny/vibeOS",
 "first": "2026-12-05T17:00:00Z"
+},
+"h8507463ce": {
+"title": "RSS Still Works",
+"link": "https://toolbox.rss.here.now/",
+"first": "2026-12-05T23:00:00Z"
+},
+"hcf520d8e4": {
+"title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+"link": "https://www.anthropic.com/news/joint-statement-cryptography",
+"first": "2026-12-05T23:00:00Z"
+},
+"h94cee7c05": {
+"title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+"link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+"first": "2026-12-05T23:00:00Z"
+},
+"hfb214834e": {
+"title": "OpenBridge, a modern standard for industrial UIs",
+"link": "https://www.openbridge.no",
+"first": "2026-12-05T23:00:00Z"
+},
+"h063580fd7": {
+"title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+"link": "https://dreamstation.systems/personal/dkimdebian.html",
+"first": "2026-12-05T23:00:00Z"
+},
+"h409f49288": {
+"title": "I'm Archiving the GTK Bindings",
+"link": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+"first": "2026-12-05T23:00:00Z"
+},
+"h2ca7a3af6": {
+"title": "Royal Society Publishing Photography Competition Finalists 2026",
+"link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+"first": "2026-12-05T23:00:00Z"
+},
+"ha5f16e9eb": {
+"title": "Cryptography rumors are getting more specific",
+"link": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+"first": "2026-12-05T23:00:00Z"
+},
+"h550b52825": {
+"title": "Yes, P-256 is probably cooked",
+"link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+"first": "2026-12-05T23:00:00Z"
+},
+"h0be79c41b": {
+"title": "The need for at least a third mobile OS option",
+"link": "https://blog.ovalerio.net/archives/3359",
+"first": "2026-12-05T23:00:00Z"
+},
+"ha859440cc": {
+"title": "Anthropic is not living up to its ideals",
+"link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+"first": "2026-12-05T23:00:00Z"
+},
+"h830a3bc4d": {
+"title": "All-Attention Transformer",
+"link": "https://arxiv.org/abs/1907.01470",
+"first": "2026-12-05T23:00:00Z"
+},
+"ha59f148a3": {
+"title": "Proof-oriented programming in Verus vs. Lean",
+"link": "https://willcrichton.net/notes/verus-lean-bitset/",
+"first": "2026-12-05T23:00:00Z"
+},
+"h3e80c0b11": {
+"title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+"link": "https://d20bench.com",
+"first": "2026-12-05T23:00:00Z"
+},
+"h0242d8aaa": {
+"title": "13 Years' Data Fuels NASA's Prithvi AI Model",
+"link": "https://quantumzeitgeist.com/nasa-prithvi-ai-years-data/",
+"first": "2026-12-05T23:00:00Z"
+},
+"h9a8d06ab5": {
+"title": "Continuous reinvention: Volumes that fit",
+"link": "https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html",
+"first": "2026-12-05T23:00:00Z"
+},
+"h75e31bd77": {
+"title": "A growing number of heists target cargoes of kit for data centres",
+"link": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+"first": "2026-12-05T23:00:00Z"
+},
+"hc0c2044f0": {
+"title": "OpenIDEA – The IDE you know, rebuilt in Rust",
+"link": "https://openidea.sh/en",
+"first": "2026-12-05T23:00:00Z"
+},
+"hc14b2a172": {
+"title": "security",
+"link": "https://www.theatlantic.com/national-security/2026/12/jensen-huang-security-clearance-nvidia/689684/",
+"first": "2026-12-05T23:00:00Z"
+},
+"h819f28e69": {
+"title": "openai anthropic cryptography vulnerabilities statement",
+"link": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+"first": "2026-12-05T23:00:00Z"
+},
+"2af3441f3f": {
+"title": "gamingwithhomie/larp — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi",
+"link": "https://github.com/gamingwithhomie/larp",
+"first": "2026-12-05T23:00:00Z"
 }
 }
 }
