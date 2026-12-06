@@ -476,7 +476,35 @@
 "https://github.com/huladabang/luci-theme-maofan": "h6a4fe4cda",
 "https://github.com/xikhar/pixelcore": "h754dcd052",
 "https://github.com/viante-ai/free-face-recognition": "hfccfb3ba1",
-"https://github.com/l0k1ngg/how-to-train-your-gpt-zh": "h99d6f05f3"
+"https://github.com/l0k1ngg/how-to-train-your-gpt-zh": "h99d6f05f3",
+"https://hy.tencent.ai/research/hymath?langVersion=en": "hf2d94beae",
+"https://dogatekin.com/blog/zurich-cryptogram": "h32ac7149e",
+"https://blog.everstrike.io/mt-gox-repayment-timeline": "h186ec0b56",
+"https://matthewleighton.substack.com/p/how-hot-are-mitochondria": "h3422e9b2d",
+"https://artie.com/careers": "hcfbdd9f87",
+"https://potluria.com/blog/local-models-are-good-enough-now": "he7fba0029",
+"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": "hee15c5b8f",
+"https://twitter.com/ns123abc/status/2128911006709457268": "h87d1cf356",
+"https://sciencefocus.com/news/snakes-cartwheel-footage": "h3d09b9912",
+"https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism": "hb4e5690a8",
+"https://analogue.press/p/an-antikythera-field-trip": "h70da26838",
+"https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m": "h98cd7671b",
+"https://00f.net/2026/12/04/minisign2": "hd375934fc",
+"https://academia.edu/182065274/the_sema_of_alexandria_archaeological_architectural_and_topographical_evidence_for_the_monumental_mausoleum_at_the_shallalat_gardens": "h5ebb3c2b6",
+"https://youtube.com/watch?v=-1AajkwngqM": "ha080ae5ee",
+"https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox": "hf40b52832",
+"https://rootbar.app": "h833d37c0b",
+"https://entropicthoughts.com/killed-any-mutants-recently": "h0678f3574",
+"https://mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql": "hd5ff24fe0",
+"https://scottaaronson.com/papers/bb.pdf": "hb47b5eeab",
+"https://v2ex.com/t/1262526": "518222fcd0",
+"https://v2ex.com/t/1262475": "c186f81900",
+"https://v2ex.com/t/1262503": "1e29d4b05b",
+"https://v2ex.com/t/1262488": "92531a4dc4",
+"https://v2ex.com/t/1262481": "1f648bee6d",
+"https://v2ex.com/t/1262487": "8bb8d8a595",
+"https://github.com/google-deepmind/formal-papers": "h492dfff77",
+"https://github.com/vercel-labs/tui": "hf5cc14192"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -2843,6 +2871,146 @@
 "title": "l0K1ngg/how-to-train-your-gpt-zh — How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
 "link": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
 "first": "2026-12-06T07:00:00Z"
+},
+"hf2d94beae": {
+"title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+"link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+"first": "2026-12-06T17:00:00Z"
+},
+"h32ac7149e": {
+"title": "Cracking the cryptogram in a Zürich law firm's window",
+"link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+"first": "2026-12-06T17:00:00Z"
+},
+"h186ec0b56": {
+"title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+"link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+"first": "2026-12-06T17:00:00Z"
+},
+"h3422e9b2d": {
+"title": "How Hot Are Mitochondria?",
+"link": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+"first": "2026-12-06T17:00:00Z"
+},
+"hcfbdd9f87": {
+"title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+"link": "https://artie.com/careers",
+"first": "2026-12-06T17:00:00Z"
+},
+"he7fba0029": {
+"title": "Local models are good enough now",
+"link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+"first": "2026-12-06T17:00:00Z"
+},
+"hee15c5b8f": {
+"title": "LLM UI Smells and How to Avoid Them",
+"link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+"first": "2026-12-06T17:00:00Z"
+},
+"h87d1cf356": {
+"title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+"link": "https://twitter.com/ns123abc/status/2128911006709457268",
+"first": "2026-12-06T17:00:00Z"
+},
+"h3d09b9912": {
+"title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+"link": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+"first": "2026-12-06T17:00:00Z"
+},
+"hb4e5690a8": {
+"title": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
+"link": "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/",
+"first": "2026-12-06T17:00:00Z"
+},
+"h70da26838": {
+"title": "An Antikythera Field Trip",
+"link": "https://analogue.press/p/an-antikythera-field-trip",
+"first": "2026-12-06T17:00:00Z"
+},
+"h98cd7671b": {
+"title": "Intel confirms Hyper-Threading flaw in several CPUs",
+"link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+"first": "2026-12-06T17:00:00Z"
+},
+"hd375934fc": {
+"title": "Minisign 2 Is Here",
+"link": "https://00f.net/2026/12/04/minisign2/",
+"first": "2026-12-06T17:00:00Z"
+},
+"h5ebb3c2b6": {
+"title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+"link": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+"first": "2026-12-06T17:00:00Z"
+},
+"ha080ae5ee": {
+"title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+"link": "https://www.youtube.com/watch?v=-1AajkwngqM",
+"first": "2026-12-06T17:00:00Z"
+},
+"hf40b52832": {
+"title": "Making It Easier to Build and Ship Games on Xbox",
+"link": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+"first": "2026-12-06T17:00:00Z"
+},
+"h833d37c0b": {
+"title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+"link": "https://rootbar.app/",
+"first": "2026-12-06T17:00:00Z"
+},
+"h0678f3574": {
+"title": "Killed Any Mutants Lately?",
+"link": "https://entropicthoughts.com/killed-any-mutants-recently",
+"first": "2026-12-06T17:00:00Z"
+},
+"hd5ff24fe0": {
+"title": "Handling dates and times in SQL queries with PostgreSQL",
+"link": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql",
+"first": "2026-12-06T17:00:00Z"
+},
+"hb47b5eeab": {
+"title": "The Busy Beaver Frontier (2020) [pdf]",
+"link": "https://www.scottaaronson.com/papers/bb.pdf",
+"first": "2026-12-06T17:00:00Z"
+},
+"518222fcd0": {
+"title": "京东已不是之前的京东，弃坑",
+"link": "https://www.v2ex.com/t/1262526",
+"first": "2026-12-06T17:00:00Z"
+},
+"c186f81900": {
+"title": "大家是怎么治疗游戏阳痿的？",
+"link": "https://www.v2ex.com/t/1262475",
+"first": "2026-12-06T17:00:00Z"
+},
+"1e29d4b05b": {
+"title": "AI 时代独立开发者如何找到产品方向？",
+"link": "https://www.v2ex.com/t/1262503",
+"first": "2026-12-06T17:00:00Z"
+},
+"92531a4dc4": {
+"title": "Apple 公司正在对礼品卡业务进行审核，期间暂停新卡销售与发行",
+"link": "https://www.v2ex.com/t/1262488",
+"first": "2026-12-06T17:00:00Z"
+},
+"1f648bee6d": {
+"title": "Typora V2 版本真的很不错，可以升级了",
+"link": "https://www.v2ex.com/t/1262481",
+"first": "2026-12-06T17:00:00Z"
+},
+"8bb8d8a595": {
+"title": "土区正常上车 Google AI Ultra 一周被封，申诉被拒且卡死验证循环，求支招",
+"link": "https://www.v2ex.com/t/1262487",
+"first": "2026-12-06T17:00:00Z"
+},
+"h492dfff77": {
+"title": "google-deepmind/formal-papers — Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+"link": "https://github.com/google-deepmind/formal-papers",
+"first": "2026-12-06T17:00:00Z"
+},
+"hf5cc14192": {
+"title": "vercel-labs/tui — Fast terminal apps in TypeScript, compiled to native",
+"link": "https://github.com/vercel-labs/tui",
+"first": "2026-12-06T17:00:00Z"
 }
 }
 }
