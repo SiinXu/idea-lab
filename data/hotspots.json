@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-07T01:05:47+08:00",
+ "lastUpdated": "2026-12-07T07:20:47+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -62420,7 +62420,37 @@
    ],
    "topic": "",
    "firstSeen": "2026-12-07T01:05:47+08:00"
+  },
+  {
+   "id": "492dfff774",
+   "title": "google-deepmind/formal-papers — Open collection of machine-checked mathematical and computer science formalizati",
+   "summary": "GitHub · 848 stars · Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+   "links": [
+    "https://github.com/google-deepmind/formal-papers"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-07T07:20:47+08:00"
+  },
+  {
+   "id": "754dcd052a",
+   "title": "xikhar/pixelcore — An Agent Skill for making pixel art games and animations",
+   "summary": "GitHub · 789 stars · An Agent Skill for making pixel art games and animations",
+   "links": [
+    "https://github.com/xikhar/pixelcore"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-07T07:20:47+08:00"
+  },
+  {
+   "id": "4f6562c610",
+   "title": "腾讯现在内斗这么凶吗？",
+   "summary": "V2EX · 20 replies · 腾讯现在内斗这么凶吗？",
+   "links": [
+    "https://www.v2ex.com/t/1262537"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-07T07:20:47+08:00"
   }
  ],
- "lastChecked": "2026-12-07T01:05:47+08:00"
+ "lastChecked": "2026-12-07T07:20:47+08:00"
 }

@@ -504,7 +504,29 @@
 "https://v2ex.com/t/1262481": "1f648bee6d",
 "https://v2ex.com/t/1262487": "8bb8d8a595",
 "https://github.com/google-deepmind/formal-papers": "h492dfff77",
-"https://github.com/vercel-labs/tui": "hf5cc14192"
+"https://github.com/vercel-labs/tui": "hf5cc14192",
+"https://raemond.com/enigma": "h080241bb6",
+"https://github.com/matu6968/open-mt7601u-fw": "h84a18174b",
+"https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html": "h5150c108b",
+"https://ecdlp.live": "h501f1ae12",
+"https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi": "h9365393c5",
+"https://ashutoshai.com/showcase/guides/local-family-medical-companion": "ha51d4415a",
+"https://arxiv.org/abs/2612.00568": "h0fe747bb4",
+"https://vectoral.com/blog/llm-honeypot-network": "h4b3fac51b",
+"https://cybersecuritynewsreport.com/2026-12-04-chrome-p256-ca-key-distrust-march-2027-check-your-chain.html": "h44636482f",
+"https://nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html": "hef90944f4",
+"https://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html": "h369d90581",
+"https://issei.space/blog/kindle-paperwhite-5th-gen-2026": "h489fd6c2b",
+"https://cactuscompute.com/blog/mirage": "hb80fe2734",
+"https://ccsi.columbia.edu/news/what-it-takes-to-make-critical-mineral-recovery-bankable-and-insurable": "hb9f44e029",
+"https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates": "h36c7f1e7a",
+"https://theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377": "hd6df729da",
+"https://theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326": "h4a2987843",
+"https://twitter.com/game00dev/status/2129709935953076495": "h597141b7e",
+"https://wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56": "ha90ac2224",
+"https://v2ex.com/t/1262537": "4f6562c610",
+"https://github.com/hkuds/game-anything": "h690c23518",
+"https://github.com/atomsprout/vphone-windows": "ha1cb8783d"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -3011,6 +3033,116 @@
 "title": "vercel-labs/tui — Fast terminal apps in TypeScript, compiled to native",
 "link": "https://github.com/vercel-labs/tui",
 "first": "2026-12-06T17:00:00Z"
+},
+"h080241bb6": {
+"title": "Show HN: German Enigma Machine Walkthrough",
+"link": "https://raemond.com/enigma/",
+"first": "2026-12-06T23:00:00Z"
+},
+"h84a18174b": {
+"title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+"link": "https://github.com/matu6968/open-mt7601u-fw",
+"first": "2026-12-06T23:00:00Z"
+},
+"h5150c108b": {
+"title": "I randomly started caring about coconut water",
+"link": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+"first": "2026-12-06T23:00:00Z"
+},
+"h501f1ae12": {
+"title": "How fast can you break an elliptic curve?",
+"link": "https://ecdlp.live/",
+"first": "2026-12-06T23:00:00Z"
+},
+"h9365393c5": {
+"title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+"link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+"first": "2026-12-06T23:00:00Z"
+},
+"ha51d4415a": {
+"title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+"link": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+"first": "2026-12-06T23:00:00Z"
+},
+"h0fe747bb4": {
+"title": "Quantization Everywhere with Rotated Fourier Surrogate",
+"link": "https://arxiv.org/abs/2612.00568",
+"first": "2026-12-06T23:00:00Z"
+},
+"h4b3fac51b": {
+"title": "Learnings from running an LLM honeypot network",
+"link": "https://vectoral.com/blog/llm-honeypot-network",
+"first": "2026-12-06T23:00:00Z"
+},
+"h44636482f": {
+"title": "Chrome's P-256 CA distrust is about the intermediate's key, not your site key",
+"link": "https://cybersecuritynewsreport.com/2026-12-04-chrome-p256-ca-key-distrust-march-2027-check-your-chain.html",
+"first": "2026-12-06T23:00:00Z"
+},
+"hef90944f4": {
+"title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+"link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+"first": "2026-12-06T23:00:00Z"
+},
+"h369d90581": {
+"title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+"link": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+"first": "2026-12-06T23:00:00Z"
+},
+"h489fd6c2b": {
+"title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+"link": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+"first": "2026-12-06T23:00:00Z"
+},
+"hb80fe2734": {
+"title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+"link": "https://cactuscompute.com/blog/mirage",
+"first": "2026-12-06T23:00:00Z"
+},
+"hb9f44e029": {
+"title": "What It Takes to Make Critical Mineral Recovery Bankable and Insurable",
+"link": "https://ccsi.columbia.edu/news/what-it-takes-to-make-critical-mineral-recovery-bankable-and-insurable/",
+"first": "2026-12-06T23:00:00Z"
+},
+"h36c7f1e7a": {
+"title": "Mid-conversation system instructions in the Gemini API",
+"link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+"first": "2026-12-06T23:00:00Z"
+},
+"hd6df729da": {
+"title": "Lisp machines refuse to stay consigned to the parentheses of history",
+"link": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+"first": "2026-12-06T23:00:00Z"
+},
+"h4a2987843": {
+"title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+"link": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+"first": "2026-12-06T23:00:00Z"
+},
+"h597141b7e": {
+"title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+"link": "https://twitter.com/game00dev/status/2129709935953076495",
+"first": "2026-12-06T23:00:00Z"
+},
+"ha90ac2224": {
+"title": "OpenAI trails internal targets in year-end push to increase revenue",
+"link": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+"first": "2026-12-06T23:00:00Z"
+},
+"4f6562c610": {
+"title": "腾讯现在内斗这么凶吗？",
+"link": "https://www.v2ex.com/t/1262537",
+"first": "2026-12-06T23:00:00Z"
+},
+"h690c23518": {
+"title": "HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything",
+"link": "https://github.com/HKUDS/Game-Anything",
+"first": "2026-12-06T23:00:00Z"
+},
+"ha1cb8783d": {
+"title": "atomsprout/vphone-windows — Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+"link": "https://github.com/atomsprout/vphone-windows",
+"first": "2026-12-06T23:00:00Z"
 }
 }
 }
