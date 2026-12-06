@@ -442,7 +442,41 @@
 "https://openidea.sh/en": "hc0c2044f0",
 "https://theatlantic.com/national-security/2026/12/jensen-huang-security-clearance-nvidia/689684": "hc14b2a172",
 "https://openai.com/index/joint-statement-recent-advances-cryptography": "h819f28e69",
-"https://github.com/gamingwithhomie/larp": "2af3441f3f"
+"https://github.com/gamingwithhomie/larp": "2af3441f3f",
+"https://microsoft.ai/news/mai-transcribe-2-5": "h6a7d36569",
+"https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94": "h5995cf01a",
+"https://esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond": "h27060206f",
+"https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": "bitter-lesson-agent-memory",
+"https://oleksgorpynich.com/blog/claude-drone": "h4067f4c79",
+"https://viva.pressbooks.pub/openmusictheory": "h302e7a56d",
+"https://github.com/benkrasnow/two_photon_mesoscope": "hd79f87c5f",
+"https://github.com/actionretro/nugget-linux": "hc01a82268",
+"https://github.com/baidu/unlimited-svg": "h8a903e58d",
+"https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key": "h58b91e16b",
+"https://github.com/youxufkhan/carozerra": "h39cded459",
+"https://github.com/espressosystems/pqsb": "h1e084a541",
+"https://polyproto.org/blog/2026/12/04/pqc-situation": "h05affc0cd",
+"https://openexecutive.ai": "hf58608bc9",
+"https://quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204": "he5a5555f2",
+"https://owlsintowels.org": "h2da3420f7",
+"https://new.life.com/stories-details/michael-levin-consciousness": "h5905c59ce",
+"https://hatchet.run/blog/kubernetes-phantom-memory": "h33be5d4bf",
+"https://ghollbeck.github.io/claude-coke-blog": "h9c5bc6e00",
+"https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction": "h692c35510",
+"https://reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02": "h1569276df",
+"https://calebkruse.com/10-projects/sextant": "h06dd73f9e",
+"https://v2ex.com/t/1262474": "a6da171378",
+"https://v2ex.com/t/1262476": "ff1599987a",
+"https://v2ex.com/t/1262405": "46162e74e4",
+"https://v2ex.com/t/1262442": "c41144764b",
+"https://v2ex.com/t/1262408": "32532c2785",
+"https://v2ex.com/t/1262473": "38b03e9b1f",
+"https://v2ex.com/t/1262482": "dc20883d3b",
+"https://github.com/ibelick/skills": "hb4c254a78",
+"https://github.com/huladabang/luci-theme-maofan": "h6a4fe4cda",
+"https://github.com/xikhar/pixelcore": "h754dcd052",
+"https://github.com/viante-ai/free-face-recognition": "hfccfb3ba1",
+"https://github.com/l0k1ngg/how-to-train-your-gpt-zh": "h99d6f05f3"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -2639,6 +2673,176 @@
 "title": "gamingwithhomie/larp — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi",
 "link": "https://github.com/gamingwithhomie/larp",
 "first": "2026-12-05T23:00:00Z"
+},
+"h6a7d36569": {
+"title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+"link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+"first": "2026-12-06T07:00:00Z"
+},
+"h5995cf01a": {
+"title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+"link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+"first": "2026-12-06T07:00:00Z"
+},
+"h27060206f": {
+"title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+"link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+"first": "2026-12-06T07:00:00Z"
+},
+"bitter-lesson-agent-memory": {
+"title": "The bitter lesson for agent memory",
+"link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+"first": "2026-12-06T07:00:00Z"
+},
+"h4067f4c79": {
+"title": "I gave Claude a $100 drone and some instructions",
+"link": "https://oleksgorpynich.com/blog/claude-drone",
+"first": "2026-12-06T07:00:00Z"
+},
+"h302e7a56d": {
+"title": "Open Music Theory",
+"link": "https://viva.pressbooks.pub/openmusictheory/",
+"first": "2026-12-06T07:00:00Z"
+},
+"hd79f87c5f": {
+"title": "Two-Photon Mesoscope",
+"link": "https://github.com/benkrasnow/Two_photon_mesoscope",
+"first": "2026-12-06T07:00:00Z"
+},
+"hc01a82268": {
+"title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+"link": "https://github.com/ActionRetro/nugget-linux",
+"first": "2026-12-06T07:00:00Z"
+},
+"h8a903e58d": {
+"title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+"link": "https://github.com/baidu/Unlimited-SVG/",
+"first": "2026-12-06T07:00:00Z"
+},
+"h58b91e16b": {
+"title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+"link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+"first": "2026-12-06T07:00:00Z"
+},
+"h39cded459": {
+"title": "Pioneer Head Unit Animations",
+"link": "https://github.com/youxufkhan/carozerra",
+"first": "2026-12-06T07:00:00Z"
+},
+"h1e084a541": {
+"title": "Practical Quantum Safe Bitcoin",
+"link": "https://github.com/EspressoSystems/PQSB",
+"first": "2026-12-06T07:00:00Z"
+},
+"h05affc0cd": {
+"title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+"link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+"first": "2026-12-06T07:00:00Z"
+},
+"hf58608bc9": {
+"title": "Time to Replace the Managers with AI?",
+"link": "https://openexecutive.ai",
+"first": "2026-12-06T07:00:00Z"
+},
+"he5a5555f2": {
+"title": "They should be dead: how snow insects survive freezing temps",
+"link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+"first": "2026-12-06T07:00:00Z"
+},
+"h2da3420f7": {
+"title": "Owls in Towels",
+"link": "https://owlsintowels.org/",
+"first": "2026-12-06T07:00:00Z"
+},
+"h5905c59ce": {
+"title": "Does a worm have thoughts? A conversation with biologist Michael Levin",
+"link": "https://new.life.com/stories-details/michael-levin-consciousness",
+"first": "2026-12-06T07:00:00Z"
+},
+"h33be5d4bf": {
+"title": "Investigating Phantom Memory in Kubernetes",
+"link": "https://hatchet.run/blog/kubernetes-phantom-memory",
+"first": "2026-12-06T07:00:00Z"
+},
+"h9c5bc6e00": {
+"title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+"link": "https://ghollbeck.github.io/claude-coke-blog/",
+"first": "2026-12-06T07:00:00Z"
+},
+"h692c35510": {
+"title": "Science fiction for people who hate science fiction",
+"link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+"first": "2026-12-06T07:00:00Z"
+},
+"h1569276df": {
+"title": "New York court bars Kalshi from offering sports bets to users under 21",
+"link": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
+"first": "2026-12-06T07:00:00Z"
+},
+"h06dd73f9e": {
+"title": "Celestial Navigation",
+"link": "https://calebkruse.com/10-projects/sextant/",
+"first": "2026-12-06T07:00:00Z"
+},
+"a6da171378": {
+"title": "NAS 这玩意怎么感觉是和现在互联网发展趋势背道而行的东西？",
+"link": "https://www.v2ex.com/t/1262474",
+"first": "2026-12-06T07:00:00Z"
+},
+"ff1599987a": {
+"title": "程序员的你，会教自己的孩子编程吗",
+"link": "https://www.v2ex.com/t/1262476",
+"first": "2026-12-06T07:00:00Z"
+},
+"46162e74e4": {
+"title": "做了一个免拆机、免采集棒把旧 5K iMac 变身 Mac 外接显示器的工具 BoltDisplay（5K 60Hz + 4:4:4 清晰文字）",
+"link": "https://www.v2ex.com/t/1262405",
+"first": "2026-12-06T07:00:00Z"
+},
+"c41144764b": {
+"title": "claude pro 被封过程记录，帮排坑",
+"link": "https://www.v2ex.com/t/1262442",
+"first": "2026-12-06T07:00:00Z"
+},
+"32532c2785": {
+"title": "翻译插件到了重新选择的时候",
+"link": "https://www.v2ex.com/t/1262408",
+"first": "2026-12-06T07:00:00Z"
+},
+"38b03e9b1f": {
+"title": "Antigravity 周活突破 500 万，全员重置额度",
+"link": "https://www.v2ex.com/t/1262473",
+"first": "2026-12-06T07:00:00Z"
+},
+"dc20883d3b": {
+"title": "没想到我这个对苹果软件无感的人，居然买了两台二手的苹果电脑",
+"link": "https://www.v2ex.com/t/1262482",
+"first": "2026-12-06T07:00:00Z"
+},
+"hb4c254a78": {
+"title": "ibelick/skills — Making things with agents.",
+"link": "https://github.com/ibelick/skills",
+"first": "2026-12-06T07:00:00Z"
+},
+"h6a4fe4cda": {
+"title": "huladabang/luci-theme-maofan — MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
+"link": "https://github.com/huladabang/luci-theme-maofan",
+"first": "2026-12-06T07:00:00Z"
+},
+"h754dcd052": {
+"title": "xikhar/pixelcore — An Agent Skill for making pixel art games and animations",
+"link": "https://github.com/xikhar/pixelcore",
+"first": "2026-12-06T07:00:00Z"
+},
+"hfccfb3ba1": {
+"title": "viante-ai/free-face-recognition — face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition",
+"link": "https://github.com/viante-ai/free-face-recognition",
+"first": "2026-12-06T07:00:00Z"
+},
+"h99d6f05f3": {
+"title": "l0K1ngg/how-to-train-your-gpt-zh — How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+"link": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+"first": "2026-12-06T07:00:00Z"
 }
 }
 }
