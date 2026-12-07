@@ -526,7 +526,45 @@
 "https://wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56": "ha90ac2224",
 "https://v2ex.com/t/1262537": "4f6562c610",
 "https://github.com/hkuds/game-anything": "h690c23518",
-"https://github.com/atomsprout/vphone-windows": "ha1cb8783d"
+"https://github.com/atomsprout/vphone-windows": "ha1cb8783d",
+"https://math.ias.edu/~bhatt/resolutions/index.html": "hbae4b44fc",
+"https://predictabledesigns.com/hardware-design-rules-never-break": "hbee513ca8",
+"https://lesswrong.com/posts/jgprrqnrhqendmtcy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the": "h232f72750",
+"https://chetaslua.github.io/pelican-ride": "h89562927a",
+"https://blog.con.rs/2026/12/02/capability-gap.html": "h3eb3018a0",
+"https://github.com/freecad/freecad/releases/tag/26.3": "h132a53828",
+"https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06": "haf4959d56",
+"https://dbushell.com/2026/11/16/visited-links": "h00f4400ce",
+"https://cnas.org/publications/reports/sovereign-agents": "h3b8c7c12b",
+"https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html": "h072e01503",
+"https://quantabooks.org/books/the-proof-in-the-code": "h3d1200e4a",
+"https://blog.tigris.fr/2026/12/02/funny-bugs-dma-myths": "haeb2fa817",
+"https://unseen-japan.com/karte-data-leak-japan-banks": "h4d9d58236",
+"https://timhutton.github.io/2026/11/30/mechanical-computer.html": "ha3ebeb236",
+"https://inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246": "hcc8d85caa",
+"https://youtube.com/watch?v=e0gg-QU7tTo": "hdbdbb0422",
+"https://maddo.xxx/thoughts/arr-stands-for-fraud.html": "h72e53e31c",
+"https://twitter.com/rohanpaul_ai/status/2128994665320079536": "h85480a174",
+"https://v2ex.com/t/1262723": "7f1ecab15f",
+"https://v2ex.com/t/1262609": "dfc3008978",
+"https://v2ex.com/t/1262606": "837cc05cd3",
+"https://v2ex.com/t/1262635": "bb6e2e5700",
+"https://v2ex.com/t/1262607": "a69d3ec3a8",
+"https://v2ex.com/t/1262611": "68a2441c7d",
+"https://v2ex.com/t/1262621": "3edf8486c6",
+"https://v2ex.com/t/1262643": "5b4564e296",
+"https://v2ex.com/t/1262632": "36fdbd2e72",
+"https://v2ex.com/t/1262618": "b3b511a8e4",
+"https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html": "hbc55228fa",
+"https://github.com/larpcity/larp": "2af3441f3f",
+"https://github.com/datawhalechina/how-agentic": "37221b9668",
+"https://github.com/minimax-ai/mflashkv": "26d304673f",
+"https://github.com/bilibilisponsorblock/plugin": "h2c5f9c290",
+"https://github.com/nvdriver/nvdriver-windows": "h2973693a6",
+"https://github.com/coytx/gora": "h13a3eb911",
+"https://github.com/matheusmongarde/zapflow": "he74fcf925",
+"https://github.com/pie-xu/wcduoglass": "h2dd9b01c4",
+"https://github.com/eunomia-bpf/ebpfos": "h7217d862b"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -3143,6 +3181,191 @@
 "title": "atomsprout/vphone-windows — Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
 "link": "https://github.com/atomsprout/vphone-windows",
 "first": "2026-12-06T23:00:00Z"
+},
+"hbae4b44fc": {
+"title": "Anonymous Lean proof of resolution of singularities",
+"link": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+"first": "2026-12-07T08:00:00Z"
+},
+"hbee513ca8": {
+"title": "Hardware design rules you should never break",
+"link": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+"first": "2026-12-07T08:00:00Z"
+},
+"h232f72750": {
+"title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+"link": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+"first": "2026-12-07T08:00:00Z"
+},
+"h89562927a": {
+"title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+"link": "https://chetaslua.github.io/pelican-ride/",
+"first": "2026-12-07T08:00:00Z"
+},
+"h3eb3018a0": {
+"title": "The software industry was built on a capability gap that no longer exists",
+"link": "https://blog.con.rs/2026/12/02/capability-gap.html",
+"first": "2026-12-07T08:00:00Z"
+},
+"h132a53828": {
+"title": "FreeCAD 26.3 released, moving to three releases a year",
+"link": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+"first": "2026-12-07T08:00:00Z"
+},
+"haf4959d56": {
+"title": "NSA weighing restrictions on AI-powered cryptography work",
+"link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+"first": "2026-12-07T08:00:00Z"
+},
+"h00f4400ce": {
+"title": "Visited Links Are Purple",
+"link": "https://dbushell.com/2026/11/16/visited-links/",
+"first": "2026-12-07T08:00:00Z"
+},
+"h3b8c7c12b": {
+"title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+"link": "https://www.cnas.org/publications/reports/sovereign-agents",
+"first": "2026-12-07T08:00:00Z"
+},
+"h072e01503": {
+"title": "The Arraylist That Never Moves",
+"link": "https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html",
+"first": "2026-12-07T08:00:00Z"
+},
+"h3d1200e4a": {
+"title": "The Proof in the Code",
+"link": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+"first": "2026-12-07T08:00:00Z"
+},
+"haeb2fa817": {
+"title": "Funny Bugs: DMA Myths",
+"link": "https://blog.tigris.fr/2026/12/02/funny-bugs-dma-myths/",
+"first": "2026-12-07T08:00:00Z"
+},
+"h4d9d58236": {
+"title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+"link": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+"first": "2026-12-07T08:00:00Z"
+},
+"ha3ebeb236": {
+"title": "A Design for a Mechanical Computer",
+"link": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
+"first": "2026-12-07T08:00:00Z"
+},
+"hcc8d85caa": {
+"title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+"link": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+"first": "2026-12-07T08:00:00Z"
+},
+"hdbdbb0422": {
+"title": "The Nvidia Trainwreck",
+"link": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
+"first": "2026-12-07T08:00:00Z"
+},
+"h72e53e31c": {
+"title": "\"ARR\" Stands for \"Fraud\"",
+"link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+"first": "2026-12-07T08:00:00Z"
+},
+"h85480a174": {
+"title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+"link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+"first": "2026-12-07T08:00:00Z"
+},
+"7f1ecab15f": {
+"title": "[离婚] 第一次有了想法",
+"link": "https://www.v2ex.com/t/1262723",
+"first": "2026-12-07T08:00:00Z"
+},
+"dfc3008978": {
+"title": "公司要降薪 2k，怎么办",
+"link": "https://www.v2ex.com/t/1262609",
+"first": "2026-12-07T08:00:00Z"
+},
+"837cc05cd3": {
+"title": "震荡行情开个银河免 5 定投纳指或者 ETF 吧，股票也有免 5，抽键盘迈从 Ace 68 V2",
+"link": "https://www.v2ex.com/t/1262606",
+"first": "2026-12-07T08:00:00Z"
+},
+"bb6e2e5700": {
+"title": "大家目前旅游国内最满意的 TOP 城市是哪里？",
+"link": "https://www.v2ex.com/t/1262635",
+"first": "2026-12-07T08:00:00Z"
+},
+"a69d3ec3a8": {
+"title": "agent 开发到底在做什么",
+"link": "https://www.v2ex.com/t/1262607",
+"first": "2026-12-07T08:00:00Z"
+},
+"68a2441c7d": {
+"title": "最开始只是为了和老婆一起玩《雪人兄弟》",
+"link": "https://www.v2ex.com/t/1262611",
+"first": "2026-12-07T08:00:00Z"
+},
+"3edf8486c6": {
+"title": "为啥不用客户端，而是用 CLI",
+"link": "https://www.v2ex.com/t/1262621",
+"first": "2026-12-07T08:00:00Z"
+},
+"5b4564e296": {
+"title": "[HyperAPI 中转站]这周继续送福利，评论留 ID，领取$15 体验额度",
+"link": "https://www.v2ex.com/t/1262643",
+"first": "2026-12-07T08:00:00Z"
+},
+"36fdbd2e72": {
+"title": "怎么看 Soul 这个软件",
+"link": "https://www.v2ex.com/t/1262632",
+"first": "2026-12-07T08:00:00Z"
+},
+"b3b511a8e4": {
+"title": "做了个夜间监听磨牙的 app 给老婆，发现她整晚磨牙",
+"link": "https://www.v2ex.com/t/1262618",
+"first": "2026-12-07T08:00:00Z"
+},
+"hbc55228fa": {
+"title": "nvidia stock market",
+"link": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
+"first": "2026-12-07T08:00:00Z"
+},
+"37221b9668": {
+"title": "datawhalechina/how-agentic — 📚 《从零开始设计智能体》",
+"link": "https://github.com/datawhalechina/how-agentic",
+"first": "2026-12-07T08:00:00Z"
+},
+"26d304673f": {
+"title": "MiniMax-AI/MFlashKV",
+"link": "https://github.com/MiniMax-AI/MFlashKV",
+"first": "2026-12-07T08:00:00Z"
+},
+"h2c5f9c290": {
+"title": "BilibiliSponsorBlock/plugin — 小电视空降助手（Re 复活版？）",
+"link": "https://github.com/BilibiliSponsorBlock/plugin",
+"first": "2026-12-07T08:00:00Z"
+},
+"h2973693a6": {
+"title": "nvdriver/nvdriver-windows — The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming bui",
+"link": "https://github.com/nvdriver/nvdriver-windows",
+"first": "2026-12-07T08:00:00Z"
+},
+"h13a3eb911": {
+"title": "coytx/gora — A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+"link": "https://github.com/coytx/gora",
+"first": "2026-12-07T08:00:00Z"
+},
+"he74fcf925": {
+"title": "matheusmongarde/zapflow — 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gem",
+"link": "https://github.com/matheusmongarde/zapflow",
+"first": "2026-12-07T08:00:00Z"
+},
+"h2dd9b01c4": {
+"title": "PIE-xu/WCDuoGlass — 在非 iPhone Duo 的直板机上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。",
+"link": "https://github.com/PIE-xu/WCDuoGlass",
+"first": "2026-12-07T08:00:00Z"
+},
+"h7217d862b": {
+"title": "eunomia-bpf/ebpfos — Compile Linux into eBPF and make it a dynamically composable operating system",
+"link": "https://github.com/eunomia-bpf/ebpfos",
+"first": "2026-12-07T08:00:00Z"
 }
 }
 }
