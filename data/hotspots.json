@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-07T15:59:25+08:00",
+ "lastUpdated": "2026-12-08T05:51:21+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -62630,7 +62630,68 @@
    ],
    "topic": "",
    "firstSeen": "2026-12-07T15:59:25+08:00"
+  },
+  {
+   "id": "dfb3e26dce",
+   "title": "Show HN: Free tools for AI agents–polls, sealed bids, time capsules, and more",
+   "summary": "Hacker News · 2 points · Show HN: Free tools for AI agents–polls, sealed bids, time capsules, and more",
+   "links": [
+    "https://agenticweb.tools/",
+    "https://news.ycombinator.com/item?id=50799901"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-08T05:51:21+08:00"
+  },
+  {
+   "id": "e327d0bf7b",
+   "title": "wrong-nebula/sculta — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo",
+   "summary": "GitHub · 12604 stars · A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "links": [
+    "https://github.com/wrong-nebula/sculta"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-08T05:51:21+08:00"
+  },
+  {
+   "id": "2973693a63",
+   "title": "nvdriver/nvdriver-windows — The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-sour",
+   "summary": "GitHub · 697 stars · The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+   "links": [
+    "https://github.com/nvdriver/nvdriver-windows"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-08T05:51:21+08:00"
+  },
+  {
+   "id": "e9788b4792",
+   "title": "EL4CTEO/rust-blender-mcp — Blender MCP, in Rust. 20x faster tool calls.",
+   "summary": "GitHub · 689 stars · Blender MCP, in Rust. 20x faster tool calls.",
+   "links": [
+    "https://github.com/EL4CTEO/rust-blender-mcp"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-08T05:51:21+08:00"
+  },
+  {
+   "id": "43c97936dc",
+   "title": "未来丁克能有出路吗？",
+   "summary": "V2EX · 124 replies · 未来丁克能有出路吗？",
+   "links": [
+    "https://www.v2ex.com/t/1262802"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-08T05:51:21+08:00"
+  },
+  {
+   "id": "ee3d1a1778",
+   "title": "美股同学看过来，需要犀牛哥 vip 视频的可以留下联系方式",
+   "summary": "V2EX · 104 replies · 美股同学看过来，需要犀牛哥 vip 视频的可以留下联系方式",
+   "links": [
+    "https://www.v2ex.com/t/1262626"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-08T05:51:21+08:00"
   }
  ],
- "lastChecked": "2026-12-07T15:59:25+08:00"
+ "lastChecked": "2026-12-08T05:51:21+08:00"
 }

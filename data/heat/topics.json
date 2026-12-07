@@ -564,7 +564,43 @@
 "https://github.com/coytx/gora": "h13a3eb911",
 "https://github.com/matheusmongarde/zapflow": "he74fcf925",
 "https://github.com/pie-xu/wcduoglass": "h2dd9b01c4",
-"https://github.com/eunomia-bpf/ebpfos": "h7217d862b"
+"https://github.com/eunomia-bpf/ebpfos": "h7217d862b",
+"https://openwall.com/lists/oss-security/2026/12/07/3": "h7a4614fb2",
+"https://news.ycombinator.com/item?id=50798828": "h067366d28",
+"https://cohere.com/blog/transcribe-2": "ha309e17ee",
+"https://fig.blue/posts/they-are-vibecoding-in-the-field": "h5dac6f667",
+"https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets": "h70f523d22",
+"https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d": "h875ef9741",
+"https://githubstatus.com/incidents/53t083fsgv4t": "h772546d42",
+"https://github.com/xbox/cli/blob/main/docs/readme.md": "hceea52023",
+"https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives": "ha145a27b7",
+"https://teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017": "h7bebb0db8",
+"https://vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap": "h0e459235d",
+"https://arxiv.org/abs/2612.07426": "h2431274af",
+"https://int08h.com/post/p-256-obituary": "hd79e43e9e",
+"https://orlp.net/blog/utf8-dfa": "he55e2164d",
+"https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms": "h25748569b",
+"https://runconverge.com/careers/product-engineer": "hfce39c8c6",
+"https://github.com/gfire-sigs/gvx": "h368beba93",
+"https://jakobmaier.at/posts/off-grid-lora-in-the-alps": "h0d2502ee7",
+"https://news.ycombinator.com/item?id=50797973": "h86eb71a1d",
+"https://ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2": "h64d8d6bb7",
+"https://materia-ui.com": "h37a5df1fa",
+"https://takeitapart.app": "h2657d3810",
+"https://matduggan.com/so-all-software-is-free-as-in-money-now": "h1c6b9ce27",
+"https://wasmdroid.dev": "h089123843",
+"https://modulovalue.com/blog/vectorizing-ascii-decoding": "hb95ad42c8",
+"https://hex.pm/blog/security-incident-follow-up": "hd07eeac94",
+"https://nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd": "h644916f9f",
+"https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service": "h2b08caacd",
+"https://obdev.at/products/littlesnitch/index.html": "h9acfd45bd",
+"https://newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era": "hd3176a888",
+"https://v2ex.com/t/1262802": "43c97936dc",
+"https://v2ex.com/t/1262626": "ee3d1a1778",
+"https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit": "hd4b3377ae",
+"https://github.com/wrong-nebula/sculta": "d98472028d",
+"https://github.com/el4cteo/rust-blender-mcp": "e9788b4792",
+"https://github.com/sidharthrajaram/walle": "h177fbdc88"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -3366,6 +3402,181 @@
 "title": "eunomia-bpf/ebpfos — Compile Linux into eBPF and make it a dynamically composable operating system",
 "link": "https://github.com/eunomia-bpf/ebpfos",
 "first": "2026-12-07T08:00:00Z"
+},
+"h7a4614fb2": {
+"title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+"link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+"first": "2026-12-07T21:00:00Z"
+},
+"h067366d28": {
+"title": "Thank You HN: Six Years of Mathematics",
+"link": "https://news.ycombinator.com/item?id=50798828",
+"first": "2026-12-07T21:00:00Z"
+},
+"ha309e17ee": {
+"title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+"link": "https://cohere.com/blog/transcribe-2",
+"first": "2026-12-07T21:00:00Z"
+},
+"h5dac6f667": {
+"title": "They are vibecoding in the field",
+"link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+"first": "2026-12-07T21:00:00Z"
+},
+"h70f523d22": {
+"title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+"link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+"first": "2026-12-07T21:00:00Z"
+},
+"h875ef9741": {
+"title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+"link": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+"first": "2026-12-07T21:00:00Z"
+},
+"h772546d42": {
+"title": "Disruption with GitHub Actions",
+"link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+"first": "2026-12-07T21:00:00Z"
+},
+"hceea52023": {
+"title": "Xbox CLI",
+"link": "https://github.com/xbox/cli/blob/main/docs/README.md",
+"first": "2026-12-07T21:00:00Z"
+},
+"ha145a27b7": {
+"title": "GitHub needs collective moderation primitives",
+"link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+"first": "2026-12-07T21:00:00Z"
+},
+"h7bebb0db8": {
+"title": "Critical Vulnerability Chain in TeamViewer Clients",
+"link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+"first": "2026-12-07T21:00:00Z"
+},
+"h0e459235d": {
+"title": "Small acts of kindness matter more than you think (2023)",
+"link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+"first": "2026-12-07T21:00:00Z"
+},
+"h2431274af": {
+"title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+"link": "https://arxiv.org/abs/2612.07426",
+"first": "2026-12-07T21:00:00Z"
+},
+"hd79e43e9e": {
+"title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+"link": "https://www.int08h.com/post/p-256-obituary/",
+"first": "2026-12-07T21:00:00Z"
+},
+"he55e2164d": {
+"title": "A Better UTF-8 Automaton",
+"link": "https://orlp.net/blog/utf8-dfa/",
+"first": "2026-12-07T21:00:00Z"
+},
+"h25748569b": {
+"title": "Lawmakers Probe Data Security at ID Verification Firms",
+"link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+"first": "2026-12-07T21:00:00Z"
+},
+"hfce39c8c6": {
+"title": "Converge (YC S23) is hiring a product engineer (NYC)",
+"link": "https://www.runconverge.com/careers/product-engineer",
+"first": "2026-12-07T21:00:00Z"
+},
+"h368beba93": {
+"title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+"link": "https://github.com/gfire-sigs/gvx",
+"first": "2026-12-07T21:00:00Z"
+},
+"h0d2502ee7": {
+"title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+"link": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+"first": "2026-12-07T21:00:00Z"
+},
+"h86eb71a1d": {
+"title": "Ask HN: Is Learning a Waste of Time?",
+"link": "https://news.ycombinator.com/item?id=50797973",
+"first": "2026-12-07T21:00:00Z"
+},
+"h64d8d6bb7": {
+"title": "Tesla and SpaceX end talks over merger",
+"link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+"first": "2026-12-07T21:00:00Z"
+},
+"h37a5df1fa": {
+"title": "Materia-UI: A Final Fantasy VII UI component library",
+"link": "https://www.materia-ui.com/",
+"first": "2026-12-07T21:00:00Z"
+},
+"h2657d3810": {
+"title": "Bento: Take Software Apart",
+"link": "https://takeitapart.app/",
+"first": "2026-12-07T21:00:00Z"
+},
+"h1c6b9ce27": {
+"title": "So all software is free as in money now?",
+"link": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+"first": "2026-12-07T21:00:00Z"
+},
+"h089123843": {
+"title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+"link": "https://wasmdroid.dev/",
+"first": "2026-12-07T21:00:00Z"
+},
+"hb95ad42c8": {
+"title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+"link": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+"first": "2026-12-07T21:00:00Z"
+},
+"hd07eeac94": {
+"title": "Security Incident Follow-Up",
+"link": "https://hex.pm/blog/security-incident-follow-up",
+"first": "2026-12-07T21:00:00Z"
+},
+"h644916f9f": {
+"title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+"link": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+"first": "2026-12-07T21:00:00Z"
+},
+"h2b08caacd": {
+"title": "If you use Tokio, you should override the default allocator",
+"link": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+"first": "2026-12-07T21:00:00Z"
+},
+"h9acfd45bd": {
+"title": "Little Snitch 7 is available",
+"link": "https://www.obdev.at/products/littlesnitch/index.html",
+"first": "2026-12-07T21:00:00Z"
+},
+"hd3176a888": {
+"title": "The Flattening of Culture Enters the A.I. Era",
+"link": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+"first": "2026-12-07T21:00:00Z"
+},
+"43c97936dc": {
+"title": "未来丁克能有出路吗？",
+"link": "https://www.v2ex.com/t/1262802",
+"first": "2026-12-07T21:00:00Z"
+},
+"ee3d1a1778": {
+"title": "美股同学看过来，需要犀牛哥 vip 视频的可以留下联系方式",
+"link": "https://www.v2ex.com/t/1262626",
+"first": "2026-12-07T21:00:00Z"
+},
+"hd4b3377ae": {
+"title": "reddit age verification",
+"link": "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit",
+"first": "2026-12-07T21:00:00Z"
+},
+"e9788b4792": {
+"title": "EL4CTEO/rust-blender-mcp — Blender MCP, in Rust. 20x faster tool calls.",
+"link": "https://github.com/EL4CTEO/rust-blender-mcp",
+"first": "2026-12-07T21:00:00Z"
+},
+"h177fbdc88": {
+"title": "sidharthrajaram/walle — Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
+"link": "https://github.com/sidharthrajaram/walle",
+"first": "2026-12-07T21:00:00Z"
 }
 }
 }
