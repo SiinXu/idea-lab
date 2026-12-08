@@ -600,7 +600,39 @@
 "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit": "hd4b3377ae",
 "https://github.com/wrong-nebula/sculta": "d98472028d",
 "https://github.com/el4cteo/rust-blender-mcp": "e9788b4792",
-"https://github.com/sidharthrajaram/walle": "h177fbdc88"
+"https://github.com/sidharthrajaram/walle": "h177fbdc88",
+"https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally": "h81b7bc2ff",
+"https://mrbruh.com/zoom": "h8727ab594",
+"https://zhoujingyu.com/nedo": "h36b582f52",
+"https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593": "haef20cff8",
+"https://news.ycombinator.com/item?id=50796504": "hd4327896f",
+"https://est900.com/writeup": "h28186e71c",
+"https://defyallchallenges.com": "h0f1aacf2f",
+"https://gigazine.net/gsc_news/en/20260119-web-inside-internet-archives": "h47274c0d0",
+"https://davidbessis.substack.com/p/beyond-the-theorem-economy": "h188da2fde",
+"https://cbc.ca/lite/story/9.7447059": "h46331a7be",
+"https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously": "h93430fa7f",
+"https://postbirdapp.com": "h6c305ee01",
+"https://blog.coredump.cx/p/lets-make-a-theremin": "h148977bb0",
+"https://github.com/frickhazard/typescript-riemann-hypothesis": "hc7927a146",
+"https://psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars": "he5c8e9d87",
+"https://getfrostbyte.dev?via=hn": "h67b96ba23",
+"https://v2ex.com/t/1262841": "10c7cf7660",
+"https://v2ex.com/t/1262946": "c64cdc8ce8",
+"https://v2ex.com/t/1262948": "e09f0e4408",
+"https://v2ex.com/t/1262931": "cd05426b44",
+"https://v2ex.com/t/1262965": "4a9158d5d4",
+"https://v2ex.com/t/1263011": "93df019915",
+"https://v2ex.com/t/1262816": "f9e799c93a",
+"https://v2ex.com/t/1262949": "0e506de35d",
+"https://en.gamegpu.com/news/igry/grand-theft-auto-vi-zapustili-s-nejrorenderingom-dlss-5-na-svyazke-playstation-5-i-geforce-rtx-5090": "h6da26292c",
+"https://tech.yahoo.com/gaming/articles/free-ps5-ps4-multiplayer-weekend-130000430.html": "h6076d6d1b",
+"https://github.com/sai2fast/zword": "ae05a11d19",
+"https://github.com/liebridunin1973/meshmuse": "hd930445f9",
+"https://github.com/aporiafox/ai-xue": "h21b6b0bc7",
+"https://github.com/shengshu-ai/vidu-s3": "he8b1c6f3d",
+"https://github.com/peroroti1973/biomewright": "h6842b22cd",
+"https://github.com/bigedpauprof1983/commonvault": "h9f2511497"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -3577,6 +3609,166 @@
 "title": "sidharthrajaram/walle — Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
 "link": "https://github.com/sidharthrajaram/walle",
 "first": "2026-12-07T21:00:00Z"
+},
+"h81b7bc2ff": {
+"title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+"link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+"first": "2026-12-08T07:00:00Z"
+},
+"h8727ab594": {
+"title": "Finding a zero-day RCE in Zoom's custom video codec",
+"link": "https://mrbruh.com/zoom/",
+"first": "2026-12-08T07:00:00Z"
+},
+"h36b582f52": {
+"title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+"link": "https://zhoujingyu.com/nedo/",
+"first": "2026-12-08T07:00:00Z"
+},
+"haef20cff8": {
+"title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+"link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+"first": "2026-12-08T07:00:00Z"
+},
+"hd4327896f": {
+"title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+"link": "https://news.ycombinator.com/item?id=50796504",
+"first": "2026-12-08T07:00:00Z"
+},
+"h28186e71c": {
+"title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+"link": "https://est900.com/writeup",
+"first": "2026-12-08T07:00:00Z"
+},
+"h0f1aacf2f": {
+"title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+"link": "https://defyallchallenges.com/",
+"first": "2026-12-08T07:00:00Z"
+},
+"h47274c0d0": {
+"title": "What kind of facilities does the Internet Archive have and how is it operated?",
+"link": "https://gigazine.net/gsc_news/en/20260119-web-inside-internet-archives/",
+"first": "2026-12-08T07:00:00Z"
+},
+"h188da2fde": {
+"title": "Beyond the Theorem Economy",
+"link": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+"first": "2026-12-08T07:00:00Z"
+},
+"h46331a7be": {
+"title": "First footage of an anglerfish sucking prey into its toothed maw",
+"link": "https://www.cbc.ca/lite/story/9.7447059",
+"first": "2026-12-08T07:00:00Z"
+},
+"h93430fa7f": {
+"title": "The life and times of \"Colorless green ideas sleep furiously\"",
+"link": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+"first": "2026-12-08T07:00:00Z"
+},
+"h6c305ee01": {
+"title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+"link": "https://postbirdapp.com/",
+"first": "2026-12-08T07:00:00Z"
+},
+"h148977bb0": {
+"title": "Let's Make a Theremin",
+"link": "https://blog.coredump.cx/p/lets-make-a-theremin",
+"first": "2026-12-08T07:00:00Z"
+},
+"hc7927a146": {
+"title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+"link": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+"first": "2026-12-08T07:00:00Z"
+},
+"he5c8e9d87": {
+"title": "Dehydrated tardigrades may be able to survive a millennium on Mars",
+"link": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
+"first": "2026-12-08T07:00:00Z"
+},
+"h67b96ba23": {
+"title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+"link": "https://getfrostbyte.dev/?via=hn",
+"first": "2026-12-08T07:00:00Z"
+},
+"10c7cf7660": {
+"title": "送 50 个终身 Pro 码：把村驴家常菜谱做成了小程序「饭喜」，支持按预算一键配菜",
+"link": "https://www.v2ex.com/t/1262841",
+"first": "2026-12-08T07:00:00Z"
+},
+"c64cdc8ce8": {
+"title": "apple 真黑啊。 光上架 app 就要 688 了。一点都不给个人开发者活路啊",
+"link": "https://www.v2ex.com/t/1262946",
+"first": "2026-12-08T07:00:00Z"
+},
+"e09f0e4408": {
+"title": "习惯用 cli 是原罪吗？",
+"link": "https://www.v2ex.com/t/1262948",
+"first": "2026-12-08T07:00:00Z"
+},
+"cd05426b44": {
+"title": "身边有大龄女性么，55 岁以上未婚的，这样的女性退了休怎么生活",
+"link": "https://www.v2ex.com/t/1262931",
+"first": "2026-12-08T07:00:00Z"
+},
+"4a9158d5d4": {
+"title": "为了放心下楼摸鱼，我做了一个 macOS 离席锁屏小工具 Slipout：锁屏不黑屏 + 支持展示 Claude Code / Codex / Gemini 工作进度（送 20 个激活码）",
+"link": "https://www.v2ex.com/t/1262965",
+"first": "2026-12-08T07:00:00Z"
+},
+"93df019915": {
+"title": "AI 时代下，看着那帮混子同事都能写出像模像样的代码了，很无力",
+"link": "https://www.v2ex.com/t/1263011",
+"first": "2026-12-08T07:00:00Z"
+},
+"f9e799c93a": {
+"title": "大家对抗了这么久，还在坚持用 claude 吗",
+"link": "https://www.v2ex.com/t/1262816",
+"first": "2026-12-08T07:00:00Z"
+},
+"0e506de35d": {
+"title": "不知不觉来到 V 站这么久了",
+"link": "https://www.v2ex.com/t/1262949",
+"first": "2026-12-08T07:00:00Z"
+},
+"h6da26292c": {
+"title": "gta 6 playstation 5 neural rendering",
+"link": "https://en.gamegpu.com/news/igry/grand-theft-auto-vi-zapustili-s-nejrorenderingom-dlss-5-na-svyazke-playstation-5-i-geforce-rtx-5090",
+"first": "2026-12-08T07:00:00Z"
+},
+"h6076d6d1b": {
+"title": "playstation plus essential",
+"link": "https://tech.yahoo.com/gaming/articles/free-ps5-ps4-multiplayer-weekend-130000430.html",
+"first": "2026-12-08T07:00:00Z"
+},
+"ae05a11d19": {
+"title": "sai2fast/zword — The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the o",
+"link": "https://github.com/sai2fast/zword",
+"first": "2026-12-08T07:00:00Z"
+},
+"hd930445f9": {
+"title": "liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in y",
+"link": "https://github.com/liebridunin1973/meshmuse",
+"first": "2026-12-08T07:00:00Z"
+},
+"h21b6b0bc7": {
+"title": "aporiafox/AI-Xue — 《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+"link": "https://github.com/aporiafox/AI-Xue",
+"first": "2026-12-08T07:00:00Z"
+},
+"he8b1c6f3d": {
+"title": "shengshu-ai/Vidu-S3 — The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+"link": "https://github.com/shengshu-ai/Vidu-S3",
+"first": "2026-12-08T07:00:00Z"
+},
+"h6842b22cd": {
+"title": "peroroti1973/biomewright — <p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%\"</p",
+"link": "https://github.com/peroroti1973/biomewright",
+"first": "2026-12-08T07:00:00Z"
+},
+"h9f2511497": {
+"title": "bigedpauprof1983/commonvault — <p align=\"center\"<img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"</p",
+"link": "https://github.com/bigedpauprof1983/commonvault",
+"first": "2026-12-08T07:00:00Z"
 }
 }
 }
