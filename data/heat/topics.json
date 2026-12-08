@@ -632,7 +632,44 @@
 "https://github.com/aporiafox/ai-xue": "h21b6b0bc7",
 "https://github.com/shengshu-ai/vidu-s3": "he8b1c6f3d",
 "https://github.com/peroroti1973/biomewright": "h6842b22cd",
-"https://github.com/bigedpauprof1983/commonvault": "h9f2511497"
+"https://github.com/bigedpauprof1983/commonvault": "h9f2511497",
+"https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": "hbabec6204",
+"https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844": "h984b97d61",
+"https://lesswrong.com/posts/g4frpj6s9joahskwk/donald-knuth-near-the-end": "ha080ae5ee",
+"https://openrouter.ai/state-of-ai/2026": "hbb3d53942",
+"https://nianticspatial.com/blog/vega": "ha1aae36fc",
+"https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": "h2f9ccdae5",
+"https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion": "ha12e08a19",
+"https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update": "h45b6c3574",
+"https://experimental-history.com/p/life-has-seven-secrets-but-i-can": "h3ac6c3d1f",
+"https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en": "h7a555a4b8",
+"https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server": "h12ea3e12c",
+"https://thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance": "hb0757e78c",
+"https://yalereview.org/article/charlie-tyson-new-autodidacts": "hddd3db91e",
+"https://nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ": "hb20956a06",
+"https://news.ycombinator.com/item?id=50805617": "hfe0f0e23c",
+"https://fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria": "h5be77a78a",
+"https://wired.com/story/ai-vagueposting-is-fueling-encryption-panic": "h46dcd412a",
+"https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop": "he6d538523",
+"https://math.columbia.edu/~woit/wordpress?p=16037": "hab0582c35",
+"https://claude.com/changelog/cyber-safeguards-cryptanalysis": "h9e5d683e0",
+"https://hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716": "hc2c3574f4",
+"https://superspl.at/scene/5a0f9818": "h5913f6a41",
+"https://questdb.com/careers/core-database-engineer": "hff04b67cf",
+"https://unsung.aresluna.org/system-settings-and-its-last-mile-problem": "h5b3e874b0",
+"https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d": "h2543b91ef",
+"https://github.com/riseandignite/minimail": "h5f2a21e98",
+"https://twitter.com/__alpoge__/status/2130080183470411888": "hc30163424",
+"https://news.ycombinator.com/item?id=50808749": "hc76ae3362",
+"https://blog.klabbet.com/2026/12/07/local-llm-development-is-here": "h1df660383",
+"https://nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html": "h9032d8707",
+"https://v2ex.com/t/1263104": "267994c833",
+"https://v2ex.com/t/1263051": "434bb5365f",
+"https://v2ex.com/t/1262950": "66a6939ba7",
+"https://github.com/covex-code/covex-neuron": "897d223ada",
+"https://github.com/qwinkletee/fastsh": "hdc3302d53",
+"https://github.com/onuncapca1973/patchmind-free-api-for-blender": "h9fde09912",
+"https://github.com/righrasliastif1987/quadsmith": "hdbc126ee2"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -3769,6 +3806,186 @@
 "title": "bigedpauprof1983/commonvault — <p align=\"center\"<img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"</p",
 "link": "https://github.com/bigedpauprof1983/commonvault",
 "first": "2026-12-08T07:00:00Z"
+},
+"hbabec6204": {
+"title": "Nano Banana 3",
+"link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+"first": "2026-12-08T20:00:00Z"
+},
+"h984b97d61": {
+"title": "Security Update Regarding HashiCorp CI Systems",
+"link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+"first": "2026-12-08T20:00:00Z"
+},
+"hbb3d53942": {
+"title": "State of AI 2026 by OpenRouter",
+"link": "https://openrouter.ai/state-of-ai/2026",
+"first": "2026-12-08T20:00:00Z"
+},
+"ha1aae36fc": {
+"title": "Vega",
+"link": "https://www.nianticspatial.com/blog/vega",
+"first": "2026-12-08T20:00:00Z"
+},
+"h2f9ccdae5": {
+"title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+"link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+"first": "2026-12-08T20:00:00Z"
+},
+"ha12e08a19": {
+"title": "Why I worry about superhuman AI persuasion",
+"link": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+"first": "2026-12-08T20:00:00Z"
+},
+"h45b6c3574": {
+"title": "Updates to R2 Pricing in 2027",
+"link": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+"first": "2026-12-08T20:00:00Z"
+},
+"h3ac6c3d1f": {
+"title": "Life has seven secrets but I can only remember one at a time",
+"link": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+"first": "2026-12-08T20:00:00Z"
+},
+"h7a555a4b8": {
+"title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+"link": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+"first": "2026-12-08T20:00:00Z"
+},
+"h12ea3e12c": {
+"title": "Every infra tool eventually hosts a Minecraft server",
+"link": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
+"first": "2026-12-08T20:00:00Z"
+},
+"hb0757e78c": {
+"title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+"link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+"first": "2026-12-08T20:00:00Z"
+},
+"hddd3db91e": {
+"title": "The New Autodidacts",
+"link": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+"first": "2026-12-08T20:00:00Z"
+},
+"hb20956a06": {
+"title": "A.I. may threaten vital tool for digital security, NSA fears",
+"link": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
+"first": "2026-12-08T20:00:00Z"
+},
+"hfe0f0e23c": {
+"title": "Ten years ago I asked HN for help",
+"link": "https://news.ycombinator.com/item?id=50805617",
+"first": "2026-12-08T20:00:00Z"
+},
+"h5be77a78a": {
+"title": "Plasma physics progress towards fusion energy",
+"link": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+"first": "2026-12-08T20:00:00Z"
+},
+"h46dcd412a": {
+"title": "Vagueposting Is Fueling Encryption Panic",
+"link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+"first": "2026-12-08T20:00:00Z"
+},
+"he6d538523": {
+"title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+"link": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+"first": "2026-12-08T20:00:00Z"
+},
+"hab0582c35": {
+"title": "The Singularity",
+"link": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+"first": "2026-12-08T20:00:00Z"
+},
+"h9e5d683e0": {
+"title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+"link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+"first": "2026-12-08T20:00:00Z"
+},
+"hc2c3574f4": {
+"title": "Frank Miller, Comic Book Titan, Dies at 69",
+"link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+"first": "2026-12-08T20:00:00Z"
+},
+"h5913f6a41": {
+"title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+"link": "https://superspl.at/scene/5a0f9818",
+"first": "2026-12-08T20:00:00Z"
+},
+"hff04b67cf": {
+"title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+"link": "https://questdb.com/careers/core-database-engineer/",
+"first": "2026-12-08T20:00:00Z"
+},
+"h5b3e874b0": {
+"title": "System Settings and its last mile problem",
+"link": "https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/",
+"first": "2026-12-08T20:00:00Z"
+},
+"h2543b91ef": {
+"title": "Measuring the impact of ads on Netflix",
+"link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
+"first": "2026-12-08T20:00:00Z"
+},
+"h5f2a21e98": {
+"title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+"link": "https://github.com/riseandignite/minimail",
+"first": "2026-12-08T20:00:00Z"
+},
+"hc30163424": {
+"title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+"link": "https://twitter.com/__alpoge__/status/2130080183470411888",
+"first": "2026-12-08T20:00:00Z"
+},
+"hc76ae3362": {
+"title": "Ask HN: I'm burned out",
+"link": "https://news.ycombinator.com/item?id=50808749",
+"first": "2026-12-08T20:00:00Z"
+},
+"h1df660383": {
+"title": "Local LLM Development is here?",
+"link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+"first": "2026-12-08T20:00:00Z"
+},
+"h9032d8707": {
+"title": "Australia Post hacked, data of 5M customers accessed",
+"link": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+"first": "2026-12-08T20:00:00Z"
+},
+"267994c833": {
+"title": "有个朋友，已婚，分手十多年的前女友突然加好友诉苦婚姻，该如何对待",
+"link": "https://www.v2ex.com/t/1263104",
+"first": "2026-12-08T20:00:00Z"
+},
+"434bb5365f": {
+"title": "为什么大家都在用 Tailscale，而不是功能看起来差不多的 ZeroTier？",
+"link": "https://www.v2ex.com/t/1263051",
+"first": "2026-12-08T20:00:00Z"
+},
+"66a6939ba7": {
+"title": "iOS 上有什么好用的 V2EX 客户端啊",
+"link": "https://www.v2ex.com/t/1262950",
+"first": "2026-12-08T20:00:00Z"
+},
+"897d223ada": {
+"title": "Covex-Code/covex-neuron",
+"link": "https://github.com/Covex-Code/covex-neuron",
+"first": "2026-12-08T20:00:00Z"
+},
+"hdc3302d53": {
+"title": "QwinkleTee/fastsh — Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+"link": "https://github.com/QwinkleTee/fastsh",
+"first": "2026-12-08T20:00:00Z"
+},
+"h9fde09912": {
+"title": "onuncapca1973/patchmind-free-api-for-blender — Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle,",
+"link": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+"first": "2026-12-08T20:00:00Z"
+},
+"hdbc126ee2": {
+"title": "righrasliastif1987/quadsmith — <p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
+"link": "https://github.com/righrasliastif1987/quadsmith",
+"first": "2026-12-08T20:00:00Z"
 }
 }
 }
