@@ -669,7 +669,33 @@
 "https://github.com/covex-code/covex-neuron": "897d223ada",
 "https://github.com/qwinkletee/fastsh": "hdc3302d53",
 "https://github.com/onuncapca1973/patchmind-free-api-for-blender": "h9fde09912",
-"https://github.com/righrasliastif1987/quadsmith": "hdbc126ee2"
+"https://github.com/righrasliastif1987/quadsmith": "hdbc126ee2",
+"https://github.com/google/anneal": "hc6fc9559d",
+"https://twitter.com/paulmillr/status/2129049156719427881": "h6ce65027a",
+"https://web.eecs.umich.edu/~paulgrub/essay.html": "hc4d12c020",
+"https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery": "h7c2cdae63",
+"https://construction-physics.com/p/why-did-big-pharmaceutical-companies": "h1a32ebac1",
+"https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability": "h5398bfdf3",
+"https://daemonless.io": "h09518be56",
+"https://saariproject.web.illinois.edu": "he8196f2eb",
+"https://science.org/content/blog-post/after-lead-detonation-iowa": "h660283aa3",
+"https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315": "h0025f535e",
+"https://coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price": "hdd7153896",
+"https://twitter.com/id_aa_carmack/status/2130364067005251907": "hc38dd5ccd",
+"https://melmagazine.com/en-us/story/mudflap-girl": "h5d688124c",
+"https://nature.com/articles/s43247-025-02904-y": "h9bdd6f0b9",
+"https://v2ex.com/t/1263180": "ad4a9a2e6d",
+"https://v2ex.com/t/1263119": "3f2cd20a66",
+"https://v2ex.com/t/1263185": "a09024c919",
+"https://v2ex.com/t/1263124": "42e9abf0c2",
+"https://v2ex.com/t/1263224": "2d55298d4f",
+"https://v2ex.com/t/1263041": "00b3bc917a",
+"https://v2ex.com/t/1263216": "b60a8a7ab8",
+"https://github.com/ritonchain/awesome-claude-trading": "5050a8975f",
+"https://github.com/bunnymarcus/nano-banana-3-api": "h0f9d1c4c9",
+"https://github.com/aditya1404sal/wasmdroid": "h148ca3234",
+"https://github.com/bruceblay/materia-ui": "haf6fb627b",
+"https://github.com/nvlabs/nanolize": "he53d89f45"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -3986,6 +4012,136 @@
 "title": "righrasliastif1987/quadsmith — <p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
 "link": "https://github.com/righrasliastif1987/quadsmith",
 "first": "2026-12-08T20:00:00Z"
+},
+"hc6fc9559d": {
+"title": "Anneal – Formal verification for Rust programs in Lean 4",
+"link": "https://github.com/google/anneal",
+"first": "2026-12-09T05:00:00Z"
+},
+"h6ce65027a": {
+"title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+"link": "https://twitter.com/paulmillr/status/2129049156719427881",
+"first": "2026-12-09T05:00:00Z"
+},
+"hc4d12c020": {
+"title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+"link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+"first": "2026-12-09T05:00:00Z"
+},
+"h7c2cdae63": {
+"title": "Lapis Lazuli Found in Japan for First Time in Niigata",
+"link": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
+"first": "2026-12-09T05:00:00Z"
+},
+"h1a32ebac1": {
+"title": "Why did big pharmaceutical companies abandon antibiotics?",
+"link": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+"first": "2026-12-09T05:00:00Z"
+},
+"h5398bfdf3": {
+"title": "Cloudflare CLI (cf) 1.0 is now generally available",
+"link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+"first": "2026-12-09T05:00:00Z"
+},
+"h09518be56": {
+"title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+"link": "https://daemonless.io/",
+"first": "2026-12-09T05:00:00Z"
+},
+"he8196f2eb": {
+"title": "The Impossible Dance: Proving Saari's four-body conjecture after 56 years",
+"link": "https://saariproject.web.illinois.edu/",
+"first": "2026-12-09T05:00:00Z"
+},
+"h660283aa3": {
+"title": "After the Lead Detonation in Iowa",
+"link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+"first": "2026-12-09T05:00:00Z"
+},
+"h0025f535e": {
+"title": "The War Thunder Forum Closure",
+"link": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
+"first": "2026-12-09T05:00:00Z"
+},
+"hdd7153896": {
+"title": "GameStop exits its entire Bitcoin position at below purchase price",
+"link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+"first": "2026-12-09T05:00:00Z"
+},
+"hc38dd5ccd": {
+"title": "I am curious about the anti-AI motivations",
+"link": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+"first": "2026-12-09T05:00:00Z"
+},
+"h5d688124c": {
+"title": "The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)",
+"link": "https://melmagazine.com/en-us/story/mudflap-girl",
+"first": "2026-12-09T05:00:00Z"
+},
+"h9bdd6f0b9": {
+"title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife (2025)",
+"link": "https://www.nature.com/articles/s43247-025-02904-y",
+"first": "2026-12-09T05:00:00Z"
+},
+"ad4a9a2e6d": {
+"title": "大厂迎来大破解时代",
+"link": "https://www.v2ex.com/t/1263180",
+"first": "2026-12-09T05:00:00Z"
+},
+"3f2cd20a66": {
+"title": "关于是否生孩子，似乎风向变了？",
+"link": "https://www.v2ex.com/t/1263119",
+"first": "2026-12-09T05:00:00Z"
+},
+"a09024c919": {
+"title": "32 岁，作为男人第一次收到女生送花，感觉很奇妙。",
+"link": "https://www.v2ex.com/t/1263185",
+"first": "2026-12-09T05:00:00Z"
+},
+"42e9abf0c2": {
+"title": "ai 加持下众生平等",
+"link": "https://www.v2ex.com/t/1263124",
+"first": "2026-12-09T05:00:00Z"
+},
+"2d55298d4f": {
+"title": "还是遇到罗技 G304 的微动坏掉的问题了，修还是换？",
+"link": "https://www.v2ex.com/t/1263224",
+"first": "2026-12-09T05:00:00Z"
+},
+"00b3bc917a": {
+"title": "求推荐一个家用打印机，主要用来给孩子打印作业。",
+"link": "https://www.v2ex.com/t/1263041",
+"first": "2026-12-09T05:00:00Z"
+},
+"b60a8a7ab8": {
+"title": "昨晚开始 Antigravity 已经写不动 复杂的代码了。你们也是这样吗？",
+"link": "https://www.v2ex.com/t/1263216",
+"first": "2026-12-09T05:00:00Z"
+},
+"5050a8975f": {
+"title": "RitOnchain/awesome-claude-trading — Curated list of awesome Claude trading resources.",
+"link": "https://github.com/RitOnchain/awesome-claude-trading",
+"first": "2026-12-09T05:00:00Z"
+},
+"h0f9d1c4c9": {
+"title": "bunnymarcus/nano-banana-3-api — 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Tran",
+"link": "https://github.com/bunnymarcus/nano-banana-3-api",
+"first": "2026-12-09T05:00:00Z"
+},
+"h148ca3234": {
+"title": "Aditya1404Sal/wasmdroid — 📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No instal",
+"link": "https://github.com/Aditya1404Sal/wasmdroid",
+"first": "2026-12-09T05:00:00Z"
+},
+"haf6fb627b": {
+"title": "bruceblay/materia-ui",
+"link": "https://github.com/bruceblay/materia-ui",
+"first": "2026-12-09T05:00:00Z"
+},
+"he53d89f45": {
+"title": "NVlabs/nanolize — Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://disc",
+"link": "https://github.com/NVlabs/nanolize",
+"first": "2026-12-09T05:00:00Z"
 }
 }
 }
