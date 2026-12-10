@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-10T04:47:48+08:00",
+ "lastUpdated": "2026-12-10T17:33:00+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -63042,7 +63042,158 @@
    ],
    "topic": "",
    "firstSeen": "2026-12-10T04:47:48+08:00"
+  },
+  {
+   "id": "3c94d3fc24",
+   "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+   "summary": "Hacker News · 15 points · Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+   "links": [
+    "https://commonplace-technologies.github.io/kernel/testbed/",
+    "https://news.ycombinator.com/item?id=50822260"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-10T17:33:00+08:00"
+  },
+  {
+   "id": "6ac84088c5",
+   "title": "51bodila/quant-trading-math — The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python fu",
+   "summary": "GitHub · 1468 stars · The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+   "links": [
+    "https://github.com/51bodila/quant-trading-math"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-10T17:33:00+08:00"
+  },
+  {
+   "id": "148ca32345",
+   "title": "Aditya1404Sal/wasmdroid — 📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux k",
+   "summary": "GitHub · 1021 stars · 📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it run",
+   "links": [
+    "https://github.com/Aditya1404Sal/wasmdroid"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-10T17:33:00+08:00"
+  },
+  {
+   "id": "b026f5435d",
+   "title": "Misakago/langcore-live2d-studio — Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3,",
+   "summary": "GitHub · 953 stars · Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+   "links": [
+    "https://github.com/Misakago/langcore-live2d-studio"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-10T17:33:00+08:00"
+  },
+  {
+   "id": "0f9d1c4c9a",
+   "title": "bunnymarcus/nano-banana-3-api — 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, N",
+   "summary": "GitHub · 802 stars · 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+   "links": [
+    "https://github.com/bunnymarcus/nano-banana-3-api"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-10T17:33:00+08:00"
+  },
+  {
+   "id": "ebdf898bf7",
+   "title": "你们公司有这样的人吗",
+   "summary": "V2EX · 136 replies · 你们公司有这样的人吗",
+   "links": [
+    "https://www.v2ex.com/t/1263560"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-10T17:33:00+08:00"
+  },
+  {
+   "id": "04f6a55b6d",
+   "title": "失业了感到深深的绝望",
+   "summary": "V2EX · 114 replies · 失业了感到深深的绝望",
+   "links": [
+    "https://www.v2ex.com/t/1263447"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-10T17:33:00+08:00"
+  },
+  {
+   "id": "b6318aee08",
+   "title": "为啥我在 V2EX 逛了这么久, 没有人向我主动推荐 WD-40 ?",
+   "summary": "V2EX · 94 replies · 为啥我在 V2EX 逛了这么久, 没有人向我主动推荐 WD-40 ?",
+   "links": [
+    "https://www.v2ex.com/t/1263521"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-10T17:33:00+08:00"
+  },
+  {
+   "id": "be730ab5ee",
+   "title": "北京高性价比、干净早餐（练薄肌）",
+   "summary": "V2EX · 85 replies · 北京高性价比、干净早餐（练薄肌）",
+   "links": [
+    "https://www.v2ex.com/t/1263487"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-10T17:33:00+08:00"
+  },
+  {
+   "id": "50c63c1202",
+   "title": "115 网盘， 18 年 VIP/800 元/无空间，值不值得上车，有没有跑路风险？",
+   "summary": "V2EX · 85 replies · 115 网盘， 18 年 VIP/800 元/无空间，值不值得上车，有没有跑路风险？",
+   "links": [
+    "https://www.v2ex.com/t/1263499"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-10T17:33:00+08:00"
+  },
+  {
+   "id": "4fef8a4d7f",
+   "title": "115 周年庆福利，免费领取几十 T 空间，我领了 60T",
+   "summary": "V2EX · 72 replies · 115 周年庆福利，免费领取几十 T 空间，我领了 60T",
+   "links": [
+    "https://www.v2ex.com/t/1263466"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-10T17:33:00+08:00"
+  },
+  {
+   "id": "0e9be3a867",
+   "title": "小怪癖收集，我先来",
+   "summary": "V2EX · 67 replies · 小怪癖收集，我先来",
+   "links": [
+    "https://www.v2ex.com/t/1263546"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-10T17:33:00+08:00"
+  },
+  {
+   "id": "2abbbac562",
+   "title": "我开始讨厌 AI",
+   "summary": "V2EX · 66 replies · 我开始讨厌 AI",
+   "links": [
+    "https://www.v2ex.com/t/1263486"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-10T17:33:00+08:00"
+  },
+  {
+   "id": "7f7218f8fb",
+   "title": "最近卸载了 codex 里 superpowers",
+   "summary": "V2EX · 63 replies · 最近卸载了 codex 里 superpowers",
+   "links": [
+    "https://www.v2ex.com/t/1263517"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-10T17:33:00+08:00"
+  },
+  {
+   "id": "bdfc47a615",
+   "title": "兄弟，你屁股还好吗",
+   "summary": "V2EX · 62 replies · 兄弟，你屁股还好吗",
+   "links": [
+    "https://www.v2ex.com/t/1263542"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-10T17:33:00+08:00"
   }
  ],
- "lastChecked": "2026-12-10T04:47:48+08:00"
+ "lastChecked": "2026-12-10T17:33:00+08:00"
 }

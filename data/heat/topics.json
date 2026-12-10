@@ -728,7 +728,41 @@
 "https://v2ex.com/t/1263221": "8f8adfbf77",
 "https://v2ex.com/t/1263357": "d091cc2643",
 "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more": "hd57410325",
-"https://github.com/tiann/idroid": "823d6b6e06"
+"https://github.com/tiann/idroid": "823d6b6e06",
+"https://rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327": "h35fc02b04",
+"https://blog.bosscher.ch/posts/linux_memory_hierarchy": "haef4286fe",
+"https://github.com/facebookresearch/universal-brain": "he48dacd50",
+"https://fortiguard.com/psirt/fg-ir-26-290": "h2d393bca9",
+"https://olo-desktop.com": "hb1f8eb989",
+"https://toaster.locust.lol": "hfce582c51",
+"https://sec.cloudapps.cisco.com/security/center/content/ciscosecurityadvisory/cisco-sa-esa-code-inj-8zuterfw": "he5f3f1d92",
+"https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf": "h1eeca6e06",
+"https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce": "h0032c2ba6",
+"https://scattered-thoughts.net/writing/a-better-description-of-lsm-trees": "hf6d8bdf11",
+"https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school": "h1717187d1",
+"https://science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea": "h2b57b3fcd",
+"https://github.com/apple-aiml-research/ml-simplefold": "hc581b66a0",
+"https://sci.news/archaeology/paleolithic-souvenirs-15229.html": "h2f9e71faa",
+"https://lamag.com/technology/hidden-oil-wells": "hc44557f98",
+"https://awill.co/uwb-pt1": "hdc3278902",
+"https://lapcatsoftware.com/articles/2026/12/3.html": "h7d1bbed6d",
+"https://perthirtysix.com/how-the-heck-do-touchscreens-work": "h1ba45faf8",
+"https://lesswrong.com/posts/f9pajmlmbyzmwzydv/q3-5-timelines-update-looks-like-the-intelligence-explosion": "h94b7d2830",
+"https://causisresearch.com/notes/odes-in-constant-memory": "h93cb8d702",
+"https://v2ex.com/t/1263560": "ebdf898bf7",
+"https://v2ex.com/t/1263447": "04f6a55b6d",
+"https://v2ex.com/t/1263521": "b6318aee08",
+"https://v2ex.com/t/1263487": "be730ab5ee",
+"https://v2ex.com/t/1263499": "50c63c1202",
+"https://v2ex.com/t/1263466": "4fef8a4d7f",
+"https://v2ex.com/t/1263546": "0e9be3a867",
+"https://v2ex.com/t/1263486": "2abbbac562",
+"https://v2ex.com/t/1263517": "7f7218f8fb",
+"https://v2ex.com/t/1263542": "bdfc47a615",
+"https://github.com/51bodila/quant-trading-math": "6ac84088c5",
+"https://github.com/misakago/langcore-live2d-studio": "b026f5435d",
+"https://github.com/dominikscholz/walzer": "h33ee1bec4",
+"https://github.com/suyash-singh101/fast-dpdfnet": "hf95cdb248"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -4340,6 +4374,176 @@
 "title": "tiann/iDroid",
 "link": "https://github.com/tiann/iDroid",
 "first": "2026-12-09T20:00:00Z"
+},
+"h35fc02b04": {
+"title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+"link": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+"first": "2026-12-10T09:00:00Z"
+},
+"haef4286fe": {
+"title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+"link": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+"first": "2026-12-10T09:00:00Z"
+},
+"he48dacd50": {
+"title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+"link": "https://github.com/facebookresearch/universal-brain",
+"first": "2026-12-10T09:00:00Z"
+},
+"h2d393bca9": {
+"title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+"link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+"first": "2026-12-10T09:00:00Z"
+},
+"hb1f8eb989": {
+"title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+"link": "https://olo-desktop.com/",
+"first": "2026-12-10T09:00:00Z"
+},
+"hfce582c51": {
+"title": "Toaster – Turns whatever’s playing into live Strudel code",
+"link": "https://toaster.locust.lol",
+"first": "2026-12-10T09:00:00Z"
+},
+"he5f3f1d92": {
+"title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+"link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+"first": "2026-12-10T09:00:00Z"
+},
+"h1eeca6e06": {
+"title": "A bill to provide for federal oversight of frontier AI [pdf]",
+"link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+"first": "2026-12-10T09:00:00Z"
+},
+"h0032c2ba6": {
+"title": ".NET Framework flaw lets unauthenticated attackers run code",
+"link": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+"first": "2026-12-10T09:00:00Z"
+},
+"hf6d8bdf11": {
+"title": "A better description of LSM trees",
+"link": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
+"first": "2026-12-10T09:00:00Z"
+},
+"h1717187d1": {
+"title": "After Oakland installed classroom air purifiers, kids missed less school",
+"link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+"first": "2026-12-10T09:00:00Z"
+},
+"h2b57b3fcd": {
+"title": "Ancient islanders ferried wallabies across the open sea",
+"link": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
+"first": "2026-12-10T09:00:00Z"
+},
+"hc581b66a0": {
+"title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+"link": "https://github.com/apple-aiml-research/ml-simplefold",
+"first": "2026-12-10T09:00:00Z"
+},
+"h2f9e71faa": {
+"title": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
+"link": "https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html",
+"first": "2026-12-10T09:00:00Z"
+},
+"hc44557f98": {
+"title": "Oil Wells Hidden in Plain Sight in L.A",
+"link": "https://lamag.com/technology/hidden-oil-wells/",
+"first": "2026-12-10T09:00:00Z"
+},
+"hdc3278902": {
+"title": "Show HN: Ultra-wideband pt. 1 – how it works",
+"link": "https://awill.co/uwb-pt1",
+"first": "2026-12-10T09:00:00Z"
+},
+"h7d1bbed6d": {
+"title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
+"link": "https://lapcatsoftware.com/articles/2026/12/3.html",
+"first": "2026-12-10T09:00:00Z"
+},
+"h1ba45faf8": {
+"title": "How the Heck Do Touchscreens Work? (An Interactive Exploration)",
+"link": "https://perthirtysix.com/how-the-heck-do-touchscreens-work",
+"first": "2026-12-10T09:00:00Z"
+},
+"h94b7d2830": {
+"title": "Looks like the intelligence explosion will happen in 2027 after all",
+"link": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
+"first": "2026-12-10T09:00:00Z"
+},
+"h93cb8d702": {
+"title": "Learning differential equations from noisy time series on CPU in O(1) memory",
+"link": "https://causisresearch.com/notes/odes-in-constant-memory/",
+"first": "2026-12-10T09:00:00Z"
+},
+"ebdf898bf7": {
+"title": "你们公司有这样的人吗",
+"link": "https://www.v2ex.com/t/1263560",
+"first": "2026-12-10T09:00:00Z"
+},
+"04f6a55b6d": {
+"title": "失业了感到深深的绝望",
+"link": "https://www.v2ex.com/t/1263447",
+"first": "2026-12-10T09:00:00Z"
+},
+"b6318aee08": {
+"title": "为啥我在 V2EX 逛了这么久, 没有人向我主动推荐 WD-40 ?",
+"link": "https://www.v2ex.com/t/1263521",
+"first": "2026-12-10T09:00:00Z"
+},
+"be730ab5ee": {
+"title": "北京高性价比、干净早餐（练薄肌）",
+"link": "https://www.v2ex.com/t/1263487",
+"first": "2026-12-10T09:00:00Z"
+},
+"50c63c1202": {
+"title": "115 网盘， 18 年 VIP/800 元/无空间，值不值得上车，有没有跑路风险？",
+"link": "https://www.v2ex.com/t/1263499",
+"first": "2026-12-10T09:00:00Z"
+},
+"4fef8a4d7f": {
+"title": "115 周年庆福利，免费领取几十 T 空间，我领了 60T",
+"link": "https://www.v2ex.com/t/1263466",
+"first": "2026-12-10T09:00:00Z"
+},
+"0e9be3a867": {
+"title": "小怪癖收集，我先来",
+"link": "https://www.v2ex.com/t/1263546",
+"first": "2026-12-10T09:00:00Z"
+},
+"2abbbac562": {
+"title": "我开始讨厌 AI",
+"link": "https://www.v2ex.com/t/1263486",
+"first": "2026-12-10T09:00:00Z"
+},
+"7f7218f8fb": {
+"title": "最近卸载了 codex 里 superpowers",
+"link": "https://www.v2ex.com/t/1263517",
+"first": "2026-12-10T09:00:00Z"
+},
+"bdfc47a615": {
+"title": "兄弟，你屁股还好吗",
+"link": "https://www.v2ex.com/t/1263542",
+"first": "2026-12-10T09:00:00Z"
+},
+"6ac84088c5": {
+"title": "51bodila/quant-trading-math — The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie",
+"link": "https://github.com/51bodila/quant-trading-math",
+"first": "2026-12-10T09:00:00Z"
+},
+"b026f5435d": {
+"title": "Misakago/langcore-live2d-studio — Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5",
+"link": "https://github.com/Misakago/langcore-live2d-studio",
+"first": "2026-12-10T09:00:00Z"
+},
+"h33ee1bec4": {
+"title": "DominikScholz/walzer — The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small",
+"link": "https://github.com/DominikScholz/walzer",
+"first": "2026-12-10T09:00:00Z"
+},
+"hf95cdb248": {
+"title": "suyash-singh101/fast-dpdfnet — Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
+"link": "https://github.com/suyash-singh101/fast-dpdfnet",
+"first": "2026-12-10T09:00:00Z"
 }
 }
 }
