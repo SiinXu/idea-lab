@@ -807,7 +807,46 @@
 "https://github.com/skuza-oss/vodka": "d6ac1643d2",
 "https://github.com/anomalyco/tear": "de41b173c2",
 "https://github.com/erkamyaman/sleepytoken": "h71afd393c",
-"https://github.com/eltirera1986/tumblewick-sim": "h95b7acb7a"
+"https://github.com/eltirera1986/tumblewick-sim": "h95b7acb7a",
+"https://openai.com/index/introducing-gpt-6-3-astra": "ha0beaac74",
+"https://zeteo.uk/p/revealed-how-uk-police-use-phone": "h1f7456f9b",
+"https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process": "h671670422",
+"https://jank-lang.org/blog/2026-12-11-clojurenative": "h09702cc7e",
+"https://arxiv.org/abs/2509.24372": "h33cb3a08d",
+"https://openface.co": "h66d8794ac",
+"https://github.com/charmbracelet/crush/releases/tag/v1.0.0": "hae19a8845",
+"https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard": "h1190efacf",
+"https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html": "hf41254cd8",
+"https://swissre.com/reinsurance/insights/waymo-safety.html": "h314bb8453",
+"https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny": "he0d9baa5f",
+"https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics": "h22d7d2ce3",
+"https://cryptography-letter.ai": "h0e2f954bc",
+"https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants": "hc1f065810",
+"https://reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10": "h44069697f",
+"https://smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020": "h2a1f997a8",
+"https://eaton-works.com/2026/12/10/god-mode-at-the-border": "he264b91ff",
+"https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling": "ha48cdf31c",
+"https://twitter.com/gergelyorosz/status/2131474363119800642": "hfdf4a6d80",
+"https://hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material": "ha5e62838e",
+"https://techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops": "hd85f9f9bc",
+"https://bjoern-goetz.com/articles/decoding-fat12-fat-entries": "h5e715b1ef",
+"https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act": "hd7a4ae83f",
+"https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn": "h33d0a34c9",
+"https://zach.be/p/tensordyne-is-making-ai-compute-more": "he5fdbc7b6",
+"https://twitter.com/gergelyorosz/status/2131369752366821563": "ha8511d69e",
+"https://snowflake.com/en/blog/engineering/postgres-19-jit-default-change": "h9ecf2df7e",
+"https://scd31.com/posts/daily-driving-a-blackberry-again": "h25a51f005",
+"https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field": "h1653bb127",
+"https://earendil.com/posts/radius": "hfe45bdcb0",
+"https://v2ex.com/t/1263917": "d878837f83",
+"https://v2ex.com/t/1263831": "14acde4547",
+"https://v2ex.com/t/1263801": "b9f3663eb5",
+"https://v2ex.com/t/1263834": "acbe7c0723",
+"https://v2ex.com/t/1263817": "e09c4ee4bc",
+"https://v2ex.com/t/1263861": "1bb25da905",
+"https://github.com/anshpay/simbox": "93c9f84321",
+"https://github.com/ritonchain/awesome-free-ai-apis": "764ab47d3c",
+"https://github.com/maobao-ai/banana3-25d-parallax": "hd85eb631e"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -4814,6 +4853,201 @@
 "title": "eltirera1986/tumblewick-sim — Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with connected chunk",
 "link": "https://github.com/eltirera1986/tumblewick-sim",
 "first": "2026-12-11T03:00:00Z"
+},
+"ha0beaac74": {
+"title": "GPT-6.3 Astra",
+"link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+"first": "2026-12-11T20:00:00Z"
+},
+"h1f7456f9b": {
+"title": "Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
+"link": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
+"first": "2026-12-11T20:00:00Z"
+},
+"h671670422": {
+"title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+"link": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+"first": "2026-12-11T20:00:00Z"
+},
+"h09702cc7e": {
+"title": "Jank is being renamed to ClojureNative",
+"link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+"first": "2026-12-11T20:00:00Z"
+},
+"h33cb3a08d": {
+"title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+"link": "https://arxiv.org/abs/2509.24372",
+"first": "2026-12-11T20:00:00Z"
+},
+"h66d8794ac": {
+"title": "OpenFace – A permanent archive for open-source AI models",
+"link": "https://openface.co/",
+"first": "2026-12-11T20:00:00Z"
+},
+"hae19a8845": {
+"title": "Crush v1.0.0",
+"link": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+"first": "2026-12-11T20:00:00Z"
+},
+"h1190efacf": {
+"title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+"link": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+"first": "2026-12-11T20:00:00Z"
+},
+"hf41254cd8": {
+"title": "Is your son an open source AI hacker?",
+"link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+"first": "2026-12-11T20:00:00Z"
+},
+"h314bb8453": {
+"title": "What insurance claims say about Waymo safety",
+"link": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+"first": "2026-12-11T20:00:00Z"
+},
+"he0d9baa5f": {
+"title": "Lean is cool, but have you heard of Dafny?",
+"link": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+"first": "2026-12-11T20:00:00Z"
+},
+"h22d7d2ce3": {
+"title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+"link": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+"first": "2026-12-11T20:00:00Z"
+},
+"h0e2f954bc": {
+"title": "A Statement from Cryptography Researchers",
+"link": "https://cryptography-letter.ai",
+"first": "2026-12-11T20:00:00Z"
+},
+"hc1f065810": {
+"title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+"link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+"first": "2026-12-11T20:00:00Z"
+},
+"h44069697f": {
+"title": "DeepSeek weighs $250B IPO, filing by February",
+"link": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+"first": "2026-12-11T20:00:00Z"
+},
+"h2a1f997a8": {
+"title": "Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
+"link": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
+"first": "2026-12-11T20:00:00Z"
+},
+"he264b91ff": {
+"title": "Compromising Global Passport, Visa and Immigration Systems",
+"link": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+"first": "2026-12-11T20:00:00Z"
+},
+"ha48cdf31c": {
+"title": "The Oscillating Pendulum Is Bamboozling",
+"link": "https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling",
+"first": "2026-12-11T20:00:00Z"
+},
+"hfdf4a6d80": {
+"title": "IBM banning communications about HashiCorp incident",
+"link": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+"first": "2026-12-11T20:00:00Z"
+},
+"ha5e62838e": {
+"title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
+"link": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/",
+"first": "2026-12-11T20:00:00Z"
+},
+"hd85f9f9bc": {
+"title": "France24 Proves Iran Is Using Starlink to Target U.S. Troops",
+"link": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
+"first": "2026-12-11T20:00:00Z"
+},
+"h5e715b1ef": {
+"title": "Decoding FAT12 FAT entries by hand: 12-bit packing, odd and even clusters",
+"link": "https://bjoern-goetz.com/articles/decoding-fat12-fat-entries",
+"first": "2026-12-11T20:00:00Z"
+},
+"hd7a4ae83f": {
+"title": "Stop the STOP CSAM Act",
+"link": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+"first": "2026-12-11T20:00:00Z"
+},
+"h33d0a34c9": {
+"title": "Fault-Tolerant Industrial Networks: Lessons Senior Engineers Learn the Hard Way",
+"link": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
+"first": "2026-12-11T20:00:00Z"
+},
+"he5fdbc7b6": {
+"title": "Tensordyne is making AI more efficient using logarithms",
+"link": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
+"first": "2026-12-11T20:00:00Z"
+},
+"ha8511d69e": {
+"title": "HashiCorp hasn't updated about the breach since 44 hours",
+"link": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+"first": "2026-12-11T20:00:00Z"
+},
+"h9ecf2df7e": {
+"title": "Postgres 19: JIT Defaults Are Flip-Flopping",
+"link": "https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/",
+"first": "2026-12-11T20:00:00Z"
+},
+"h25a51f005": {
+"title": "I'm Back to Daily-Driving a BlackBerry Kind Of",
+"link": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
+"first": "2026-12-11T20:00:00Z"
+},
+"h1653bb127": {
+"title": "Drones that land on live power lines and recharge from the magnetic field",
+"link": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+"first": "2026-12-11T20:00:00Z"
+},
+"hfe45bdcb0": {
+"title": "Radius",
+"link": "https://earendil.com/posts/radius/",
+"first": "2026-12-11T20:00:00Z"
+},
+"d878837f83": {
+"title": "求助，老公被裁后在家炒股一年",
+"link": "https://www.v2ex.com/t/1263917",
+"first": "2026-12-11T20:00:00Z"
+},
+"14acde4547": {
+"title": "刚在 x 上看到一个话题 你用的第一个代码编辑器是什么？",
+"link": "https://www.v2ex.com/t/1263831",
+"first": "2026-12-11T20:00:00Z"
+},
+"b9f3663eb5": {
+"title": "上了 10 年班才发现 windows 可以快速复制绝对路径",
+"link": "https://www.v2ex.com/t/1263801",
+"first": "2026-12-11T20:00:00Z"
+},
+"acbe7c0723": {
+"title": "请教一下海归入职地方国企的问题",
+"link": "https://www.v2ex.com/t/1263834",
+"first": "2026-12-11T20:00:00Z"
+},
+"e09c4ee4bc": {
+"title": "求助, 发现家里人在赌博该怎么办",
+"link": "https://www.v2ex.com/t/1263817",
+"first": "2026-12-11T20:00:00Z"
+},
+"1bb25da905": {
+"title": "做一个 18 禁网站的核心挑战是什么？",
+"link": "https://www.v2ex.com/t/1263861",
+"first": "2026-12-11T20:00:00Z"
+},
+"93c9f84321": {
+"title": "anshpay/simbox — Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/X",
+"link": "https://github.com/anshpay/simbox",
+"first": "2026-12-11T20:00:00Z"
+},
+"764ab47d3c": {
+"title": "RitOnchain/awesome-free-ai-apis — Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+"link": "https://github.com/RitOnchain/awesome-free-ai-apis",
+"first": "2026-12-11T20:00:00Z"
+},
+"hd85eb631e": {
+"title": "maobao-ai/banana3-25d-parallax — Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth,",
+"link": "https://github.com/maobao-ai/banana3-25d-parallax",
+"first": "2026-12-11T20:00:00Z"
 }
 }
 }
