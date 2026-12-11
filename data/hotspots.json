@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-10T17:33:00+08:00",
+ "lastUpdated": "2026-12-11T11:24:17+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -63193,7 +63193,168 @@
    ],
    "topic": "",
    "firstSeen": "2026-12-10T17:33:00+08:00"
+  },
+  {
+   "id": "ffbb4dd720",
+   "title": "Show HN: Webrail - Compile websites into 0.2s HTTP calls for AI agents",
+   "summary": "Hacker News · 1 points · Show HN: Webrail - Compile websites into 0.2s HTTP calls for AI agents",
+   "links": [
+    "https://webrail.dev/",
+    "https://news.ycombinator.com/item?id=50838745"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-11T11:24:17+08:00"
+  },
+  {
+   "id": "34d40a7d42",
+   "title": "51bodila/all-uncensored-ai — Your own uncensored AI on your computer or phone. One command checks your device",
+   "summary": "GitHub · 1658 stars · Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "links": [
+    "https://github.com/51bodila/all-uncensored-ai"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-11T11:24:17+08:00"
+  },
+  {
+   "id": "af9cc8b832",
+   "title": "QwenLM/Qwen-SVG",
+   "summary": "GitHub · 1630 stars",
+   "links": [
+    "https://github.com/QwenLM/Qwen-SVG"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-11T11:24:17+08:00"
+  },
+  {
+   "id": "d6ac1643d2",
+   "title": "skuza-oss/vodka — VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and deskt",
+   "summary": "GitHub · 1371 stars · VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+   "links": [
+    "https://github.com/skuza-oss/vodka"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-11T11:24:17+08:00"
+  },
+  {
+   "id": "e48dacd509",
+   "title": "facebookresearch/universal-brain — Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fN",
+   "summary": "GitHub · 1126 stars · Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+   "links": [
+    "https://github.com/facebookresearch/universal-brain"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-11T11:24:17+08:00"
+  },
+  {
+   "id": "de41b173c2",
+   "title": "anomalyco/tear — Deterministic simulation and model-based testing. Verify your code.",
+   "summary": "GitHub · 868 stars · Deterministic simulation and model-based testing. Verify your code.",
+   "links": [
+    "https://github.com/anomalyco/tear"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-11T11:24:17+08:00"
+  },
+  {
+   "id": "56a22e26e9",
+   "title": "真是离了大谱了，我司要求 Redis 挂了的情况下应用必须正常运行",
+   "summary": "V2EX · 114 replies · 真是离了大谱了，我司要求 Redis 挂了的情况下应用必须正常运行",
+   "links": [
+    "https://www.v2ex.com/t/1263638"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-11T11:24:17+08:00"
+  },
+  {
+   "id": "c1838f71ba",
+   "title": "年后招聘市场行情会好一点吗？",
+   "summary": "V2EX · 55 replies · 年后招聘市场行情会好一点吗？",
+   "links": [
+    "https://www.v2ex.com/t/1263647"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-11T11:24:17+08:00"
+  },
+  {
+   "id": "a0fcd46841",
+   "title": "三个年纪相仿的知名主播，却是截然不同的人生",
+   "summary": "V2EX · 54 replies · 三个年纪相仿的知名主播，却是截然不同的人生",
+   "links": [
+    "https://www.v2ex.com/t/1263617"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-11T11:24:17+08:00"
+  },
+  {
+   "id": "15bb1ef1ae",
+   "title": "现在中国的网络环境很奇怪，评论区戾气极重",
+   "summary": "V2EX · 51 replies · 现在中国的网络环境很奇怪，评论区戾气极重",
+   "links": [
+    "https://www.v2ex.com/t/1263810"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-11T11:24:17+08:00"
+  },
+  {
+   "id": "2f71a3e4e1",
+   "title": "[macOS/iOS] 做了个可以带原文例句复习英语单词的 App (送 30 个 PRO 版 免费兑换码)",
+   "summary": "V2EX · 46 replies · [macOS/iOS] 做了个可以带原文例句复习英语单词的 App (送 30 个 PRO 版 免费兑换码)",
+   "links": [
+    "https://www.v2ex.com/t/1263679"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-11T11:24:17+08:00"
+  },
+  {
+   "id": "ae4c71900f",
+   "title": "不降薪找不到工作了吗？",
+   "summary": "V2EX · 42 replies · 不降薪找不到工作了吗？",
+   "links": [
+    "https://www.v2ex.com/t/1263776"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-11T11:24:17+08:00"
+  },
+  {
+   "id": "5b558c1c42",
+   "title": "买断的 1password 7 停止开发和维护了",
+   "summary": "V2EX · 39 replies · 买断的 1password 7 停止开发和维护了",
+   "links": [
+    "https://www.v2ex.com/t/1263659"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-11T11:24:17+08:00"
+  },
+  {
+   "id": "720fbf50e2",
+   "title": "Orca 很好，但它太重了，我做了轻量开源的原生 App「Cove」，无 WebView 套壳，支持原生 iOS 和 Android",
+   "summary": "V2EX · 37 replies · Orca 很好，但它太重了，我做了轻量开源的原生 App「Cove」，无 WebView 套壳，支持原生 iOS 和 Android",
+   "links": [
+    "https://www.v2ex.com/t/1263766"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-11T11:24:17+08:00"
+  },
+  {
+   "id": "6af0b3aa9e",
+   "title": "约定好的面试不来也不说的人是什么心理？",
+   "summary": "V2EX · 33 replies · 约定好的面试不来也不说的人是什么心理？",
+   "links": [
+    "https://www.v2ex.com/t/1263709"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-11T11:24:17+08:00"
+  },
+  {
+   "id": "fefdafcbe5",
+   "title": "一个理想中的浏览器翻译扩展：无社交属性、无账号体系、无遥测统计、无营销弹窗、不强制注册登录、不强制订阅、自由接入大模型",
+   "summary": "V2EX · 32 replies · 一个理想中的浏览器翻译扩展：无社交属性、无账号体系、无遥测统计、无营销弹窗、不强制注册登录、不强制订阅、自由接入大模型",
+   "links": [
+    "https://www.v2ex.com/t/1263595"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-11T11:24:17+08:00"
   }
  ],
- "lastChecked": "2026-12-10T17:33:00+08:00"
+ "lastChecked": "2026-12-11T11:24:17+08:00"
 }
