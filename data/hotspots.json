@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-12T04:48:52+08:00",
+ "lastUpdated": "2026-12-12T19:03:15+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -63434,7 +63434,138 @@
    ],
    "topic": "",
    "firstSeen": "2026-12-12T04:48:52+08:00"
+  },
+  {
+   "id": "5f1fe9e87c",
+   "title": "Show HN: Plug – a coordination primitive for AI that adapts to you",
+   "summary": "Hacker News · 1 points · Show HN: Plug – a coordination primitive for AI that adapts to you",
+   "links": [
+    "https://github.com/nikhilshinday/plug",
+    "https://news.ycombinator.com/item?id=50859478"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-12T19:03:15+08:00"
+  },
+  {
+   "id": "5b8fd9d1aa",
+   "title": "MeshInfiltratorGuide/Lossless-Scaling-Desktop — Lossless Scaling is a versatile application for resizing images and videos witho",
+   "summary": "GitHub · 1361 stars · Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution",
+   "links": [
+    "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-12T19:03:15+08:00"
+  },
+  {
+   "id": "71afd393c6",
+   "title": "erkamyaman/sleepytoken — Spends your leftover AI tokens while you sleep, turning the ideas in your notes ",
+   "summary": "GitHub · 1003 stars · Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+   "links": [
+    "https://github.com/erkamyaman/sleepytoken"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-12T19:03:15+08:00"
+  },
+  {
+   "id": "17047fbca1",
+   "title": "我也做了一个爆火的网站",
+   "summary": "V2EX · 56 replies · 我也做了一个爆火的网站",
+   "links": [
+    "https://www.v2ex.com/t/1264015"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-12T19:03:15+08:00"
+  },
+  {
+   "id": "9cd84d16ca",
+   "title": "瘫坐！6.3 很好用！",
+   "summary": "V2EX · 54 replies · 瘫坐！6.3 很好用！",
+   "links": [
+    "https://www.v2ex.com/t/1264049"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-12T19:03:15+08:00"
+  },
+  {
+   "id": "bcaa504d8d",
+   "title": "何去，何从",
+   "summary": "V2EX · 53 replies · 何去，何从",
+   "links": [
+    "https://www.v2ex.com/t/1264100"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-12T19:03:15+08:00"
+  },
+  {
+   "id": "0e5275162b",
+   "title": "大家有没有收集限免 app 的习惯？",
+   "summary": "V2EX · 28 replies · 大家有没有收集限免 app 的习惯？",
+   "links": [
+    "https://www.v2ex.com/t/1263988"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-12T19:03:15+08:00"
+  },
+  {
+   "id": "5d30d1ef9b",
+   "title": "没有人觉得“数字游民”这个概念本身很骗局吗",
+   "summary": "V2EX · 28 replies · 没有人觉得“数字游民”这个概念本身很骗局吗",
+   "links": [
+    "https://www.v2ex.com/t/1264097"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-12T19:03:15+08:00"
+  },
+  {
+   "id": "c5c9201a0b",
+   "title": "为什么大家这么喜欢旁路由而不是二级路由",
+   "summary": "V2EX · 25 replies · 为什么大家这么喜欢旁路由而不是二级路由",
+   "links": [
+    "https://www.v2ex.com/t/1264032"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-12T19:03:15+08:00"
+  },
+  {
+   "id": "1b97b8cb2e",
+   "title": "GPT-6.3 Astra 这一波 直接真正拉开了与国模的差距",
+   "summary": "V2EX · 25 replies · GPT-6.3 Astra 这一波 直接真正拉开了与国模的差距",
+   "links": [
+    "https://www.v2ex.com/t/1264108"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-12T19:03:15+08:00"
+  },
+  {
+   "id": "e9b7ec8ea0",
+   "title": "GPT-6.3 Astra 发布，全面升级",
+   "summary": "V2EX · 22 replies · GPT-6.3 Astra 发布，全面升级",
+   "links": [
+    "https://www.v2ex.com/t/1264041"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-12T19:03:15+08:00"
+  },
+  {
+   "id": "40d16bb7c0",
+   "title": "GPT-6.3 Astra 到底咋样啊",
+   "summary": "V2EX · 21 replies · GPT-6.3 Astra 到底咋样啊",
+   "links": [
+    "https://www.v2ex.com/t/1264062"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-12T19:03:15+08:00"
+  },
+  {
+   "id": "b9037606c3",
+   "title": "从我被喝茶 到闲鱼正式不允许境外 AI 服务 还不到一周",
+   "summary": "V2EX · 21 replies · 从我被喝茶 到闲鱼正式不允许境外 AI 服务 还不到一周",
+   "links": [
+    "https://www.v2ex.com/t/1264095"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-12T19:03:15+08:00"
   }
  ],
- "lastChecked": "2026-12-12T04:48:52+08:00"
+ "lastChecked": "2026-12-12T19:03:15+08:00"
 }

@@ -846,7 +846,44 @@
 "https://v2ex.com/t/1263861": "1bb25da905",
 "https://github.com/anshpay/simbox": "93c9f84321",
 "https://github.com/ritonchain/awesome-free-ai-apis": "764ab47d3c",
-"https://github.com/maobao-ai/banana3-25d-parallax": "hd85eb631e"
+"https://github.com/maobao-ai/banana3-25d-parallax": "hd85eb631e",
+"https://danshapiro.com/blog/2026/12/search-smuggling": "he1872195c",
+"https://neilmacintyre.com/posts/trace-act": "h3c41d53a6",
+"https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount": "hce720f7aa",
+"https://github.com/jart/cosmopolitan/releases/tag/5.0.0": "h8d786372d",
+"https://asteriskmag.com/issues/15/how-diplomats-see-the-world": "hc92fdd8ef",
+"https://simedw.com/2026/12/10/skiva-retro-console": "hdf75bd211",
+"https://portablemarkdown.com": "h9902f375a",
+"https://moreisdifferent.blog/p/detecting-random-number-generator": "h6d7f393f5",
+"https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html": "ha551dbe46",
+"https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html": "hfb0031762",
+"https://developers.googleblog.com/whats-new-in-tensorflow-222": "h43c1d6463",
+"https://news.ycombinator.com/item?id=50864361": "heaae64db6",
+"https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back": "hc36cd81f7",
+"https://blogs.mathworks.com/cleve/2013/11/25/the-ardent-titan-part-1": "he2456feac",
+"https://neocognition.io/blog/continual-learning-is-world-modeling": "h5442c599d",
+"https://news.ycombinator.com/item?id=50854831": "h76cf2a922",
+"https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do": "hafae50f19",
+"https://rdui.app": "hd48c06ef9",
+"https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": "h8176e92ea",
+"https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa": "h902f85496",
+"https://eraofai.org": "hbc3b3e84c",
+"https://spectrum.ieee.org/human-vs-machine-rights": "h704abe9d6",
+"https://yingtongli.me/blog/2026/11/02/drm7.html": "h9b25f3aee",
+"https://v2ex.com/t/1264015": "17047fbca1",
+"https://v2ex.com/t/1264049": "9cd84d16ca",
+"https://v2ex.com/t/1264100": "bcaa504d8d",
+"https://v2ex.com/t/1263988": "0e5275162b",
+"https://v2ex.com/t/1264097": "5d30d1ef9b",
+"https://v2ex.com/t/1264032": "c5c9201a0b",
+"https://v2ex.com/t/1264108": "1b97b8cb2e",
+"https://v2ex.com/t/1264041": "e9b7ec8ea0",
+"https://v2ex.com/t/1264062": "ha0beaac74",
+"https://v2ex.com/t/1264095": "b9037606c3",
+"https://github.com/meshinfiltratorguide/lossless-scaling-desktop": "5b8fd9d1aa",
+"https://github.com/warpdotdev/open-factory-spec": "h42fdbdb8a",
+"https://github.com/ace-music/ace-music-v1-flash": "ha4fd01cb5",
+"https://github.com/weightspacelabs/theta": "hca703b295"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -5048,6 +5085,181 @@
 "title": "maobao-ai/banana3-25d-parallax — Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth,",
 "link": "https://github.com/maobao-ai/banana3-25d-parallax",
 "first": "2026-12-11T20:00:00Z"
+},
+"he1872195c": {
+"title": "Search smuggling: AI rigs its research to prove its point",
+"link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+"first": "2026-12-12T11:00:00Z"
+},
+"h3c41d53a6": {
+"title": "Notes on the TRACE Act",
+"link": "https://neilmacintyre.com/posts/trace-act/",
+"first": "2026-12-12T11:00:00Z"
+},
+"hce720f7aa": {
+"title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+"link": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+"first": "2026-12-12T11:00:00Z"
+},
+"h8d786372d": {
+"title": "Cosmopolitan v5.0",
+"link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+"first": "2026-12-12T11:00:00Z"
+},
+"hc92fdd8ef": {
+"title": "How Diplomats See the World",
+"link": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+"first": "2026-12-12T11:00:00Z"
+},
+"hdf75bd211": {
+"title": "Show HN: I built a retro game console for my kids",
+"link": "https://simedw.com/2026/12/10/skiva-retro-console/",
+"first": "2026-12-12T11:00:00Z"
+},
+"h9902f375a": {
+"title": "Portable Markdown – A PDF Alternative",
+"link": "https://portablemarkdown.com",
+"first": "2026-12-12T11:00:00Z"
+},
+"h6d7f393f5": {
+"title": "Detecting unreported random number generation in scientific papers",
+"link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+"first": "2026-12-12T11:00:00Z"
+},
+"ha551dbe46": {
+"title": "Managing Ubuntu Desktops \"As Code\"",
+"link": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+"first": "2026-12-12T11:00:00Z"
+},
+"hfb0031762": {
+"title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+"link": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+"first": "2026-12-12T11:00:00Z"
+},
+"h43c1d6463": {
+"title": "TensorFlow Enters Maintenance Mode",
+"link": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+"first": "2026-12-12T11:00:00Z"
+},
+"heaae64db6": {
+"title": "One-shot fifteen minute game creation as an AI benchmark",
+"link": "https://news.ycombinator.com/item?id=50864361",
+"first": "2026-12-12T11:00:00Z"
+},
+"hc36cd81f7": {
+"title": "My bike was stolen. I tracked it down and got it back",
+"link": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+"first": "2026-12-12T11:00:00Z"
+},
+"he2456feac": {
+"title": "The Ardent Titan, part 1",
+"link": "https://blogs.mathworks.com/cleve/2013/11/25/the-ardent-titan-part-1/",
+"first": "2026-12-12T11:00:00Z"
+},
+"h5442c599d": {
+"title": "Continual Learning with Symbolic World Models",
+"link": "https://neocognition.io/blog/continual-learning-is-world-modeling",
+"first": "2026-12-12T11:00:00Z"
+},
+"h76cf2a922": {
+"title": "Ask HN: Technical books for learning AI?",
+"link": "https://news.ycombinator.com/item?id=50854831",
+"first": "2026-12-12T11:00:00Z"
+},
+"hafae50f19": {
+"title": "A kind thing more people should do",
+"link": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+"first": "2026-12-12T11:00:00Z"
+},
+"hd48c06ef9": {
+"title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+"link": "https://rdui.app",
+"first": "2026-12-12T11:00:00Z"
+},
+"h8176e92ea": {
+"title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+"link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+"first": "2026-12-12T11:00:00Z"
+},
+"h902f85496": {
+"title": "Don McLean has died",
+"link": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
+"first": "2026-12-12T11:00:00Z"
+},
+"hbc3b3e84c": {
+"title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+"link": "https://eraofai.org/",
+"first": "2026-12-12T11:00:00Z"
+},
+"h704abe9d6": {
+"title": "Humans Have Rights. Machines Do Not",
+"link": "https://spectrum.ieee.org/human-vs-machine-rights",
+"first": "2026-12-12T11:00:00Z"
+},
+"h9b25f3aee": {
+"title": "Investigating an early 2000s video game licensing system",
+"link": "https://yingtongli.me/blog/2026/11/02/drm7.html",
+"first": "2026-12-12T11:00:00Z"
+},
+"17047fbca1": {
+"title": "我也做了一个爆火的网站",
+"link": "https://www.v2ex.com/t/1264015",
+"first": "2026-12-12T11:00:00Z"
+},
+"9cd84d16ca": {
+"title": "瘫坐！6.3 很好用！",
+"link": "https://www.v2ex.com/t/1264049",
+"first": "2026-12-12T11:00:00Z"
+},
+"bcaa504d8d": {
+"title": "何去，何从",
+"link": "https://www.v2ex.com/t/1264100",
+"first": "2026-12-12T11:00:00Z"
+},
+"0e5275162b": {
+"title": "大家有没有收集限免 app 的习惯？",
+"link": "https://www.v2ex.com/t/1263988",
+"first": "2026-12-12T11:00:00Z"
+},
+"5d30d1ef9b": {
+"title": "没有人觉得“数字游民”这个概念本身很骗局吗",
+"link": "https://www.v2ex.com/t/1264097",
+"first": "2026-12-12T11:00:00Z"
+},
+"c5c9201a0b": {
+"title": "为什么大家这么喜欢旁路由而不是二级路由",
+"link": "https://www.v2ex.com/t/1264032",
+"first": "2026-12-12T11:00:00Z"
+},
+"1b97b8cb2e": {
+"title": "GPT-6.3 Astra 这一波 直接真正拉开了与国模的差距",
+"link": "https://www.v2ex.com/t/1264108",
+"first": "2026-12-12T11:00:00Z"
+},
+"e9b7ec8ea0": {
+"title": "GPT-6.3 Astra 发布，全面升级",
+"link": "https://www.v2ex.com/t/1264041",
+"first": "2026-12-12T11:00:00Z"
+},
+"b9037606c3": {
+"title": "从我被喝茶 到闲鱼正式不允许境外 AI 服务 还不到一周",
+"link": "https://www.v2ex.com/t/1264095",
+"first": "2026-12-12T11:00:00Z"
+},
+"5b8fd9d1aa": {
+"title": "MeshInfiltratorGuide/Lossless-Scaling-Desktop — Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple for",
+"link": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+"first": "2026-12-12T11:00:00Z"
+},
+"h42fdbdb8a": {
+"title": "warpdotdev/open-factory-spec — Open Factory Spec is an open, declarative specification for building software factories.",
+"link": "https://github.com/warpdotdev/open-factory-spec",
+"first": "2026-12-12T11:00:00Z"
+},
+"ha4fd01cb5": {
+"title": "ACE-Music/ACE-Music-V1-Flash — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
+"link": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+"first": "2026-12-12T11:00:00Z"
 }
 }
 }
