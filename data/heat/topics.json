@@ -883,7 +883,48 @@
 "https://github.com/meshinfiltratorguide/lossless-scaling-desktop": "5b8fd9d1aa",
 "https://github.com/warpdotdev/open-factory-spec": "h42fdbdb8a",
 "https://github.com/ace-music/ace-music-v1-flash": "ha4fd01cb5",
-"https://github.com/weightspacelabs/theta": "hca703b295"
+"https://github.com/weightspacelabs/theta": "hca703b295",
+"https://science.caseyhandmer.com/alzheimers": "h5a7841d2c",
+"https://math.mit.edu/~drew/erh": "h9bb58167b",
+"https://github.com/openai/math/blob/main/preprints/the-abc-conjecture-december-11-2026/paper.pdf": "h105ce8b24",
+"https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps": "h9bc498fc8",
+"https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors": "he07a944f6",
+"https://tunbury.org/2026/12/02/zinc-fpga": "h495372884",
+"https://github.com/mcfredward/tabletop-beamer": "h134841564",
+"https://pet-the-cat.pages.dev": "h456d43abf",
+"https://openwall.com/lists/oss-security/2026/12/12/5": "hfb82ed927",
+"https://bbc.co.uk/news/articles/cw62p1pevy79o": "h53a838a41",
+"https://github.com/jthwho/bmds": "h301bc62a4",
+"https://home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2": "h3cf29d839",
+"https://jakobmaier.at/posts/3-inch-toothpick-drone": "h90be313d8",
+"https://news.ycombinator.com/item?id=50865757": "h302e6d368",
+"https://github.com/openai/math/blob/main/preprints/algebraic-independence-of-odd-zeta-values-december-11-2026/paper.pdf": "h57cbcaab0",
+"https://denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey": "hc597db284",
+"https://github.com/pauli1go/a12z-linux": "h3828e21a8",
+"https://github.com/tuct/alpstuga-esphome": "hc916c64f9",
+"https://tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage": "h204d80d97",
+"https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is": "h5fdff982f",
+"https://blog.alexbeals.com/posts/curtis-botanical": "he3e78c75b",
+"https://colossus.com/article/thomas-peterffy-market-maker": "h06204b9f9",
+"https://no-slop-ui.dev": "ha82f5bdb6",
+"https://github.com/plainprince/pwb": "h0496d1737",
+"https://github.com/dadanobel/ptolemy": "hd86cc47da",
+"https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html": "hb704cf348",
+"https://wherewelive.bogachev.fr": "h2614bf5f3",
+"https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time": "hc6debaae6",
+"https://v2ex.com/t/1264131": "be24355dc8",
+"https://v2ex.com/t/1264176": "9afee76dce",
+"https://v2ex.com/t/1264221": "ecda1ded8d",
+"https://v2ex.com/t/1264093": "b9b582557b",
+"https://v2ex.com/t/1264143": "60e7444fb3",
+"https://v2ex.com/t/1264151": "5a0faa9db7",
+"https://github.com/meshinfiltratorguide/lossless-scaling-2026": "5b8fd9d1aa",
+"https://github.com/anomalyco/blood": "c38f326ed6",
+"https://github.com/51bodila/awesome-chatgpt-trading": "c67584a4b2",
+"https://github.com/papapitufo/atlas": "hba0cc38a8",
+"https://github.com/jaksenc/icon-design": "hd557f2a21",
+"https://github.com/petergpt/cpp-3d-styles": "h99c722c61",
+"https://github.com/rover1218/pixelperch": "hb97615892"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -5260,6 +5301,206 @@
 "title": "ACE-Music/ACE-Music-V1-Flash — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
 "link": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
 "first": "2026-12-12T11:00:00Z"
+},
+"h5a7841d2c": {
+"title": "I found re-used images in Alzheimer's papers",
+"link": "https://science.caseyhandmer.com/alzheimers/",
+"first": "2026-12-13T02:00:00Z"
+},
+"h9bb58167b": {
+"title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+"link": "https://math.mit.edu/~drew/erh/",
+"first": "2026-12-13T02:00:00Z"
+},
+"h105ce8b24": {
+"title": "The abc conjecture [pdf]",
+"link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+"first": "2026-12-13T02:00:00Z"
+},
+"h9bc498fc8": {
+"title": "Installing PWA just became way easier",
+"link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+"first": "2026-12-13T02:00:00Z"
+},
+"he07a944f6": {
+"title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+"link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+"first": "2026-12-13T02:00:00Z"
+},
+"h495372884": {
+"title": "Zinc: An OCaml Bytecode CPU on FPGA",
+"link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+"first": "2026-12-13T02:00:00Z"
+},
+"h134841564": {
+"title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+"link": "https://github.com/McFredward/TableTop-Beamer",
+"first": "2026-12-13T02:00:00Z"
+},
+"h456d43abf": {
+"title": "Cat Petting Simulator",
+"link": "https://pet-the-cat.pages.dev/",
+"first": "2026-12-13T02:00:00Z"
+},
+"hfb82ed927": {
+"title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+"link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+"first": "2026-12-13T02:00:00Z"
+},
+"h53a838a41": {
+"title": "Acorn Computers co-founder Chris Curry dies aged 80",
+"link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+"first": "2026-12-13T02:00:00Z"
+},
+"h301bc62a4": {
+"title": "BMDS – Bare Metal Do Stuff",
+"link": "https://github.com/jthwho/bmds",
+"first": "2026-12-13T02:00:00Z"
+},
+"h3cf29d839": {
+"title": "Critical security update in Home Assistant 2026.12.2",
+"link": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+"first": "2026-12-13T02:00:00Z"
+},
+"h90be313d8": {
+"title": "Building a 3″ 1S Toothpick FPV Drone",
+"link": "https://www.jakobmaier.at/posts/3-inch-toothpick-drone/",
+"first": "2026-12-13T02:00:00Z"
+},
+"h302e6d368": {
+"title": "Ask HN: What are your favorite niche books?",
+"link": "https://news.ycombinator.com/item?id=50865757",
+"first": "2026-12-13T02:00:00Z"
+},
+"h57cbcaab0": {
+"title": "Algebraic Independence of Odd Zeta Values [pdf]",
+"link": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+"first": "2026-12-13T02:00:00Z"
+},
+"hc597db284": {
+"title": "A Brain Tumor Patient's Journey",
+"link": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+"first": "2026-12-13T02:00:00Z"
+},
+"h3828e21a8": {
+"title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+"link": "https://github.com/Pauli1Go/a12z-linux",
+"first": "2026-12-13T02:00:00Z"
+},
+"hc916c64f9": {
+"title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+"link": "https://github.com/tuct/alpstuga-esphome",
+"first": "2026-12-13T02:00:00Z"
+},
+"h204d80d97": {
+"title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+"link": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+"first": "2026-12-13T02:00:00Z"
+},
+"h5fdff982f": {
+"title": "Teaching distributed SQLite to agree on what time it is",
+"link": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
+"first": "2026-12-13T02:00:00Z"
+},
+"he3e78c75b": {
+"title": "The Beauty of Curtis's Botanical Magazine",
+"link": "https://blog.alexbeals.com/posts/curtis-botanical",
+"first": "2026-12-13T02:00:00Z"
+},
+"h06204b9f9": {
+"title": "The Making of a Market Maker (2025)",
+"link": "https://colossus.com/article/thomas-peterffy-market-maker/",
+"first": "2026-12-13T02:00:00Z"
+},
+"ha82f5bdb6": {
+"title": "Show HN: No Slop UI",
+"link": "https://no-slop-ui.dev/",
+"first": "2026-12-13T02:00:00Z"
+},
+"h0496d1737": {
+"title": "Show HN: Building a peer to peer \"internet\"",
+"link": "https://github.com/plainprince/pwb",
+"first": "2026-12-13T02:00:00Z"
+},
+"hd86cc47da": {
+"title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+"link": "https://github.com/dadanobel/ptolemy",
+"first": "2026-12-13T02:00:00Z"
+},
+"hb704cf348": {
+"title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+"link": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+"first": "2026-12-13T02:00:00Z"
+},
+"h2614bf5f3": {
+"title": "Where we live, and where we don't",
+"link": "https://wherewelive.bogachev.fr/",
+"first": "2026-12-13T02:00:00Z"
+},
+"hc6debaae6": {
+"title": "QEMU is wasting your time",
+"link": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+"first": "2026-12-13T02:00:00Z"
+},
+"be24355dc8": {
+"title": "看看你的咪咪，想看谁就发给谁。",
+"link": "https://www.v2ex.com/t/1264131",
+"first": "2026-12-13T02:00:00Z"
+},
+"9afee76dce": {
+"title": "大陆如何入金到港卡损耗最小？",
+"link": "https://www.v2ex.com/t/1264176",
+"first": "2026-12-13T02:00:00Z"
+},
+"ecda1ded8d": {
+"title": "我开发了一个实时换脸播放器 App，内置浏览器换脸。送 20 个兑换码。先到先得。",
+"link": "https://www.v2ex.com/t/1264221",
+"first": "2026-12-13T02:00:00Z"
+},
+"b9b582557b": {
+"title": "怎么现在鸡场全是自研客户端了，发生了什么？这样不得养一个研发部门，成本更高吗？",
+"link": "https://www.v2ex.com/t/1264093",
+"first": "2026-12-13T02:00:00Z"
+},
+"60e7444fb3": {
+"title": "突发！Gemini 更新支持地区名单，中国大陆赫然在列！",
+"link": "https://www.v2ex.com/t/1264143",
+"first": "2026-12-13T02:00:00Z"
+},
+"5a0faa9db7": {
+"title": "怎样发现那些冷门好用的 App 呢？",
+"link": "https://www.v2ex.com/t/1264151",
+"first": "2026-12-13T02:00:00Z"
+},
+"c38f326ed6": {
+"title": "anomalyco/blood — A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+"link": "https://github.com/anomalyco/blood",
+"first": "2026-12-13T02:00:00Z"
+},
+"c67584a4b2": {
+"title": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, Tradi",
+"link": "https://github.com/51bodila/awesome-chatgpt-trading",
+"first": "2026-12-13T02:00:00Z"
+},
+"hba0cc38a8": {
+"title": "papapitufo/atlas — Claude Code plugin: see a codebase as nested boxes, and what changed",
+"link": "https://github.com/papapitufo/atlas",
+"first": "2026-12-13T02:00:00Z"
+},
+"hd557f2a21": {
+"title": "Jaksenc/icon-design — One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+"link": "https://github.com/Jaksenc/icon-design",
+"first": "2026-12-13T02:00:00Z"
+},
+"h99c722c61": {
+"title": "petergpt/cpp-3d-styles — Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+"link": "https://github.com/petergpt/cpp-3d-styles",
+"first": "2026-12-13T02:00:00Z"
+},
+"hb97615892": {
+"title": "Rover1218/PixelPerch — A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more.",
+"link": "https://github.com/Rover1218/PixelPerch",
+"first": "2026-12-13T02:00:00Z"
 }
 }
 }
