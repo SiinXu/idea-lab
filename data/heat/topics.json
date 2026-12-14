@@ -954,7 +954,51 @@
 "https://v2ex.com/t/1264283": "d0955dc319",
 "https://v2ex.com/t/1264338": "c21fc37a1e",
 "https://github.com/erick-hj010/vpngate-auto-sub": "hc4922ef3c",
-"https://github.com/shintokosei/opusetta": "hedf48cecc"
+"https://github.com/shintokosei/opusetta": "hedf48cecc",
+"https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content": "haa1b61e8b",
+"https://nvd.nist.gov/vuln/detail/cve-2026-146431": "h292fc8532",
+"https://metastatus.com/whatsapp-business-api": "h34a971fcb",
+"https://vurt.org/articles/leaving-canonical": "h2468dc43a",
+"https://gravitylinux.org/blog/m4-release": "h9fc7dd53b",
+"https://github.com/slatedb/slatedb": "hdca78a04d",
+"https://news.ycombinator.com/item?id=50880426": "h8d846086f",
+"https://lasergrid.app?from=rd-hn2": "had6e3901d",
+"https://thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth": "h3adc1503f",
+"https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages": "hfc8415eef",
+"https://reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14": "h4a06e1bdd",
+"https://colo.to/vtv.html": "h1e1e90cba",
+"https://bitrotlab.com/hdd-simulator": "h91a4fbc58",
+"https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/readme.en.md": "h1e914e1b6",
+"https://free.law/justice-initiatives/litigant-portal": "hde820f3f8",
+"https://news.ycombinator.com/item?id=50876124": "h3b69687c4",
+"https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts": "h83028c37b",
+"https://righto.com/2024/06/montreal-mifare-ultralight-nfc.html": "h79b1667c8",
+"https://probability.ca/diners/rules.html": "ha0b220b13",
+"https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models": "hed455fa45",
+"https://ajaychavda.com/blog/turn-off-superpowers-frontier-models": "h1d51a88bf",
+"https://stass.github.io/webcadr": "hf91055a06",
+"https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036": "hc3d355431",
+"https://github.com/generated-computers/gcpu": "hc525ea18c",
+"https://blog.google/products-and-platforms/products/google-fi-wireless/super-network": "hfe4aa1105",
+"https://v2ex.com/t/1264402": "8944b551bc",
+"https://v2ex.com/t/1264394": "0ed2ac7284",
+"https://v2ex.com/t/1264437": "cbf0ac7672",
+"https://v2ex.com/t/1264519": "41c3381254",
+"https://v2ex.com/t/1264490": "b8838bf904",
+"https://v2ex.com/t/1264395": "c98263a6d0",
+"https://v2ex.com/t/1264398": "6ee1193055",
+"https://v2ex.com/t/1264431": "eb62d79a79",
+"https://screenrant.com/playstation-free-single-player-game-no-ps-plus": "h9f8aee05e",
+"https://bbc.co.uk/news/live/crq8lekel478t": "hb0db635b8",
+"https://finance.yahoo.com/markets/crypto/articles/bitcoin-hit-time-high-2027-153300981.html": "h03a0fae13",
+"https://github.com/mikutyan4/p-accept": "f7621d4374",
+"https://github.com/huami1314/facet": "h877d4be0d",
+"https://github.com/hejingzhouai/geminidock": "h151b4374c",
+"https://github.com/seek0999v2/polaris": "h71e20bbed",
+"https://github.com/lovisdotio/cloud-lab": "h502c924e4",
+"https://github.com/lostfnm/hotd0g": "hf5e94a339",
+"https://github.com/o2eg/prompt-and-agent-engineering": "hba5fb4e4f",
+"https://github.com/zhenbai123/gpt-code-video-skills": "h147e59b36"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -5681,6 +5725,221 @@
 "title": "ShintoKosei/Opusetta — LSPosed (API 102) Device Region & Environment Guard Module for Android",
 "link": "https://github.com/ShintoKosei/Opusetta",
 "first": "2026-12-13T17:00:00Z"
+},
+"haa1b61e8b": {
+"title": "Young viewers are losing interest in AI-made content",
+"link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+"first": "2026-12-14T07:00:00Z"
+},
+"h292fc8532": {
+"title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+"link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+"first": "2026-12-14T07:00:00Z"
+},
+"h34a971fcb": {
+"title": "High Disruption WhatsApp Business API",
+"link": "https://metastatus.com/whatsapp-business-api",
+"first": "2026-12-14T07:00:00Z"
+},
+"h2468dc43a": {
+"title": "I’m leaving Canonical and planning to support open source software in Namibia",
+"link": "https://vurt.org/articles/leaving-canonical/",
+"first": "2026-12-14T07:00:00Z"
+},
+"h9fc7dd53b": {
+"title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+"link": "https://gravitylinux.org/blog/m4-release/",
+"first": "2026-12-14T07:00:00Z"
+},
+"hdca78a04d": {
+"title": "Slatedb, Etcd in Rust",
+"link": "https://github.com/slatedb/slatedb",
+"first": "2026-12-14T07:00:00Z"
+},
+"had6e3901d": {
+"title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+"link": "https://lasergrid.app/?from=rd-hn2",
+"first": "2026-12-14T07:00:00Z"
+},
+"h3adc1503f": {
+"title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+"link": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+"first": "2026-12-14T07:00:00Z"
+},
+"hfc8415eef": {
+"title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+"link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+"first": "2026-12-14T07:00:00Z"
+},
+"h4a06e1bdd": {
+"title": "Instagram, WhatsApp, Muse, and other Meta products down",
+"link": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+"first": "2026-12-14T07:00:00Z"
+},
+"h1e1e90cba": {
+"title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+"link": "https://colo.to/vtv.html",
+"first": "2026-12-14T07:00:00Z"
+},
+"h91a4fbc58": {
+"title": "An Interactive HDD Simulator",
+"link": "https://bitrotlab.com/hdd-simulator/",
+"first": "2026-12-14T07:00:00Z"
+},
+"h1e914e1b6": {
+"title": "Native macOS on OnePlus Pad 2 Pro",
+"link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+"first": "2026-12-14T07:00:00Z"
+},
+"hde820f3f8": {
+"title": "A guide through civil court for people who show up alone",
+"link": "https://free.law/justice-initiatives/litigant-portal/",
+"first": "2026-12-14T07:00:00Z"
+},
+"h3b69687c4": {
+"title": "Ask HN: Best podcasts of 2026?",
+"link": "https://news.ycombinator.com/item?id=50876124",
+"first": "2026-12-14T07:00:00Z"
+},
+"h83028c37b": {
+"title": "Be sure to clean up your SPF records when moving hosts",
+"link": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+"first": "2026-12-14T07:00:00Z"
+},
+"h79b1667c8": {
+"title": "The Tiny Chip That Powers Montreal Subway Tickets (2024)",
+"link": "https://www.righto.com/2024/06/montreal-mifare-ultralight-nfc.html",
+"first": "2026-12-14T07:00:00Z"
+},
+"ha0b220b13": {
+"title": "Serial Diners Official Rules",
+"link": "https://probability.ca/diners/rules.html",
+"first": "2026-12-14T07:00:00Z"
+},
+"hed455fa45": {
+"title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+"link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+"first": "2026-12-14T07:00:00Z"
+},
+"h1d51a88bf": {
+"title": "Opus and Sonnet keep breaking written rules in skills",
+"link": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+"first": "2026-12-14T07:00:00Z"
+},
+"hf91055a06": {
+"title": "MIT CADR Lisp Machine Emulator in the Browser",
+"link": "https://stass.github.io/webcadr/",
+"first": "2026-12-14T07:00:00Z"
+},
+"hc3d355431": {
+"title": "Bild AI (YC W25) Is a Founding Product Engineer",
+"link": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+"first": "2026-12-14T07:00:00Z"
+},
+"hc525ea18c": {
+"title": "An OS inside one CUDA graph, 0.00 CPU cores, 0.008 ms 256-way CoW repo forks",
+"link": "https://github.com/Generated-Computers/GCPU",
+"first": "2026-12-14T07:00:00Z"
+},
+"hfe4aa1105": {
+"title": "Google Fi adds Verizon as a second 5G network",
+"link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+"first": "2026-12-14T07:00:00Z"
+},
+"8944b551bc": {
+"title": "提车了",
+"link": "https://www.v2ex.com/t/1264402",
+"first": "2026-12-14T07:00:00Z"
+},
+"0ed2ac7284": {
+"title": "纳指回撤 17% 后，定投和一次性买入怎么选？｜老倔驴分享",
+"link": "https://www.v2ex.com/t/1264394",
+"first": "2026-12-14T07:00:00Z"
+},
+"cbf0ac7672": {
+"title": "20261214 深圳买车买哪个油车还是电车？",
+"link": "https://www.v2ex.com/t/1264437",
+"first": "2026-12-14T07:00:00Z"
+},
+"41c3381254": {
+"title": "这个月杠杆赚了 32.1W 刀，怎么运回国难住我了，特来请教",
+"link": "https://www.v2ex.com/t/1264519",
+"first": "2026-12-14T07:00:00Z"
+},
+"b8838bf904": {
+"title": "随想：迈入共产主义的物理条件或许已经具备，但永远无法实现",
+"link": "https://www.v2ex.com/t/1264490",
+"first": "2026-12-14T07:00:00Z"
+},
+"c98263a6d0": {
+"title": "美国针对 HuggingFace 和 Github 的 KYC 提案，可能是灭顶之灾？",
+"link": "https://www.v2ex.com/t/1264395",
+"first": "2026-12-14T07:00:00Z"
+},
+"6ee1193055": {
+"title": "给老年人买手机，有推荐的吗？预算是 2500，品牌没限制（苹果不用推荐）Android 就可以",
+"link": "https://www.v2ex.com/t/1264398",
+"first": "2026-12-14T07:00:00Z"
+},
+"eb62d79a79": {
+"title": "震惊！元旦要去北海道了",
+"link": "https://www.v2ex.com/t/1264431",
+"first": "2026-12-14T07:00:00Z"
+},
+"h9f8aee05e": {
+"title": "playstation free single player game",
+"link": "https://screenrant.com/playstation-free-single-player-game-no-ps-plus/",
+"first": "2026-12-14T07:00:00Z"
+},
+"hb0db635b8": {
+"title": "meta outage",
+"link": "https://www.bbc.co.uk/news/live/crq8lekel478t",
+"first": "2026-12-14T07:00:00Z"
+},
+"h03a0fae13": {
+"title": "bitcoin 2027 forecast",
+"link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-hit-time-high-2027-153300981.html",
+"first": "2026-12-14T07:00:00Z"
+},
+"f7621d4374": {
+"title": "mikutyan4/P-Accept — Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transf",
+"link": "https://github.com/mikutyan4/P-Accept",
+"first": "2026-12-14T07:00:00Z"
+},
+"h877d4be0d": {
+"title": "huami1314/Facet — iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+"link": "https://github.com/huami1314/Facet",
+"first": "2026-12-14T07:00:00Z"
+},
+"h151b4374c": {
+"title": "hejingzhouai/geminidock — GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn ",
+"link": "https://github.com/hejingzhouai/geminidock",
+"first": "2026-12-14T07:00:00Z"
+},
+"h71e20bbed": {
+"title": "seek0999v2/Polaris — Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and pat",
+"link": "https://github.com/seek0999v2/Polaris",
+"first": "2026-12-14T07:00:00Z"
+},
+"h502c924e4": {
+"title": "lovisdotio/cloud-lab — Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+"link": "https://github.com/lovisdotio/cloud-lab",
+"first": "2026-12-14T07:00:00Z"
+},
+"hf5e94a339": {
+"title": "lostfnm/hotd0g",
+"link": "https://github.com/lostfnm/hotd0g",
+"first": "2026-12-14T07:00:00Z"
+},
+"hba5fb4e4f": {
+"title": "O2eg/prompt-and-agent-engineering — A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding",
+"link": "https://github.com/O2eg/prompt-and-agent-engineering",
+"first": "2026-12-14T07:00:00Z"
+},
+"h147e59b36": {
+"title": "zhenbai123/GPT-code-video-skills — GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册",
+"link": "https://github.com/zhenbai123/GPT-code-video-skills",
+"first": "2026-12-14T07:00:00Z"
 }
 }
 }
