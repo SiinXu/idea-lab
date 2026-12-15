@@ -998,7 +998,53 @@
 "https://github.com/lovisdotio/cloud-lab": "h502c924e4",
 "https://github.com/lostfnm/hotd0g": "hf5e94a339",
 "https://github.com/o2eg/prompt-and-agent-engineering": "hba5fb4e4f",
-"https://github.com/zhenbai123/gpt-code-video-skills": "h147e59b36"
+"https://github.com/zhenbai123/gpt-code-video-skills": "h147e59b36",
+"https://simonwillison.net/2026/dec/13/astra-is-a-beast": "hac62eb738",
+"https://openai.com/index/meet-skydive": "h250fe17bb",
+"https://api-docs.deepseek.com/zh-cn/updates": "hcf9e7f8b7",
+"https://sslboard.com/blog/p384-certificates-lets-encrypt.md": "h520f92d32",
+"https://rfd.shared.oxide.computer/rfd/0801": "hf82cca772",
+"https://haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026": "hd9041158c",
+"https://github.com/ds-kimi/keytremor": "ha93e48f13",
+"https://taggart-tech.com/edge": "h46ebddb10",
+"https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor": "h3c2b790e6",
+"https://gemini.google/overview/agent": "h7887a50cf",
+"https://ethanmarcotte.com/wrote/no-home": "h4dafd64aa",
+"https://math.mit.edu/~drew/alpoge-anon-claude/index.html": "h1135b0032",
+"https://mrlokans.work/posts/towards-a-more-secure-local-environment": "h8c968238b",
+"https://status.hashicorp.com": "he10e49d05",
+"https://nee.lv/2021/02/28/how-i-cut-gta-online-loading-times-by-70": "h54a28d974",
+"https://lighthousereports.com/investigation/hidden-exploits": "h03b063a87",
+"https://talks.antonz.org": "h96217373c",
+"https://sebastianraschka.com/llm-architecture-gallery/memory-calculator": "hbb18d9852",
+"https://status.cloud.microsoft": "h47e68dc76",
+"https://arm.jonpalmisc.com?date=20261214": "hfcddff347",
+"https://twitter.com/paulg/status/2132515722815316160": "hd56d88630",
+"https://peachsim.com/why": "h946b2566f",
+"https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical": "h8097fd87a",
+"https://nu-mcp.nubank.com.br?lang=en": "h64509c1fa",
+"https://bbc.com/news/articles/ckvg2zlezq97o": "h83ed650e7",
+"https://github.com/gradiated/grad": "ha23d8ac84",
+"https://fpvsim.com/how-tos/betaflight-hil": "hc9597dbb1",
+"https://deepcybo-physai.github.io/360-jepa": "h7ae1f6010",
+"https://hexagonmath.org/2612.01919v1": "hfbc22b808",
+"https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0": "ha482e3502",
+"https://v2ex.com/t/1264572": "4607590218",
+"https://v2ex.com/t/1264726": "2dfea8c5b2",
+"https://v2ex.com/t/1264585": "8721324653",
+"https://v2ex.com/t/1264610": "b58180ffd7",
+"https://v2ex.com/t/1264727": "d7cdd6e3f8",
+"https://v2ex.com/t/1264729": "21d2361038",
+"https://v2ex.com/t/1264744": "f16e23ecfc",
+"https://v2ex.com/t/1264561": "985ab4b203",
+"https://v2ex.com/t/1264717": "a6d4e8ac44",
+"https://github.com/philschmidd/veyra-wallet": "358e0e03bf",
+"https://github.com/cayden970207/nb3-pixel-character-craft": "hc6b99b7f3",
+"https://github.com/samg-coder/procthreetree": "h7c9dae8a1",
+"https://github.com/exploit-garbage/plumb": "h4d781868f",
+"https://github.com/lmdk321321/ai-api-gateway-rankings": "h024b61979",
+"https://github.com/xsser/agx": "hee508c9c3",
+"https://github.com/dgkncn/antigravity-breakarmor": "hb49bb25d1"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -5940,6 +5986,236 @@
 "title": "zhenbai123/GPT-code-video-skills — GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册",
 "link": "https://github.com/zhenbai123/GPT-code-video-skills",
 "first": "2026-12-14T07:00:00Z"
+},
+"hac62eb738": {
+"title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+"link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+"first": "2026-12-15T05:00:00Z"
+},
+"h250fe17bb": {
+"title": "Skydive",
+"link": "https://openai.com/index/meet-skydive/",
+"first": "2026-12-15T05:00:00Z"
+},
+"hcf9e7f8b7": {
+"title": "DeepSeek-v4.1-Flash-1214",
+"link": "https://api-docs.deepseek.com/zh-cn/updates/",
+"first": "2026-12-15T05:00:00Z"
+},
+"h520f92d32": {
+"title": "How to get P-384 certificates from Let's Encrypt",
+"link": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+"first": "2026-12-15T05:00:00Z"
+},
+"hf82cca772": {
+"title": "Technical Review at Oxide",
+"link": "https://rfd.shared.oxide.computer/rfd/0801",
+"first": "2026-12-15T05:00:00Z"
+},
+"hd9041158c": {
+"title": "Haiku Activity and Contract Report, November 2026",
+"link": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+"first": "2026-12-15T05:00:00Z"
+},
+"ha93e48f13": {
+"title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+"link": "https://github.com/ds-kimi/keytremor",
+"first": "2026-12-15T05:00:00Z"
+},
+"h46ebddb10": {
+"title": "Kill Your Darlings: Your Network Edge Needs to Go",
+"link": "https://taggart-tech.com/edge/",
+"first": "2026-12-15T05:00:00Z"
+},
+"h3c2b790e6": {
+"title": "Unauthorized access to the information system of France's Ministry of Finance",
+"link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+"first": "2026-12-15T05:00:00Z"
+},
+"h7887a50cf": {
+"title": "Gemini Agent",
+"link": "https://gemini.google/overview/agent/",
+"first": "2026-12-15T05:00:00Z"
+},
+"h4dafd64aa": {
+"title": "No home",
+"link": "https://ethanmarcotte.com/wrote/no-home/",
+"first": "2026-12-15T05:00:00Z"
+},
+"h1135b0032": {
+"title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+"link": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+"first": "2026-12-15T05:00:00Z"
+},
+"h8c968238b": {
+"title": "I got hacked and now treat local security with more care",
+"link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+"first": "2026-12-15T05:00:00Z"
+},
+"he10e49d05": {
+"title": "HashiCorp HCP Terraform is still down after the weekend",
+"link": "https://status.hashicorp.com",
+"first": "2026-12-15T05:00:00Z"
+},
+"h54a28d974": {
+"title": "I cut GTA Online loading times by 70% (2021)",
+"link": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+"first": "2026-12-15T05:00:00Z"
+},
+"h03b063a87": {
+"title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+"link": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+"first": "2026-12-15T05:00:00Z"
+},
+"h96217373c": {
+"title": "Go talks catalog: Explore Go conference talks",
+"link": "https://talks.antonz.org/",
+"first": "2026-12-15T05:00:00Z"
+},
+"hbb18d9852": {
+"title": "LLM Memory Calculator",
+"link": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+"first": "2026-12-15T05:00:00Z"
+},
+"h47e68dc76": {
+"title": "Service Degradation on Microsoft 365",
+"link": "https://status.cloud.microsoft/#2026-12-14",
+"first": "2026-12-15T05:00:00Z"
+},
+"hfcddff347": {
+"title": "Permission received from Arm to keep running this site",
+"link": "https://arm.jonpalmisc.com/?date=20261214",
+"first": "2026-12-15T05:00:00Z"
+},
+"hd56d88630": {
+"title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+"link": "https://twitter.com/paulg/status/2132515722815316160",
+"first": "2026-12-15T05:00:00Z"
+},
+"h946b2566f": {
+"title": "Simulating iOS and Android",
+"link": "https://peachsim.com/why",
+"first": "2026-12-15T05:00:00Z"
+},
+"h8097fd87a": {
+"title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+"link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+"first": "2026-12-15T05:00:00Z"
+},
+"h64509c1fa": {
+"title": "Brazil's Nubank will provide an MCP server for AI agents",
+"link": "https://nu-mcp.nubank.com.br/?lang=en",
+"first": "2026-12-15T05:00:00Z"
+},
+"h83ed650e7": {
+"title": "A man who tastes 50 types of cheese a day",
+"link": "https://www.bbc.com/news/articles/ckvg2zlezq97o",
+"first": "2026-12-15T05:00:00Z"
+},
+"ha23d8ac84": {
+"title": "Show HN: Grad – open-source post-training stack for developers",
+"link": "https://github.com/gradiated/grad",
+"first": "2026-12-15T05:00:00Z"
+},
+"hc9597dbb1": {
+"title": "HIL through HID with sub 1ms latency",
+"link": "https://fpvsim.com/how-tos/betaflight-hil",
+"first": "2026-12-15T05:00:00Z"
+},
+"h7ae1f6010": {
+"title": "360-JEPA: Latent Prediction Is All You Need (2026)",
+"link": "https://deepcybo-physai.github.io/360-JEPA/",
+"first": "2026-12-15T05:00:00Z"
+},
+"hfbc22b808": {
+"title": "Vaught's Conjecture Is False",
+"link": "https://hexagonmath.org/2612.01919v1",
+"first": "2026-12-15T05:00:00Z"
+},
+"ha482e3502": {
+"title": "GPUI Kit 1.0",
+"link": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+"first": "2026-12-15T05:00:00Z"
+},
+"4607590218": {
+"title": "[送码][macOS] iShot 又要续订阅了，自己做了个截图录屏工具 PokoShot：一个 App 替代 iShot + Snipaste + Screen Studio",
+"link": "https://www.v2ex.com/t/1264572",
+"first": "2026-12-15T05:00:00Z"
+},
+"2dfea8c5b2": {
+"title": "家主要购买烘干机，钱不多但是很让人生气啊",
+"link": "https://www.v2ex.com/t/1264726",
+"first": "2026-12-15T05:00:00Z"
+},
+"8721324653": {
+"title": "鸡毛蒜皮",
+"link": "https://www.v2ex.com/t/1264585",
+"first": "2026-12-15T05:00:00Z"
+},
+"b58180ffd7": {
+"title": "大佬们来自荐一下自己开发应用",
+"link": "https://www.v2ex.com/t/1264610",
+"first": "2026-12-15T05:00:00Z"
+},
+"d7cdd6e3f8": {
+"title": "银河定投纳指和买红利低波 ETF 的神，抽鼠标迈从 A7 V3 Pro",
+"link": "https://www.v2ex.com/t/1264727",
+"first": "2026-12-15T05:00:00Z"
+},
+"21d2361038": {
+"title": "AI 时代，人人都觉得自己行了感想",
+"link": "https://www.v2ex.com/t/1264729",
+"first": "2026-12-15T05:00:00Z"
+},
+"f16e23ecfc": {
+"title": "又见食品安全问题",
+"link": "https://www.v2ex.com/t/1264744",
+"first": "2026-12-15T05:00:00Z"
+},
+"985ab4b203": {
+"title": "探讨一下当前就业情况",
+"link": "https://www.v2ex.com/t/1264561",
+"first": "2026-12-15T05:00:00Z"
+},
+"a6d4e8ac44": {
+"title": "GPT 今早一来 重置了？",
+"link": "https://www.v2ex.com/t/1264717",
+"first": "2026-12-15T05:00:00Z"
+},
+"358e0e03bf": {
+"title": "philschmidd/veyra-wallet — Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy",
+"link": "https://github.com/philschmidd/veyra-wallet",
+"first": "2026-12-15T05:00:00Z"
+},
+"hc6b99b7f3": {
+"title": "cayden970207/nb3-pixel-character-craft — Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bo",
+"link": "https://github.com/cayden970207/nb3-pixel-character-craft",
+"first": "2026-12-15T05:00:00Z"
+},
+"h7c9dae8a1": {
+"title": "SamG-Coder/ProcThreeTree",
+"link": "https://github.com/SamG-Coder/ProcThreeTree",
+"first": "2026-12-15T05:00:00Z"
+},
+"h4d781868f": {
+"title": "Exploit-Garbage/Plumb — Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, li",
+"link": "https://github.com/Exploit-Garbage/Plumb",
+"first": "2026-12-15T05:00:00Z"
+},
+"h024b61979": {
+"title": "lmdk321321/AI-API-Gateway-Rankings — AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI",
+"link": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
+"first": "2026-12-15T05:00:00Z"
+},
+"hee508c9c3": {
+"title": "xsser/agx — 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale",
+"link": "https://github.com/xsser/agx",
+"first": "2026-12-15T05:00:00Z"
+},
+"hb49bb25d1": {
+"title": "Dgkncn/antigravity-breakarmor — Google Antigravity (AGY) v4.5 一键满血直通部署套件（精简防截断规约 / 三阶段巩固 Hook / 自动更新冻结 / 异步实时健康悬浮窗 / 一键无损回滚） | nnnnbbbplus原创",
+"link": "https://github.com/Dgkncn/antigravity-breakarmor",
+"first": "2026-12-15T05:00:00Z"
 }
 }
 }

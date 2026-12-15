@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-14T15:49:04+08:00",
+ "lastUpdated": "2026-12-15T13:01:55+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -63895,7 +63895,180 @@
    ],
    "topic": "",
    "firstSeen": "2026-12-14T15:49:04+08:00"
+  },
+  {
+   "id": "c9fc626f0c",
+   "title": "Show HN: Rsim – Rust CLI for simulating changes to agents quickly (MIT)",
+   "summary": "Hacker News · 5 points · Show HN: Rsim – Rust CLI for simulating changes to agents quickly (MIT)",
+   "links": [
+    "https://github.com/runtypelabs/rsim",
+    "https://news.ycombinator.com/item?id=50892330"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-15T13:01:55+08:00"
+  },
+  {
+   "id": "49832aa61f",
+   "title": "Show HN: IQ-Stream – Resumable LLM token streams held only in memory",
+   "summary": "Hacker News · 1 points · Show HN: IQ-Stream – Resumable LLM token streams held only in memory",
+   "links": [
+    "https://iq-stream.dev/blog/iq-stream-1-0-release/",
+    "https://news.ycombinator.com/item?id=50892083"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-15T13:01:55+08:00"
+  },
+  {
+   "id": "2e3ba02254",
+   "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+   "summary": "Hacker News · 66 points · Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+   "links": [
+    "https://agentjam.com",
+    "https://news.ycombinator.com/item?id=50891739"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-15T13:01:55+08:00"
+  },
+  {
+   "id": "358e0e03bf",
+   "title": "philschmidd/veyra-wallet — Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signa",
+   "summary": "GitHub · 1518 stars · Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture.",
+   "links": [
+    "https://github.com/philschmidd/veyra-wallet"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-15T13:01:55+08:00"
+  },
+  {
+   "id": "877d4be0d0",
+   "title": "huami1314/Facet — iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 R",
+   "summary": "GitHub · 917 stars · iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+   "links": [
+    "https://github.com/huami1314/Facet"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-15T13:01:55+08:00"
+  },
+  {
+   "id": "d557f2a21a",
+   "title": "Jaksenc/icon-design — One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or dra",
+   "summary": "GitHub · 833 stars · One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+   "links": [
+    "https://github.com/Jaksenc/icon-design"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-15T13:01:55+08:00"
+  },
+  {
+   "id": "147e59b36c",
+   "title": "zhenbai123/GPT-code-video-skills — GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-vi",
+   "summary": "GitHub · 809 stars · GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+   "links": [
+    "https://github.com/zhenbai123/GPT-code-video-skills"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-15T13:01:55+08:00"
+  },
+  {
+   "id": "151b4374c1",
+   "title": "hejingzhouai/geminidock — GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / C",
+   "summary": "GitHub · 783 stars · GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via M",
+   "links": [
+    "https://github.com/hejingzhouai/geminidock"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-15T13:01:55+08:00"
+  },
+  {
+   "id": "4607590218",
+   "title": "[送码][macOS] iShot 又要续订阅了，自己做了个截图录屏工具 PokoShot：一个 App 替代 iShot + Snipaste + Screen Studio",
+   "summary": "V2EX · 128 replies · [送码][macOS] iShot 又要续订阅了，自己做了个截图录屏工具 PokoShot：一个 App 替代 iShot + Snipaste + Screen Studio",
+   "links": [
+    "https://www.v2ex.com/t/1264572"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-15T13:01:55+08:00"
+  },
+  {
+   "id": "2dfea8c5b2",
+   "title": "家主要购买烘干机，钱不多但是很让人生气啊",
+   "summary": "V2EX · 117 replies · 家主要购买烘干机，钱不多但是很让人生气啊",
+   "links": [
+    "https://www.v2ex.com/t/1264726"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-15T13:01:55+08:00"
+  },
+  {
+   "id": "8721324653",
+   "title": "鸡毛蒜皮",
+   "summary": "V2EX · 115 replies · 鸡毛蒜皮",
+   "links": [
+    "https://www.v2ex.com/t/1264585"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-15T13:01:55+08:00"
+  },
+  {
+   "id": "b58180ffd7",
+   "title": "大佬们来自荐一下自己开发应用",
+   "summary": "V2EX · 94 replies · 大佬们来自荐一下自己开发应用",
+   "links": [
+    "https://www.v2ex.com/t/1264610"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-15T13:01:55+08:00"
+  },
+  {
+   "id": "d7cdd6e3f8",
+   "title": "银河定投纳指和买红利低波 ETF 的神，抽鼠标迈从 A7 V3 Pro",
+   "summary": "V2EX · 76 replies · 银河定投纳指和买红利低波 ETF 的神，抽鼠标迈从 A7 V3 Pro",
+   "links": [
+    "https://www.v2ex.com/t/1264727"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-15T13:01:55+08:00"
+  },
+  {
+   "id": "21d2361038",
+   "title": "AI 时代，人人都觉得自己行了感想",
+   "summary": "V2EX · 64 replies · AI 时代，人人都觉得自己行了感想",
+   "links": [
+    "https://www.v2ex.com/t/1264729"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-15T13:01:55+08:00"
+  },
+  {
+   "id": "f16e23ecfc",
+   "title": "又见食品安全问题",
+   "summary": "V2EX · 62 replies · 又见食品安全问题",
+   "links": [
+    "https://www.v2ex.com/t/1264744"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-15T13:01:55+08:00"
+  },
+  {
+   "id": "985ab4b203",
+   "title": "探讨一下当前就业情况",
+   "summary": "V2EX · 54 replies · 探讨一下当前就业情况",
+   "links": [
+    "https://www.v2ex.com/t/1264561"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-15T13:01:55+08:00"
+  },
+  {
+   "id": "a6d4e8ac44",
+   "title": "GPT 今早一来 重置了？",
+   "summary": "V2EX · 40 replies · GPT 今早一来 重置了？",
+   "links": [
+    "https://www.v2ex.com/t/1264717"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-15T13:01:55+08:00"
   }
  ],
- "lastChecked": "2026-12-14T15:49:04+08:00"
+ "lastChecked": "2026-12-15T13:01:55+08:00"
 }
