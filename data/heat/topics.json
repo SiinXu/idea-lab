@@ -1090,7 +1090,36 @@
 "https://github.com/bharinosha/portfolio-analysis": "h900571324",
 "https://github.com/openface-ai/openface": "h24061c9ff",
 "https://github.com/activisthide/borderlessgaming-enhanced": "haf8edab66",
-"https://github.com/ampdonortrolley/antimicrox-enhanced": "h166e66906"
+"https://github.com/ampdonortrolley/antimicrox-enhanced": "h166e66906",
+"https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports": "hec9656834",
+"https://cloud-lab-lovis.vercel.app": "h33621452a",
+"https://troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review": "h18b9378e0",
+"https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt": "h69aa693c4",
+"https://ycombinator.com/companies/truevault": "h846172207",
+"https://plus.maths.org/myths-maths-golden-ratio": "haf0f7efa6",
+"https://upi.com/top_news/world-news/2026/12/16/north-korea-crypto-theft-2026-83-percent-hacking-binance/8841797409775": "he54f5557c",
+"https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard": "h3f18d3908",
+"https://github.com/kzoacn/math/tree/main/preprints/elliptic-curve-discrete-logarithms-in-l-half-time-december-16-2026": "h43704623c",
+"https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved": "h36c4e3a57",
+"https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results": "h7679d296e",
+"https://usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007": "h9d206e5a4",
+"https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms": "h1137d186a",
+"https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html": "h4c3a01e0b",
+"https://en.wikipedia.org/wiki/one-instruction_set_computer": "h1263f788b",
+"https://sparkyniner.github.io/undertone": "h34e4b3aaf",
+"https://swissmakers.ch/en/shell-history-atuin": "h5acdf3b3e",
+"https://twitter.com/artificialanlys/status/2133008110524805444": "h9462d9371",
+"https://github.com/yazinsai/localgpt": "h40124d161",
+"https://v2ex.com/t/1265201": "6fa01ea2df",
+"https://v2ex.com/t/1265043": "1cf83d56af",
+"https://v2ex.com/t/1265055": "cef7dffb6f",
+"https://v2ex.com/t/1265048": "6fda998a66",
+"https://v2ex.com/t/1265053": "4ddfc4e9fc",
+"https://v2ex.com/t/1265076": "2530cec73a",
+"https://v2ex.com/t/1265047": "eb71bd13b3",
+"https://v2ex.com/t/1265046": "76abfd1cff",
+"https://github.com/vanwayplus/open_solved_jepa": "h9a106c5c3",
+"https://github.com/identitycop/car-negotiation-skill": "hae2c4c311"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -6492,6 +6521,151 @@
 "title": "ampdonortrolley/antimicrox-Enhanced — Unofficial enhanced fork of AntiMicroX 3.4.1 (GPL-3.0). Per-game auto profiles, gyro aiming, macro recorder, 1 000 Hz po",
 "link": "https://github.com/ampdonortrolley/antimicrox-Enhanced",
 "first": "2026-12-16T01:00:00Z"
+},
+"hec9656834": {
+"title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+"link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+"first": "2026-12-16T12:00:00Z"
+},
+"h33621452a": {
+"title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+"link": "https://cloud-lab-lovis.vercel.app",
+"first": "2026-12-16T12:00:00Z"
+},
+"h18b9378e0": {
+"title": "Pwned Rewind: Your Data Breach History in Review",
+"link": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+"first": "2026-12-16T12:00:00Z"
+},
+"h69aa693c4": {
+"title": "AI attack tools are making margin calls on tech debt",
+"link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+"first": "2026-12-16T12:00:00Z"
+},
+"h846172207": {
+"title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
+"link": "https://www.ycombinator.com/companies/truevault",
+"first": "2026-12-16T12:00:00Z"
+},
+"haf0f7efa6": {
+"title": "Myths of Maths: The Golden Ratio",
+"link": "https://plus.maths.org/myths-maths-golden-ratio",
+"first": "2026-12-16T12:00:00Z"
+},
+"he54f5557c": {
+"title": "North Korea behind 83% of global crypto theft in 2026, report says",
+"link": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+"first": "2026-12-16T12:00:00Z"
+},
+"h3f18d3908": {
+"title": "Want to avoid mosquito bites? Skip the beer and sleep alone",
+"link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
+"first": "2026-12-16T12:00:00Z"
+},
+"h43704623c": {
+"title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+"link": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+"first": "2026-12-16T12:00:00Z"
+},
+"h36c4e3a57": {
+"title": "I figured out how to handle cell phones in my classroom",
+"link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+"first": "2026-12-16T12:00:00Z"
+},
+"h7679d296e": {
+"title": "New Number Theory Results",
+"link": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
+"first": "2026-12-16T12:00:00Z"
+},
+"h9d206e5a4": {
+"title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
+"link": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
+"first": "2026-12-16T12:00:00Z"
+},
+"h1137d186a": {
+"title": "Way faster lossless compression with LLMs",
+"link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+"first": "2026-12-16T12:00:00Z"
+},
+"h4c3a01e0b": {
+"title": "Mapping my living room with a toy drone",
+"link": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
+"first": "2026-12-16T12:00:00Z"
+},
+"h1263f788b": {
+"title": "A one-instruction set computer (OISC)",
+"link": "https://en.wikipedia.org/wiki/One-instruction_set_computer",
+"first": "2026-12-16T12:00:00Z"
+},
+"h34e4b3aaf": {
+"title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+"link": "https://sparkyniner.github.io/undertone/",
+"first": "2026-12-16T12:00:00Z"
+},
+"h5acdf3b3e": {
+"title": "The 'magical' Shell history: Atuin",
+"link": "https://swissmakers.ch/en/shell-history-atuin/",
+"first": "2026-12-16T12:00:00Z"
+},
+"h9462d9371": {
+"title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+"link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+"first": "2026-12-16T12:00:00Z"
+},
+"h40124d161": {
+"title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+"link": "https://github.com/yazinsai/localgpt",
+"first": "2026-12-16T12:00:00Z"
+},
+"6fa01ea2df": {
+"title": "家里给了 20 万创业，我抽点福利给 v 友",
+"link": "https://www.v2ex.com/t/1265201",
+"first": "2026-12-16T12:00:00Z"
+},
+"1cf83d56af": {
+"title": "Muse 免费额度领取｜新人直接领 6B",
+"link": "https://www.v2ex.com/t/1265043",
+"first": "2026-12-16T12:00:00Z"
+},
+"cef7dffb6f": {
+"title": "健身计划，中年老登势在必行",
+"link": "https://www.v2ex.com/t/1265055",
+"first": "2026-12-16T12:00:00Z"
+},
+"6fda998a66": {
+"title": "飞机仅 3C 认证的充电宝后面又不能登机了要",
+"link": "https://www.v2ex.com/t/1265048",
+"first": "2026-12-16T12:00:00Z"
+},
+"4ddfc4e9fc": {
+"title": "[Matrix AI] 自己做了个 AI 中转站，注册回帖送 20 元，邀请好友再送 10 元，最高免费领 70 元",
+"link": "https://www.v2ex.com/t/1265053",
+"first": "2026-12-16T12:00:00Z"
+},
+"2530cec73a": {
+"title": "调查一下，程序员真的生女儿比较多吗",
+"link": "https://www.v2ex.com/t/1265076",
+"first": "2026-12-16T12:00:00Z"
+},
+"eb71bd13b3": {
+"title": "地铁是最伟大的发明了吧",
+"link": "https://www.v2ex.com/t/1265047",
+"first": "2026-12-16T12:00:00Z"
+},
+"76abfd1cff": {
+"title": "最近打算换汽车轮胎(第一次换)，佬们有没有好物推荐，感谢分享",
+"link": "https://www.v2ex.com/t/1265046",
+"first": "2026-12-16T12:00:00Z"
+},
+"h9a106c5c3": {
+"title": "vanwayplus/open_solved_jepa",
+"link": "https://github.com/vanwayplus/open_solved_jepa",
+"first": "2026-12-16T12:00:00Z"
+},
+"hae2c4c311": {
+"title": "IdentityCop/car-negotiation-skill",
+"link": "https://github.com/IdentityCop/car-negotiation-skill",
+"first": "2026-12-16T12:00:00Z"
 }
 }
 }
