@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-15T13:01:55+08:00",
+ "lastUpdated": "2026-12-16T09:07:15+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -64068,7 +64068,168 @@
    ],
    "topic": "",
    "firstSeen": "2026-12-15T13:01:55+08:00"
+  },
+  {
+   "id": "e7a490b2bd",
+   "title": "Show HN: SrcWranglr v1.8 – Reliable/Fast Vuln Discovery",
+   "summary": "Hacker News · 1 points · Show HN: SrcWranglr v1.8 – Reliable/Fast Vuln Discovery",
+   "links": [
+    "https://github.com/jdefrancesco/SrcWranglr",
+    "https://news.ycombinator.com/item?id=50903346"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-16T09:07:15+08:00"
+  },
+  {
+   "id": "b3e2e463e3",
+   "title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scree",
+   "summary": "GitHub · 6862 stars · The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "links": [
+    "https://github.com/walidboulanouar/freefall"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-16T09:07:15+08:00"
+  },
+  {
+   "id": "f5e94a339d",
+   "title": "lostfnm/hotd0g",
+   "summary": "GitHub · 1222 stars",
+   "links": [
+    "https://github.com/lostfnm/hotd0g"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-16T09:07:15+08:00"
+  },
+  {
+   "id": "d8ce408c40",
+   "title": "future-agi/omega — Next-generation open-source framework for long-running, self-improving autonomou",
+   "summary": "GitHub · 886 stars · Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+   "links": [
+    "https://github.com/future-agi/omega"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-16T09:07:15+08:00"
+  },
+  {
+   "id": "07fc61cf5d",
+   "title": "saadkamal/opensky — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux.",
+   "summary": "GitHub · 883 stars · The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and W",
+   "links": [
+    "https://github.com/saadkamal/opensky"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-16T09:07:15+08:00"
+  },
+  {
+   "id": "c6b99b7f34",
+   "title": "cayden970207/nb3-pixel-character-craft — Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: ",
+   "summary": "GitHub · 825 stars · Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless",
+   "links": [
+    "https://github.com/cayden970207/nb3-pixel-character-craft"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-16T09:07:15+08:00"
+  },
+  {
+   "id": "71e20bbed4",
+   "title": "seek0999v2/Polaris — Free Fortnite companion app for Windows: today's item shop, a map of every chest",
+   "summary": "GitHub · 821 stars · Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.",
+   "links": [
+    "https://github.com/seek0999v2/Polaris"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-16T09:07:15+08:00"
+  },
+  {
+   "id": "ba5fb4e4fa",
+   "title": "O2eg/prompt-and-agent-engineering — A practical guide to prompt engineering and agentic software development, from w",
+   "summary": "GitHub · 772 stars · A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code re",
+   "links": [
+    "https://github.com/O2eg/prompt-and-agent-engineering"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-16T09:07:15+08:00"
+  },
+  {
+   "id": "7c9dae8a1a",
+   "title": "SamG-Coder/ProcThreeTree",
+   "summary": "GitHub · 750 stars",
+   "links": [
+    "https://github.com/SamG-Coder/ProcThreeTree"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-16T09:07:15+08:00"
+  },
+  {
+   "id": "502c924e47",
+   "title": "lovisdotio/cloud-lab — Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-tim",
+   "summary": "GitHub · 724 stars · Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+   "links": [
+    "https://github.com/lovisdotio/cloud-lab"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-16T09:07:15+08:00"
+  },
+  {
+   "id": "28e14ae3ee",
+   "title": "我在杭州吃过的 32 家最好吃的店",
+   "summary": "V2EX · 88 replies · 我在杭州吃过的 32 家最好吃的店",
+   "links": [
+    "https://www.v2ex.com/t/1264752"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-16T09:07:15+08:00"
+  },
+  {
+   "id": "9703234fdf",
+   "title": "上架 deepseek-v4.1-flash-1214，送 ¥10 测试，全天闲时价",
+   "summary": "V2EX · 84 replies · 上架 deepseek-v4.1-flash-1214，送 ¥10 测试，全天闲时价",
+   "links": [
+    "https://www.v2ex.com/t/1264800"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-16T09:07:15+08:00"
+  },
+  {
+   "id": "fb9fa6bc22",
+   "title": "AI 时代已经没有人关注软件质量了吗？",
+   "summary": "V2EX · 82 replies · AI 时代已经没有人关注软件质量了吗？",
+   "links": [
+    "https://www.v2ex.com/t/1264768"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-16T09:07:15+08:00"
+  },
+  {
+   "id": "b4a7c641bc",
+   "title": "临近年末突然被约谈了，被卡在试用期最后一个月，求助，要找律师么？",
+   "summary": "V2EX · 79 replies · 临近年末突然被约谈了，被卡在试用期最后一个月，求助，要找律师么？",
+   "links": [
+    "https://www.v2ex.com/t/1264779"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-16T09:07:15+08:00"
+  },
+  {
+   "id": "ff25e2a498",
+   "title": "老铁们，早上骑自行车被开门杀了",
+   "summary": "V2EX · 64 replies · 老铁们，早上骑自行车被开门杀了",
+   "links": [
+    "https://www.v2ex.com/t/1264741"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-16T09:07:15+08:00"
+  },
+  {
+   "id": "d3c1493c0e",
+   "title": "感觉人生没什么新鲜的事物",
+   "summary": "V2EX · 62 replies · 感觉人生没什么新鲜的事物",
+   "links": [
+    "https://www.v2ex.com/t/1264795"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-16T09:07:15+08:00"
   }
  ],
- "lastChecked": "2026-12-15T13:01:55+08:00"
+ "lastChecked": "2026-12-16T09:07:15+08:00"
 }

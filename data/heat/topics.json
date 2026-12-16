@@ -1044,7 +1044,53 @@
 "https://github.com/exploit-garbage/plumb": "h4d781868f",
 "https://github.com/lmdk321321/ai-api-gateway-rankings": "h024b61979",
 "https://github.com/xsser/agx": "hee508c9c3",
-"https://github.com/dgkncn/antigravity-breakarmor": "hb49bb25d1"
+"https://github.com/dgkncn/antigravity-breakarmor": "hb49bb25d1",
+"https://openintelligence.foundation/protect-open-models": "h99279744a",
+"https://health100.com/phr_privacy_policy": "h05971fa5c",
+"https://youtube.com/watch?v=1Lka-hNXP74": "haa43a266b",
+"https://blog.comma.ai/openpilot1.0": "h9665f5212",
+"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": "he04ac360e",
+"https://aeaweb.org/articles?id=10.1257/aer.20231366": "he691c495a",
+"https://news.ycombinator.com/item?id=50905886": "he61b92195",
+"https://go.dev/blog/llm-era": "hee80c8b26",
+"https://ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings": "hac34b37ee",
+"https://jonathannen.com/principles-of-loop-engineering": "h448d59bce",
+"https://github.com/rfgplk/fibmalloc": "h9a0489848",
+"https://jo3-l.dev/posts/chonky-sdk": "h8929de08e",
+"https://sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html": "h2ab3c9916",
+"https://news.ycombinator.com/item?id=50908326": "h9ac42ff3e",
+"https://github.com/tenderlove/zruby": "hfb3a44555",
+"https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it": "h9f04a7b7e",
+"https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market": "h7d28291da",
+"https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4": "hc061f56da",
+"https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem": "h473430a9a",
+"https://news.ycombinator.com/item?id=50910683": "h7ee7c86e8",
+"https://docs.fly.io/sprites/sprites-2/overview": "hb6d786120",
+"https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings": "ha3d5740b0",
+"https://nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html": "h531e4aac6",
+"https://storymaps.arcgis.com/stories/b946e7c8e0a94ba0b676168030527ea5": "h65847d8fe",
+"https://rewind.haveibeenpwned.com": "h520278802",
+"https://openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html": "h23e8167f6",
+"https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy": "heb2dec38b",
+"https://dram.page/p/allkeysgenerator-weak": "hdd730625e",
+"https://argmin.net/p/the-five-boxing-wizards-jump-quickly": "h8ebc1fbaf",
+"https://v2ex.com/t/1264752": "28e14ae3ee",
+"https://v2ex.com/t/1264800": "9703234fdf",
+"https://v2ex.com/t/1264768": "fb9fa6bc22",
+"https://v2ex.com/t/1264779": "b4a7c641bc",
+"https://v2ex.com/t/1264741": "ff25e2a498",
+"https://v2ex.com/t/1264795": "d3c1493c0e",
+"https://yahoo.com/news/us/article/a-software-engineer-enrolled-an-ai-bot-in-an-online-college-it-graduated-and-earned-a-degree-220458155.html": "h27b336a40",
+"https://finance.yahoo.com/economy/policy/articles/social-security-proposal-raise-taxes-221200201.html": "h4d8f84fce",
+"https://bbc.co.uk/news/articles/cq1436k00yvlo": "hd1beb9bdb",
+"https://github.com/walidboulanouar/freefall": "b3e2e463e3",
+"https://github.com/future-agi/omega": "d8ce408c40",
+"https://github.com/saadkamal/opensky": "07fc61cf5d",
+"https://github.com/intelfy-co/virality-skills": "h57c9cccf1",
+"https://github.com/bharinosha/portfolio-analysis": "h900571324",
+"https://github.com/openface-ai/openface": "h24061c9ff",
+"https://github.com/activisthide/borderlessgaming-enhanced": "haf8edab66",
+"https://github.com/ampdonortrolley/antimicrox-enhanced": "h166e66906"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -6216,6 +6262,236 @@
 "title": "Dgkncn/antigravity-breakarmor — Google Antigravity (AGY) v4.5 一键满血直通部署套件（精简防截断规约 / 三阶段巩固 Hook / 自动更新冻结 / 异步实时健康悬浮窗 / 一键无损回滚） | nnnnbbbplus原创",
 "link": "https://github.com/Dgkncn/antigravity-breakarmor",
 "first": "2026-12-15T05:00:00Z"
+},
+"h99279744a": {
+"title": "Protect Open Models. Protect Free Speech. Protect American Innovation",
+"link": "https://openintelligence.foundation/protect-open-models/",
+"first": "2026-12-16T01:00:00Z"
+},
+"h05971fa5c": {
+"title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+"link": "https://www.health100.com/phr_privacy_policy",
+"first": "2026-12-16T01:00:00Z"
+},
+"haa43a266b": {
+"title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+"link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+"first": "2026-12-16T01:00:00Z"
+},
+"h9665f5212": {
+"title": "OpenPilot 1.0",
+"link": "https://blog.comma.ai/openpilot1.0/",
+"first": "2026-12-16T01:00:00Z"
+},
+"he04ac360e": {
+"title": "Gemini Decision 2",
+"link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+"first": "2026-12-16T01:00:00Z"
+},
+"he691c495a": {
+"title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+"link": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+"first": "2026-12-16T01:00:00Z"
+},
+"he61b92195": {
+"title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+"link": "https://news.ycombinator.com/item?id=50905886",
+"first": "2026-12-16T01:00:00Z"
+},
+"hee80c8b26": {
+"title": "Go Contributions in the LLM Era",
+"link": "https://go.dev/blog/llm-era",
+"first": "2026-12-16T01:00:00Z"
+},
+"hac34b37ee": {
+"title": "Statement on Blacklight Findings",
+"link": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+"first": "2026-12-16T01:00:00Z"
+},
+"h448d59bce": {
+"title": "Principles of Loop Engineering",
+"link": "https://jonathannen.com/principles-of-loop-engineering/",
+"first": "2026-12-16T01:00:00Z"
+},
+"h9a0489848": {
+"title": "Fibmalloc, the new fastest general-purpose memory allocator",
+"link": "https://github.com/rfgplk/fibmalloc",
+"first": "2026-12-16T01:00:00Z"
+},
+"h8929de08e": {
+"title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+"link": "https://jo3-l.dev/posts/chonky-sdk/",
+"first": "2026-12-16T01:00:00Z"
+},
+"h2ab3c9916": {
+"title": "Historic England's Vanishing Archive",
+"link": "https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html",
+"first": "2026-12-16T01:00:00Z"
+},
+"h9ac42ff3e": {
+"title": "Ask HN: Are you using your co-workers vibecoded tools?",
+"link": "https://news.ycombinator.com/item?id=50908326",
+"first": "2026-12-16T01:00:00Z"
+},
+"hfb3a44555": {
+"title": "ZRuby: A Ruby Implementation in Zig",
+"link": "https://github.com/tenderlove/zruby",
+"first": "2026-12-16T01:00:00Z"
+},
+"h9f04a7b7e": {
+"title": "AI was cheap until we couldn't work without it",
+"link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+"first": "2026-12-16T01:00:00Z"
+},
+"h7d28291da": {
+"title": "Cornell-born detector that sees atoms now on the market",
+"link": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+"first": "2026-12-16T01:00:00Z"
+},
+"hc061f56da": {
+"title": "Lyria 4: Evolving music generation into co-production",
+"link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+"first": "2026-12-16T01:00:00Z"
+},
+"h473430a9a": {
+"title": "I found a bird in Gaussian primes",
+"link": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+"first": "2026-12-16T01:00:00Z"
+},
+"h7ee7c86e8": {
+"title": "Ask HN: Is Hacker News getting slower?",
+"link": "https://news.ycombinator.com/item?id=50910683",
+"first": "2026-12-16T01:00:00Z"
+},
+"hb6d786120": {
+"title": "Sprites 2",
+"link": "https://docs.fly.io/sprites/sprites-2/overview",
+"first": "2026-12-16T01:00:00Z"
+},
+"ha3d5740b0": {
+"title": "Why Devs Shouldn't Concatenate Translated Strings",
+"link": "https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings",
+"first": "2026-12-16T01:00:00Z"
+},
+"h531e4aac6": {
+"title": "Owl attacks persist outside Boston, despite capture of top suspect",
+"link": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+"first": "2026-12-16T01:00:00Z"
+},
+"h65847d8fe": {
+"title": "The Delian-Hyperborean Mythos (2023)",
+"link": "https://storymaps.arcgis.com/stories/b946e7c8e0a94ba0b676168030527ea5",
+"first": "2026-12-16T01:00:00Z"
+},
+"h520278802": {
+"title": "Pwned Rewind",
+"link": "https://rewind.haveibeenpwned.com/",
+"first": "2026-12-16T01:00:00Z"
+},
+"h23e8167f6": {
+"title": "Why scientists can't recreate the sound of Stradivarius violins",
+"link": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+"first": "2026-12-16T01:00:00Z"
+},
+"heb2dec38b": {
+"title": "This Weight Does Not Spark Joy",
+"link": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+"first": "2026-12-16T01:00:00Z"
+},
+"hdd730625e": {
+"title": "The case of the linear key: allkeysgenerator",
+"link": "https://dram.page/p/allkeysgenerator-weak/",
+"first": "2026-12-16T01:00:00Z"
+},
+"h8ebc1fbaf": {
+"title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
+"link": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
+"first": "2026-12-16T01:00:00Z"
+},
+"28e14ae3ee": {
+"title": "我在杭州吃过的 32 家最好吃的店",
+"link": "https://www.v2ex.com/t/1264752",
+"first": "2026-12-16T01:00:00Z"
+},
+"9703234fdf": {
+"title": "上架 deepseek-v4.1-flash-1214，送 ¥10 测试，全天闲时价",
+"link": "https://www.v2ex.com/t/1264800",
+"first": "2026-12-16T01:00:00Z"
+},
+"fb9fa6bc22": {
+"title": "AI 时代已经没有人关注软件质量了吗？",
+"link": "https://www.v2ex.com/t/1264768",
+"first": "2026-12-16T01:00:00Z"
+},
+"b4a7c641bc": {
+"title": "临近年末突然被约谈了，被卡在试用期最后一个月，求助，要找律师么？",
+"link": "https://www.v2ex.com/t/1264779",
+"first": "2026-12-16T01:00:00Z"
+},
+"ff25e2a498": {
+"title": "老铁们，早上骑自行车被开门杀了",
+"link": "https://www.v2ex.com/t/1264741",
+"first": "2026-12-16T01:00:00Z"
+},
+"d3c1493c0e": {
+"title": "感觉人生没什么新鲜的事物",
+"link": "https://www.v2ex.com/t/1264795",
+"first": "2026-12-16T01:00:00Z"
+},
+"h27b336a40": {
+"title": "ai bot earns college degree",
+"link": "https://www.yahoo.com/news/us/article/a-software-engineer-enrolled-an-ai-bot-in-an-online-college-it-graduated-and-earned-a-degree-220458155.html",
+"first": "2026-12-16T01:00:00Z"
+},
+"h4d8f84fce": {
+"title": "social security solvency tax proposal",
+"link": "https://finance.yahoo.com/economy/policy/articles/social-security-proposal-raise-taxes-221200201.html",
+"first": "2026-12-16T01:00:00Z"
+},
+"hd1beb9bdb": {
+"title": "ai anthropic",
+"link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
+"first": "2026-12-16T01:00:00Z"
+},
+"b3e2e463e3": {
+"title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
+"link": "https://github.com/walidboulanouar/freefall",
+"first": "2026-12-16T01:00:00Z"
+},
+"d8ce408c40": {
+"title": "future-agi/omega — Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+"link": "https://github.com/future-agi/omega",
+"first": "2026-12-16T01:00:00Z"
+},
+"07fc61cf5d": {
+"title": "saadkamal/opensky — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
+"link": "https://github.com/saadkamal/opensky",
+"first": "2026-12-16T01:00:00Z"
+},
+"h57c9cccf1": {
+"title": "Intelfy-Co/virality-skills — Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and ic",
+"link": "https://github.com/Intelfy-Co/virality-skills",
+"first": "2026-12-16T01:00:00Z"
+},
+"h900571324": {
+"title": "bharinosha/portfolio-analysis — Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier,",
+"link": "https://github.com/bharinosha/portfolio-analysis",
+"first": "2026-12-16T01:00:00Z"
+},
+"h24061c9ff": {
+"title": "openface-ai/openface",
+"link": "https://github.com/openface-ai/openface",
+"first": "2026-12-16T01:00:00Z"
+},
+"haf8edab66": {
+"title": "ActivistHide/BorderlessGaming-Enhanced — Unofficial enhanced fork of Borderless Gaming 9.5.9 (GPL-2.0). Rule engine, profiles, HDR10, DPI scaling, anti-cheat saf",
+"link": "https://github.com/ActivistHide/BorderlessGaming-Enhanced",
+"first": "2026-12-16T01:00:00Z"
+},
+"h166e66906": {
+"title": "ampdonortrolley/antimicrox-Enhanced — Unofficial enhanced fork of AntiMicroX 3.4.1 (GPL-3.0). Per-game auto profiles, gyro aiming, macro recorder, 1 000 Hz po",
+"link": "https://github.com/ampdonortrolley/antimicrox-Enhanced",
+"first": "2026-12-16T01:00:00Z"
 }
 }
 }
