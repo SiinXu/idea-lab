@@ -1119,7 +1119,38 @@
 "https://v2ex.com/t/1265047": "eb71bd13b3",
 "https://v2ex.com/t/1265046": "76abfd1cff",
 "https://github.com/vanwayplus/open_solved_jepa": "h9a106c5c3",
-"https://github.com/identitycop/car-negotiation-skill": "hae2c4c311"
+"https://github.com/identitycop/car-negotiation-skill": "hae2c4c311",
+"https://annas-archive.gl": "hbb39e611b",
+"https://ownyourphone.org": "he4c610cbd",
+"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1": "h46a107ca0",
+"https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass": "h6d4819b4d",
+"https://redis.io/blog/security-incident-redis-development-systems-122026": "h82c50b68c",
+"https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html": "hc2d840078",
+"https://fast.ai/posts/2026-12-09-problem-finding": "h80bbb0937",
+"https://apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory": "h31191b433",
+"https://lists.x.org/archives/xorg-announce/2026-december/003775.html": "h6264ba2fb",
+"https://dev.meta.ai/models/muse-ember": "ha71bd5054",
+"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": "h6d1aade10",
+"https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative": "h225e0b0a3",
+"https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier": "hdb73b9997",
+"https://workatastartup.com/jobs/130698": "h787eefa91",
+"https://allstate.com/serviceupdate": "h5e50b562e",
+"https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingmeat.html": "hbef1e878e",
+"https://github.com/clickhouse/clickhouse/pull/140426": "h326303326",
+"https://arxiv.org/abs/2612.23815": "h6e2da97c3",
+"https://sushantdhiman.dev/blog/redis-decode-2": "h19afcf75f",
+"https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16": "h9416cef38",
+"https://github.com/kaicianflone/loomnano": "hac7e8d83c",
+"https://blog.ui.com/article/introducing-unifi-remote": "h95fbe390e",
+"https://timkellogg.me/blog/2026/12/10/zap": "h40aefd9d0",
+"https://opencode.ai/status": "haa58aeb86",
+"https://tactile.earth/cloudburst": "h8520d2ffd",
+"https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class": "h25e1a8d16",
+"https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further": "h7c2f08e53",
+"https://sebastian.io/blog/tracking-ios-storage-system-data": "h1345cb6fc",
+"https://v2ex.com/t/1265136": "7a569ab7f0",
+"https://github.com/lymvista/deskdive": "eda537a8b7",
+"https://github.com/11charts/11charts-app": "bf3bf8eabd"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -6666,6 +6697,161 @@
 "title": "IdentityCop/car-negotiation-skill",
 "link": "https://github.com/IdentityCop/car-negotiation-skill",
 "first": "2026-12-16T12:00:00Z"
+},
+"hbb39e611b": {
+"title": "The end of Anna's Archive",
+"link": "https://annas-archive.gl/",
+"first": "2026-12-16T21:00:00Z"
+},
+"he4c610cbd": {
+"title": "Own Your Phone Initiative",
+"link": "https://www.ownyourphone.org/",
+"first": "2026-12-16T21:00:00Z"
+},
+"h46a107ca0": {
+"title": "Gemini Live 1 and Gemini Live Duplex 1",
+"link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+"first": "2026-12-16T21:00:00Z"
+},
+"h6d4819b4d": {
+"title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+"link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+"first": "2026-12-16T21:00:00Z"
+},
+"h82c50b68c": {
+"title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+"link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+"first": "2026-12-16T21:00:00Z"
+},
+"hc2d840078": {
+"title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+"link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+"first": "2026-12-16T21:00:00Z"
+},
+"h80bbb0937": {
+"title": "AI undermines decades of research on effective problem solving",
+"link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+"first": "2026-12-16T21:00:00Z"
+},
+"h31191b433": {
+"title": "Micron and Apple expand partnership with American-made memory",
+"link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+"first": "2026-12-16T21:00:00Z"
+},
+"h6264ba2fb": {
+"title": "Xorg-Server 26.1.0",
+"link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+"first": "2026-12-16T21:00:00Z"
+},
+"ha71bd5054": {
+"title": "Muse Ember 1.1",
+"link": "https://dev.meta.ai/models/muse-ember",
+"first": "2026-12-16T21:00:00Z"
+},
+"h6d1aade10": {
+"title": "Gemini Titanium",
+"link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+"first": "2026-12-16T21:00:00Z"
+},
+"h225e0b0a3": {
+"title": "SDR32 – A Modern RTL-SDR Alternative",
+"link": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+"first": "2026-12-16T21:00:00Z"
+},
+"hdb73b9997": {
+"title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+"link": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+"first": "2026-12-16T21:00:00Z"
+},
+"h787eefa91": {
+"title": "Statular (YC S23) Is Hiring a Founding Engineer",
+"link": "https://www.workatastartup.com/jobs/130698",
+"first": "2026-12-16T21:00:00Z"
+},
+"h5e50b562e": {
+"title": "Allstate has been attacked almost continuously by AI tools",
+"link": "https://www.allstate.com/serviceupdate",
+"first": "2026-12-16T21:00:00Z"
+},
+"hbef1e878e": {
+"title": "They're Made Out of Meat",
+"link": "https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html",
+"first": "2026-12-16T21:00:00Z"
+},
+"h326303326": {
+"title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+"link": "https://github.com/ClickHouse/ClickHouse/pull/140426",
+"first": "2026-12-16T21:00:00Z"
+},
+"h6e2da97c3": {
+"title": "Decoupling the Unix Dynamic Linker from the C Library",
+"link": "https://arxiv.org/abs/2612.23815",
+"first": "2026-12-16T21:00:00Z"
+},
+"h19afcf75f": {
+"title": "How Redis Stays Fast with a Single-Threaded Event Loop",
+"link": "https://sushantdhiman.dev/blog/redis-decode-2/",
+"first": "2026-12-16T21:00:00Z"
+},
+"h9416cef38": {
+"title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+"link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+"first": "2026-12-16T21:00:00Z"
+},
+"hac7e8d83c": {
+"title": "LoomNano: Three tiny transformers you can train from scratch",
+"link": "https://github.com/kaicianflone/LoomNano",
+"first": "2026-12-16T21:00:00Z"
+},
+"h95fbe390e": {
+"title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+"link": "https://blog.ui.com/article/introducing-unifi-remote",
+"first": "2026-12-16T21:00:00Z"
+},
+"h40aefd9d0": {
+"title": "Zap Maintaining stable context size through forgetting",
+"link": "https://timkellogg.me/blog/2026/12/10/zap",
+"first": "2026-12-16T21:00:00Z"
+},
+"haa58aeb86": {
+"title": "OpenCode – Degraded Performance",
+"link": "https://opencode.ai/status/",
+"first": "2026-12-16T21:00:00Z"
+},
+"h8520d2ffd": {
+"title": "Show HN: A relief map you can pour water on",
+"link": "https://tactile.earth/cloudburst/",
+"first": "2026-12-16T21:00:00Z"
+},
+"h25e1a8d16": {
+"title": "Some final thoughts for the students in my grad programming languages class",
+"link": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+"first": "2026-12-16T21:00:00Z"
+},
+"h7c2f08e53": {
+"title": "Missouri governor declares state of emergency over escalating cyber threats",
+"link": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
+"first": "2026-12-16T21:00:00Z"
+},
+"h1345cb6fc": {
+"title": "What's using all my System Data on iOS?",
+"link": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+"first": "2026-12-16T21:00:00Z"
+},
+"7a569ab7f0": {
+"title": "AI 时代你们的 windows 电脑还在用来做什么",
+"link": "https://www.v2ex.com/t/1265136",
+"first": "2026-12-16T21:00:00Z"
+},
+"eda537a8b7": {
+"title": "lymvista/DeskDive — Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live /",
+"link": "https://github.com/lymvista/DeskDive",
+"first": "2026-12-16T21:00:00Z"
+},
+"bf3bf8eabd": {
+"title": "11charts/11charts-app — Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+"link": "https://github.com/11charts/11charts-app",
+"first": "2026-12-16T21:00:00Z"
 }
 }
 }

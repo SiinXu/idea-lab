@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-16T20:21:54+08:00",
+ "lastUpdated": "2026-12-17T05:43:32+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -64319,7 +64319,37 @@
    ],
    "topic": "",
    "firstSeen": "2026-12-16T20:21:54+08:00"
+  },
+  {
+   "id": "eda537a8b7",
+   "title": "lymvista/DeskDive — Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS.",
+   "summary": "GitHub · 1015 stars · Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+   "links": [
+    "https://github.com/lymvista/DeskDive"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-17T05:43:32+08:00"
+  },
+  {
+   "id": "bf3bf8eabd",
+   "title": "11charts/11charts-app — Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, ",
+   "summary": "GitHub · 834 stars · Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+   "links": [
+    "https://github.com/11charts/11charts-app"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-17T05:43:32+08:00"
+  },
+  {
+   "id": "7a569ab7f0",
+   "title": "AI 时代你们的 windows 电脑还在用来做什么",
+   "summary": "V2EX · 85 replies · AI 时代你们的 windows 电脑还在用来做什么",
+   "links": [
+    "https://www.v2ex.com/t/1265136"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-17T05:43:32+08:00"
   }
  ],
- "lastChecked": "2026-12-16T20:21:54+08:00"
+ "lastChecked": "2026-12-17T05:43:32+08:00"
 }
