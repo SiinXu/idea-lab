@@ -1150,7 +1150,28 @@
 "https://sebastian.io/blog/tracking-ios-storage-system-data": "h1345cb6fc",
 "https://v2ex.com/t/1265136": "7a569ab7f0",
 "https://github.com/lymvista/deskdive": "eda537a8b7",
-"https://github.com/11charts/11charts-app": "bf3bf8eabd"
+"https://github.com/11charts/11charts-app": "bf3bf8eabd",
+"https://news.ycombinator.com/item?id=50927980": "h3d0c31384",
+"https://seclists.org/oss-sec/2026/q4/1214": "hb5bd8a025",
+"https://php.net/archive/2026.php": "php-critical-security-release-2026-10-21",
+"https://pgbouncer.org/changelog.html": "hbd068d66b",
+"https://wisdomtable.ai": "heb0a3fbf4",
+"https://colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades": "h6f2f7f0e2",
+"https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world": "h163bb178e",
+"https://news.ycombinator.com/item?id=50927814": "hae943c8f3",
+"https://quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213": "h9564d3cbb",
+"https://bhft.com/blog/quant-with-their-own-book": "h27460eaaf",
+"https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack": "h9fad1bbb4",
+"https://v2ex.com/t/1265152": "f6cfa2f4c0",
+"https://v2ex.com/t/1265164": "14dd5219f8",
+"https://v2ex.com/t/1265085": "969b6a05b8",
+"https://v2ex.com/t/1265284": "b00237cb9f",
+"https://v2ex.com/t/1265079": "af48dc12f5",
+"https://github.com/azakhary/humanoit": "a03c2ecac3",
+"https://github.com/flowith-ai/awesome-gpt-6.3-astra": "hc5d36b348",
+"https://github.com/icodehq/icode-dive": "h82b54e9a7",
+"https://github.com/vglalala/vodka-rdna": "h67df3301d",
+"https://github.com/nexu-io/opendesign-tv": "h3d2168ca9"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -6852,6 +6873,111 @@
 "title": "11charts/11charts-app — Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
 "link": "https://github.com/11charts/11charts-app",
 "first": "2026-12-16T21:00:00Z"
+},
+"h3d0c31384": {
+"title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+"link": "https://news.ycombinator.com/item?id=50927980",
+"first": "2026-12-17T02:00:00Z"
+},
+"hb5bd8a025": {
+"title": "Linux privilege escalation on every kernel from v4.20",
+"link": "https://seclists.org/oss-sec/2026/q4/1214",
+"first": "2026-12-17T02:00:00Z"
+},
+"php-critical-security-release-2026-10-21": {
+"title": "Upcoming Critical PHP Security Release",
+"link": "https://www.php.net/archive/2026.php",
+"first": "2026-12-17T02:00:00Z"
+},
+"hbd068d66b": {
+"title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+"link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+"first": "2026-12-17T02:00:00Z"
+},
+"heb0a3fbf4": {
+"title": "Show HN: I'm 80 and built a wisdom playground with AI",
+"link": "https://wisdomtable.ai/",
+"first": "2026-12-17T02:00:00Z"
+},
+"h6f2f7f0e2": {
+"title": "CU scientists discover first new land mammal from the US in 8 decades",
+"link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+"first": "2026-12-17T02:00:00Z"
+},
+"h163bb178e": {
+"title": "Rilke in Spain and the Spirit World",
+"link": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
+"first": "2026-12-17T02:00:00Z"
+},
+"hae943c8f3": {
+"title": "I don't want your goddamn Claude output",
+"link": "https://news.ycombinator.com/item?id=50927814",
+"first": "2026-12-17T02:00:00Z"
+},
+"h9564d3cbb": {
+"title": "What Is Entropy? A Measure of Just How Little We Know",
+"link": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
+"first": "2026-12-17T02:00:00Z"
+},
+"h27460eaaf": {
+"title": "A quant with their own book: a story of a trading team",
+"link": "https://bhft.com/blog/quant-with-their-own-book",
+"first": "2026-12-17T02:00:00Z"
+},
+"h9fad1bbb4": {
+"title": "Finding Shakespeare in a Haystack",
+"link": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+"first": "2026-12-17T02:00:00Z"
+},
+"f6cfa2f4c0": {
+"title": "花了 199 刀开通 Google AI Ultra，五天后账号登不上了，连取消续费都成了问题",
+"link": "https://www.v2ex.com/t/1265152",
+"first": "2026-12-17T02:00:00Z"
+},
+"14dd5219f8": {
+"title": "国内想付费 ChatGPT 怎么如此困难",
+"link": "https://www.v2ex.com/t/1265164",
+"first": "2026-12-17T02:00:00Z"
+},
+"969b6a05b8": {
+"title": "有个非常困惑的问题，现在 AI 提效后，测试瓶颈比较明显，大家都是如何解决的。",
+"link": "https://www.v2ex.com/t/1265085",
+"first": "2026-12-17T02:00:00Z"
+},
+"b00237cb9f": {
+"title": "我发现我自己看不起工人和外卖员，或者说害怕成为他们。",
+"link": "https://www.v2ex.com/t/1265284",
+"first": "2026-12-17T02:00:00Z"
+},
+"af48dc12f5": {
+"title": "各位巨佬，可以推荐一下目前比较好用的编程模型嘛？",
+"link": "https://www.v2ex.com/t/1265079",
+"first": "2026-12-17T02:00:00Z"
+},
+"a03c2ecac3": {
+"title": "azakhary/humanoit — Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+"link": "https://github.com/azakhary/humanoit",
+"first": "2026-12-17T02:00:00Z"
+},
+"hc5d36b348": {
+"title": "flowith-ai/awesome-gpt-6.3-astra — 2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated a",
+"link": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+"first": "2026-12-17T02:00:00Z"
+},
+"h82b54e9a7": {
+"title": "icodehq/icode-dive — Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Cod",
+"link": "https://github.com/icodehq/icode-dive",
+"first": "2026-12-17T02:00:00Z"
+},
+"h67df3301d": {
+"title": "VGLALALA/vodka-rdna — VODKA, the Xbox Series compatibility layer, made to run on AMD Radeon cards. A fork of skuza-oss/vodka; early, tested on",
+"link": "https://github.com/VGLALALA/vodka-rdna",
+"first": "2026-12-17T02:00:00Z"
+},
+"h3d2168ca9": {
+"title": "nexu-io/opendesign-tv — 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable wo",
+"link": "https://github.com/nexu-io/opendesign-tv",
+"first": "2026-12-17T02:00:00Z"
 }
 }
 }

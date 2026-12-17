@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-17T05:43:32+08:00",
+ "lastUpdated": "2026-12-17T10:21:34+08:00",
  "items": [
   {
    "id": "3436a2f537",
@@ -64349,7 +64349,97 @@
    ],
    "topic": "",
    "firstSeen": "2026-12-17T05:43:32+08:00"
+  },
+  {
+   "id": "4d781868f2",
+   "title": "Exploit-Garbage/Plumb — Autonomous multi-agent 0-day vulnerability research system for closed-source, se",
+   "summary": "GitHub · 774 stars · Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+   "links": [
+    "https://github.com/Exploit-Garbage/Plumb"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-17T10:21:34+08:00"
+  },
+  {
+   "id": "024b619795",
+   "title": "lmdk321321/AI-API-Gateway-Rankings — AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenA",
+   "summary": "GitHub · 732 stars · AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API g",
+   "links": [
+    "https://github.com/lmdk321321/AI-API-Gateway-Rankings"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-17T10:21:34+08:00"
+  },
+  {
+   "id": "a03c2ecac3",
+   "title": "azakhary/humanoit — Open-source 3D character editor for body and face sculpting, strand-based hair g",
+   "summary": "GitHub · 708 stars · Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+   "links": [
+    "https://github.com/azakhary/humanoit"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-17T10:21:34+08:00"
+  },
+  {
+   "id": "ee508c9c3b",
+   "title": "xsser/agx — 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Thin",
+   "summary": "GitHub · 701 stars · 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+   "links": [
+    "https://github.com/xsser/agx"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-17T10:21:34+08:00"
+  },
+  {
+   "id": "f6cfa2f4c0",
+   "title": "花了 199 刀开通 Google AI Ultra，五天后账号登不上了，连取消续费都成了问题",
+   "summary": "V2EX · 67 replies · 花了 199 刀开通 Google AI Ultra，五天后账号登不上了，连取消续费都成了问题",
+   "links": [
+    "https://www.v2ex.com/t/1265152"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-17T10:21:34+08:00"
+  },
+  {
+   "id": "14dd5219f8",
+   "title": "国内想付费 ChatGPT 怎么如此困难",
+   "summary": "V2EX · 56 replies · 国内想付费 ChatGPT 怎么如此困难",
+   "links": [
+    "https://www.v2ex.com/t/1265164"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-17T10:21:34+08:00"
+  },
+  {
+   "id": "969b6a05b8",
+   "title": "有个非常困惑的问题，现在 AI 提效后，测试瓶颈比较明显，大家都是如何解决的。",
+   "summary": "V2EX · 53 replies · 有个非常困惑的问题，现在 AI 提效后，测试瓶颈比较明显，大家都是如何解决的。",
+   "links": [
+    "https://www.v2ex.com/t/1265085"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-17T10:21:34+08:00"
+  },
+  {
+   "id": "b00237cb9f",
+   "title": "我发现我自己看不起工人和外卖员，或者说害怕成为他们。",
+   "summary": "V2EX · 50 replies · 我发现我自己看不起工人和外卖员，或者说害怕成为他们。",
+   "links": [
+    "https://www.v2ex.com/t/1265284"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-17T10:21:34+08:00"
+  },
+  {
+   "id": "af48dc12f5",
+   "title": "各位巨佬，可以推荐一下目前比较好用的编程模型嘛？",
+   "summary": "V2EX · 44 replies · 各位巨佬，可以推荐一下目前比较好用的编程模型嘛？",
+   "links": [
+    "https://www.v2ex.com/t/1265079"
+   ],
+   "topic": "",
+   "firstSeen": "2026-12-17T10:21:34+08:00"
   }
  ],
- "lastChecked": "2026-12-17T05:43:32+08:00"
+ "lastChecked": "2026-12-17T10:21:34+08:00"
 }
