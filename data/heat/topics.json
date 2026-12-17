@@ -1171,7 +1171,31 @@
 "https://github.com/flowith-ai/awesome-gpt-6.3-astra": "hc5d36b348",
 "https://github.com/icodehq/icode-dive": "h82b54e9a7",
 "https://github.com/vglalala/vodka-rdna": "h67df3301d",
-"https://github.com/nexu-io/opendesign-tv": "h3d2168ca9"
+"https://github.com/nexu-io/opendesign-tv": "h3d2168ca9",
+"https://worksinprogress.news/p/will-we-ever-love-modern-architecture": "h4c563ae7a",
+"https://community.wolfram.com/t/2027-is-prime-year/28811": "h863d8de49",
+"https://windscribe.com/blog/windscribe-is-leaving-canada": "hbe901542c",
+"https://fontsinuse.com/uses/28760/neon-genesis-evangelion": "hda43799ce",
+"https://freebsd.org/releases/15.2r/relnotes": "he0a90f5d5",
+"https://plus.maths.org/topology-music-m-bius-strip": "h89ad796e7",
+"https://ft.com/content/534dc788-c4c5-4c9e-955c-afc022a756f9": "h1749a2b07",
+"https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635": "h296a8e4ac",
+"https://standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends": "h280f5ad4e",
+"https://youtube.com/watch?v=LrsSWNXLFyc": "h031a2e06f",
+"https://news.ycombinator.com/item?id=50933107": "h5305cc29d",
+"https://jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist": "h5abd18264",
+"https://v2ex.com/t/1265343": "afbe51548d",
+"https://v2ex.com/t/1265335": "5905369c09",
+"https://v2ex.com/t/1265339": "59babb9d97",
+"https://v2ex.com/t/1265332": "d8c9f5e308",
+"https://v2ex.com/t/1265318": "e0eaa4a222",
+"https://v2ex.com/t/1265354": "b44eb9cb7f",
+"https://v2ex.com/t/1265357": "a00d278f33",
+"https://v2ex.com/t/1265323": "29bc763b6a",
+"https://v2ex.com/t/1265317": "699d3d21f7",
+"https://github.com/sirillm/siri-llm": "6e15d735b0",
+"https://github.com/nexu-io/opentv": "h3d2168ca9",
+"https://github.com/naklecha/caramel-2": "hb19c90e7c"
 },
 "topics": {
 "claude-rubin-dwarf-planet-candidate": {
@@ -6978,6 +7002,121 @@
 "title": "nexu-io/opendesign-tv — 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable wo",
 "link": "https://github.com/nexu-io/opendesign-tv",
 "first": "2026-12-17T02:00:00Z"
+},
+"h4c563ae7a": {
+"title": "Our buildings have grown uglier",
+"link": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+"first": "2026-12-17T09:00:00Z"
+},
+"h863d8de49": {
+"title": "2027 is prime year",
+"link": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+"first": "2026-12-17T09:00:00Z"
+},
+"hbe901542c": {
+"title": "Windscribe Is Leaving Canada",
+"link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+"first": "2026-12-17T09:00:00Z"
+},
+"hda43799ce": {
+"title": "Typography of Neon Genesis Evangelion (2019)",
+"link": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+"first": "2026-12-17T09:00:00Z"
+},
+"he0a90f5d5": {
+"title": "FreeBSD 15.2",
+"link": "https://www.freebsd.org/releases/15.2R/relnotes/",
+"first": "2026-12-17T09:00:00Z"
+},
+"h89ad796e7": {
+"title": "Bach and the Musical Möbius Strip",
+"link": "https://plus.maths.org/topology-music-m-bius-strip",
+"first": "2026-12-17T09:00:00Z"
+},
+"h1749a2b07": {
+"title": "An Olive Harvest in England",
+"link": "https://www.ft.com/content/534dc788-c4c5-4c9e-955c-afc022a756f9",
+"first": "2026-12-17T09:00:00Z"
+},
+"h296a8e4ac": {
+"title": "A woman buried in France 23k years ago carried Siberian DNA",
+"link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+"first": "2026-12-17T09:00:00Z"
+},
+"h280f5ad4e": {
+"title": "Reflections on xkcd's “Internet Friends”",
+"link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+"first": "2026-12-17T09:00:00Z"
+},
+"h031a2e06f": {
+"title": "One of the largest crab aggregations ever recorded [video]",
+"link": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
+"first": "2026-12-17T09:00:00Z"
+},
+"h5305cc29d": {
+"title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+"link": "https://news.ycombinator.com/item?id=50933107",
+"first": "2026-12-17T09:00:00Z"
+},
+"h5abd18264": {
+"title": "Pixel art for an incompetent artist",
+"link": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+"first": "2026-12-17T09:00:00Z"
+},
+"afbe51548d": {
+"title": "想知道以前古法编程大家在公司是怎么写代码的？",
+"link": "https://www.v2ex.com/t/1265343",
+"first": "2026-12-17T09:00:00Z"
+},
+"5905369c09": {
+"title": "复联五可能是最差的一部复联",
+"link": "https://www.v2ex.com/t/1265335",
+"first": "2026-12-17T09:00:00Z"
+},
+"59babb9d97": {
+"title": "分享一下大家使用的牙刷吧",
+"link": "https://www.v2ex.com/t/1265339",
+"first": "2026-12-17T09:00:00Z"
+},
+"d8c9f5e308": {
+"title": "chatgpt 的 plus 用户今早重置了",
+"link": "https://www.v2ex.com/t/1265332",
+"first": "2026-12-17T09:00:00Z"
+},
+"e0eaa4a222": {
+"title": "Bandizip 有替代品么？",
+"link": "https://www.v2ex.com/t/1265318",
+"first": "2026-12-17T09:00:00Z"
+},
+"b44eb9cb7f": {
+"title": "真的只有程序员群体喜欢晒自己的工资吗？",
+"link": "https://www.v2ex.com/t/1265354",
+"first": "2026-12-17T09:00:00Z"
+},
+"a00d278f33": {
+"title": "很快又要周末了，大家周末有啥计划吗",
+"link": "https://www.v2ex.com/t/1265357",
+"first": "2026-12-17T09:00:00Z"
+},
+"29bc763b6a": {
+"title": "美团外卖的抽成真的很高吗",
+"link": "https://www.v2ex.com/t/1265323",
+"first": "2026-12-17T09:00:00Z"
+},
+"699d3d21f7": {
+"title": "网易 uu 远程慎用隐私屏保，屏幕烧了",
+"link": "https://www.v2ex.com/t/1265317",
+"first": "2026-12-17T09:00:00Z"
+},
+"6e15d735b0": {
+"title": "SirilLM/siri-llm — Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+"link": "https://github.com/SirilLM/siri-llm",
+"first": "2026-12-17T09:00:00Z"
+},
+"hb19c90e7c": {
+"title": "naklecha/caramel-2 — Caramel-2, a voice model that runs on your MacBook",
+"link": "https://github.com/naklecha/caramel-2",
+"first": "2026-12-17T09:00:00Z"
 }
 }
 }
